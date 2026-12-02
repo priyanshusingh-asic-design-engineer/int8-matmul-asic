@@ -1,23 +1,61 @@
-DAY 1 TOOL-VERSION RECORD
-========================
+DAY 1 TOOL-VERSION RECORD — USER MACHINE OUTPUT
+================================================
 Captured at: 2026-12-02T17:22:30+00:00
 Host: LAPTOP-VO8VTC01
-Working directory: /home/priya/projects/int8-matmul-asic-day1
+Working directory at capture: /home/priya/projects/int8-matmul-asic-day1
+Environment: WSL2
 
 ===== SYSTEM =====
-Linux LAPTOP-VO8VTC01 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026 x86_64 GNU/Linux
-Distributor ID:	Ubuntu
-Description:	Ubuntu 26.04.1 LTS
-Release:	26.04
-Codename:	resolute
+Kernel: Linux 6.18.58.1-microsoft-standard-WSL2 x86_64
+Distribution: Ubuntu 26.04.1 LTS (resolute)
 CPU logical cores: 4
-               total        used        free      shared  buff/cache   available
-Mem:           5.8Gi       469Mi       4.9Gi       4.1Mi       557Mi       5.3Gi
-Swap:          4.0Gi          0B       4.0Gi
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/sdd       1007G  8.4G  948G   1% /
+Memory: 5.8 GiB total; 5.3 GiB available at capture
+Swap: 4.0 GiB
+Filesystem: 1007G total, 948G available at capture
 
-===== RELEVANT ENVIRONMENT =====
+===== VERIFIED TOOL VERSIONS =====
+Yosys: 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+OpenSTA: 2.0.17 (`sta -version`)
+Verilator: 5.032 2025-01-01 rev (Debian 5.032-1)
+Python: 3.14.4
+Git: 2.53.0
+
+===== COMMAND AVAILABILITY CHECK =====
+Yosys: /usr/bin/yosys
+OpenSTA: /usr/bin/sta
+Verilator: /usr/bin/verilator
+OpenROAD: not found in PATH, including after sourcing ORFS env.sh
+Icarus Verilog: not found in PATH
+KLayout: not found in PATH (platform technology files are present in ORFS)
+Magic: not found in PATH
+Tclsh / Tclsh 8.6: not found in PATH
+
+===== OPENROAD FLOW SCRIPTS =====
+ORFS source directory: /home/priya/eda/OpenROAD-flow-scripts
+ORFS env.sh: present
+ORFS env.sh PATH setup expects: tools/install/OpenROAD/bin
+OpenROAD executable: not located by `find ~/eda -type f -name openroad`
+OpenROAD build / smoke test: deferred by user for a later session
+
+===== SKY130HD PLATFORM CONFIGURATION =====
+Platform directory: /home/priya/eda/OpenROAD-flow-scripts/flow/platforms/sky130hd
+Platform config: flow/platforms/sky130hd/config.mk
+Technology LEF: lef/sky130_fd_sc_hd.tlef
+Standard-cell LEF: lef/sky130_fd_sc_hd_merged.lef
+Primary Liberty: lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+Liberty nominal corner: TT, 25 C, 1.80 V (from the filename and platform selection)
+Placement site: unithd
+Minimum routing layer: met1
+Clock minimum routing layer: met3
+Maximum routing layer: met5
+RC setup Tcl: setRC.tcl
+RC extraction rules path: rcx_patterns.rules
+RC extraction rules path is a symlink to: ../sky130hs/rcx_patterns.rules
+Named RC corner: not established
+PDK revision / tag: not captured
+ORFS Git commit: not captured
+
+===== ENVIRONMENT VARIABLES AT CAPTURE =====
 PDK_ROOT=<not set>
 PDK=<not set>
 STD_CELL_LIBRARY=<not set>
@@ -25,13 +63,10 @@ PLATFORM=<not set>
 DESIGN_CONFIG=<not set>
 OPENROAD_FLOW_DIR=<not set>
 
-===== SKY130HD CONFIGURATION REMINDER =====
-Platform selected for this project: sky130hd
-Exact PDK revision, Liberty/LEF file names, PVT corner, and RC corner must be copied from the known-working local flow configuration.
-UND in PATH: klayout
-
-===== MAGIC =====
-NOT FOUND in PATH: magic
-
-===== TCLSH =====
-NOT FOUND in PATH: tclsh
+NOTES
+-----
+- The ORFS source tree and SKY130HD platform configuration are present.
+- The OpenROAD executable was not found; do not claim that physical implementation is currently runnable.
+- The platform's setRC.tcl and RCX-rules path were inspected, but a named RC corner was not verified.
+- Missing executables are recorded as PATH findings, not proof that they cannot be installed or built later.
+- This file records command output supplied during Day 1; no tool version or corner has been invented.

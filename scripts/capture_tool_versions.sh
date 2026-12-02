@@ -1,11 +1,18 @@
 #!/usr/bin/env bash
-# Capture versions from the local EDA environment without installing or changing tools.
+# Capture installed tool versions and selected ORFS/SKY130HD metadata.
+# This script does not install, build, or modify EDA tools.
 set -u
 
 REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 OUT="${REPO_ROOT}/docs/tool_versions.txt"
 TMP="$(mktemp)"
 trap 'rm -f "$TMP"' EXIT
+
+ORFS_DIR="${OPENROAD_FLOW_SCRIPTS_DIR:-${HOME}/eda/OpenROAD-flow-scripts}"
+if [[ -f "${ORFS_DIR}/env.sh" ]]; then
+    # shellcheck disable=SC1090
+    source "${ORFS_DIR}/env.sh" >/dev/null 2>&1 || true
+fi
 
 record() {
     local label="$1"
@@ -41,11 +48,16 @@ record() {
     record "STANDALONE OPENSTA" sta -version
     record "KLAYOUT" klayout -v
     record "MAGIC" magic --version
-    record "TCLSH" tclsh <<< 'puts [info patchlevel]'
+    if command -v tclsh >/dev/null 2>&1; then
+        printf '\n===== TCLSH =====\n' >> "$TMP"
+        tclsh <<< 'puts [info patchlevel]' >> "$TMP" 2>&1 || true
+    else
+        printf '\n===== TCLSH =====\nNOT FOUND in PATH: tclsh\n' >> "$TMP"
+    fi
 
     echo
     echo "===== RELEVANT ENVIRONMENT ====="
-    for name in PDK_ROOT PDK STD_CELL_LIBRARY PLATFORM DESIGN_CONFIG OPENROAD_FLOW_DIR; do
+    for name in PDK_ROOT PDK STD_CELL_LIBRARY PLATFORM DESIGN_CONFIG OPENROAD FLOW_HOME; do
         if [[ -n "${!name-}" ]]; then
             printf '%s=%s\n' "$name" "${!name}"
         else
@@ -54,11 +66,42 @@ record() {
     done
 
     echo
-    echo "===== SKY130HD CONFIGURATION REMINDER ====="
-    echo "Platform selected for this project: sky130hd"
-    echo "Exact PDK revision, Liberty/LEF file names, PVT corner, and RC corner must be copied from the known-working local flow configuration."
+    echo "===== OPENROAD FLOW SCRIPTS ====="
+    if [[ -d "${ORFS_DIR}" ]]; then
+        echo "ORFS_DIR=${ORFS_DIR}"
+        if git -C "${ORFS_DIR}" rev-parse --short HEAD >/dev/null 2>&1; then
+            echo "ORFS_GIT_COMMIT=$(git -C "${ORFS_DIR}" rev-parse HEAD)"
+        else
+            echo "ORFS_GIT_COMMIT=<not a Git checkout or unavailable>"
+        fi
+    else
+        echo "ORFS_DIR=<not found at ${ORFS_DIR}>"
+    fi
+
+    echo
+    echo "===== SKY130HD PLATFORM FILES ====="
+    PLATFORM_DIR="${ORFS_DIR}/flow/platforms/sky130hd"
+    if [[ -f "${PLATFORM_DIR}/config.mk" ]]; then
+        echo "PLATFORM_DIR=${PLATFORM_DIR}"
+        grep -E '^(export (PROCESS|TECH_LEF|SC_LEF|LIB_FILES|PLACE_SITE|MIN_ROUTING_LAYER|MIN_CLK_ROUTING_LAYER|MAX_ROUTING_LAYER|RCX_RULES))' \
+            "${PLATFORM_DIR}/config.mk" || true
+        for file in \
+            "${PLATFORM_DIR}/lef/sky130_fd_sc_hd.tlef" \
+            "${PLATFORM_DIR}/lef/sky130_fd_sc_hd_merged.lef" \
+            "${PLATFORM_DIR}/lib/sky130_fd_sc_hd__tt_025C_1v80.lib" \
+            "${PLATFORM_DIR}/setRC.tcl" \
+            "${PLATFORM_DIR}/rcx_patterns.rules"; do
+            if [[ -e "$file" ]]; then
+                ls -l "$file"
+            else
+                echo "MISSING: $file"
+            fi
+        done
+    else
+        echo "SKY130HD config.mk not found under ${PLATFORM_DIR}"
+    fi
 } > "$TMP"
 
 cp "$TMP" "$OUT"
 echo "Wrote local tool-version record to: $OUT"
-echo "Review it and append the exact PDK/Liberty/LEF and timing-corner details."
+echo "Review the record; the script does not build or install missing tools."
