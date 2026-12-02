@@ -1,0 +1,32 @@
+# Editor / OS files
+.DS_Store
+*~
+*.swp
+.vscode/
+.idea/
+
+# Simulation outputs
+*.vcd
+*.fst
+*.lxt
+*.lxt2
+*.vvp
+obj_dir/
+
+# Physical-design generated databases and temporary files
+*.odb
+*.db
+*.def
+*.gds
+*.mag
+*.lef.tmp
+*.tmp
+*.bak
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Keep reports/results in version control when intentionally archived.
