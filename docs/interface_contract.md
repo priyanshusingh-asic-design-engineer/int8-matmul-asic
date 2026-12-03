@@ -1,53 +1,64 @@
-# Proposed top-level interface contract (Day 1)
+# Top-Level Interface Contract — Day 2 Baseline
 
-This is the initial interface proposal for discussion and refinement on Day 2. It is intentionally a simple accelerator-IP interface, not a full AXI/APB subsystem.
+This document supersedes the Day 1 interface proposal. The baseline uses a simple input load interface, a start/done control interface, and an address-based synchronous result-read interface. It is not an AXI/APB subsystem.
 
 ## 1. Clock and reset
 
-| Signal | Direction | Initial width | Purpose |
-|---|---:|---:|---|
+| Signal | Direction | Width | Contract |
+|---|---|---:|---|
 | `clk` | input | 1 | Accelerator clock |
-| `rst_n` | input | 1 | Active-low reset; initially proposed synchronous deassertion/assertion behavior to be confirmed in RTL specification |
+| `rst_n` | input | 1 | Synchronous, active-low reset; sequential logic checks `!rst_n` at the rising edge |
 
-## 2. Matrix loading channel
+## 2. Matrix load channel
 
-| Signal | Direction | Initial width | Purpose |
-|---|---:|---:|---|
-| `load_valid` | input | 1 | Input data beat is valid |
-| `load_ready` | output | 1 | Accelerator can accept a load beat |
-| `matrix_sel` | input | 1 | Select matrix A or B |
-| `load_data` | input | 8 | Signed INT8 matrix element |
+| Signal | Direction | Width | Contract |
+|---|---|---:|---|
+| `load_valid` | input | 1 | Host requests a matrix write |
+| `load_ready` | output | 1 | High when a write can be accepted |
+| `matrix_sel` | input | 1 | 0 selects A; 1 selects B |
+| `load_addr` | input | 6 | Flat row-major element address 0–63 |
+| `load_data` | input | 8 | Signed INT8 two's-complement bit pattern |
 
-Proposed transfer rule: a matrix element is accepted on a rising clock edge when `load_valid && load_ready` are both high. The host supplies 64 elements for each matrix in row-major order. `matrix_sel` selects which matrix receives the beat. Exact behavior for restarting/reloading a matrix and simultaneous control requests will be finalized on Day 2.
+A write is accepted on a rising edge when `load_valid && load_ready` are high. Address mapping is `address = 8*row + column`. The host can write elements in any order.
+
+`load_ready` is high in IDLE while `start` is low. The host must write all 64 A entries and all 64 B entries before starting a computation. The baseline does not implement loaded-bit tracking. If `start` and `load_valid` are asserted together, `start` has priority and the load is not accepted.
 
 ## 3. Compute control
 
-| Signal | Direction | Initial width | Purpose |
-|---|---:|---:|---|
-| `start` | input | 1 | One-cycle request to begin multiplication after both matrices have been loaded |
-| `busy` | output | 1 | Accelerator is processing or delivering the current result set |
-| `done` | output | 1 | Completion indication; initial proposal is a pulse after the final result transfer |
+| Signal | Direction | Width | Contract |
+|---|---|---:|---|
+| `start` | input | 1 | Start the matrix multiplication; accepted only in IDLE |
+| `busy` | output | 1 | High in COMPUTE and DRAIN |
+| `done` | output | 1 | One-cycle high indication in DONE after all 64 outputs have been written |
 
-The controller must define and verify behavior for `start` while busy and `start` before both matrices are loaded. Day 2 will specify whether these requests are ignored or otherwise reported.
+A new start invalidates the previous result. Start requests while not in IDLE are ignored. Computation uses the previously loaded A and B matrices.
 
-## 4. Result channel
+## 4. Result read channel
 
-| Signal | Direction | Initial width | Purpose |
-|---|---:|---:|---|
-| `result_valid` | output | 1 | Output result beat is valid |
-| `result_ready` | input | 1 | Consumer can accept a result beat |
-| `result_data` | output | 19 | Signed, full-precision matrix element |
+| Signal | Direction | Width | Contract |
+|---|---|---:|---|
+| `rd_en` | input | 1 | Request a result read |
+| `rd_addr` | input | 6 | Flat row-major C address 0–63 |
+| `rd_data` | output | 19 | Signed 19-bit result |
+| `rd_valid` | output | 1 | One-cycle pulse when `rd_data` is valid |
 
-Proposed transfer rule: a result element is consumed on a rising clock edge when `result_valid && result_ready` are both high. Results are delivered in row-major order. The 19-bit result is signed two's-complement and is not quantized or saturated in the initial version.
+A read is accepted when `rd_en` is high, `result_complete` is high, the FSM is in IDLE or DONE, and `start` is low. `rd_data` is captured on the accepting edge; `rd_valid` is asserted for the following cycle. The host samples `rd_data` when `rd_valid` is high. Reads during an incomplete computation are ignored.
 
-## 5. Interface assumptions to freeze on Day 2
+The C bank remains readable after `done` until a new input write or new start invalidates `result_complete`. Address mapping is `address = 8*row + column`.
 
-- Exact reset semantics and reset values.
-- Whether loading A and B is allowed in any order and how a new 64-beat load transaction is identified.
-- Whether `load_ready` can remain asserted continuously while the accelerator is idle.
-- Exact `start`, `busy`, and `done` timing.
-- Whether `busy` remains asserted during result streaming.
-- Output ordering and backpressure behavior.
-- Handling of invalid or incomplete transactions.
+## 5. Reset and data validity
 
-The interface is a proposal, not yet an RTL implementation. Do not write RTL against ambiguous cycle semantics; resolve the items above in the Day 2 architecture/specification review.
+Reset clears control state, counters, `product_valid`, `result_complete`, `rd_valid`, and accumulator registers. Matrix and product data arrays are not reset. The host must load A and B before starting; the product pipeline is only consumed when `product_valid` is high; the C bank is only readable when `result_complete` is high.
+
+## 6. Host sequencing requirements
+
+1. Assert `rst_n=0` for at least one active clock edge, then deassert it synchronously.
+2. Write all 64 elements of A and all 64 elements of B using `load_valid && load_ready` transfers.
+3. Assert `start` in IDLE for one rising edge.
+4. Wait for `done`.
+5. Read C entries using `rd_en` and `rd_addr`; wait for `rd_valid` before sampling each `rd_data`.
+6. Do not issue a load write and result read in the same cycle in the baseline testbench.
+
+## 7. Interface changes versus Day 1 proposal
+
+The Day 1 proposal used a result stream with `result_valid/result_ready`. Day 2 replaces that with `rd_en/rd_addr/rd_data/rd_valid`. The reason is to keep the initial controller and verification environment simple while still allowing all 64 outputs to be inspected. The final RTL must match this Day 2 contract unless a documented design review changes it.

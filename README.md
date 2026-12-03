@@ -24,11 +24,11 @@ All PPA and timing results must come from actual tool runs. No result is assumed
 | Timing analysis | OpenSTA / OpenROAD-integrated STA |
 | Automation | Python and Tcl |
 
-The 19-bit result width is the mathematical starting point for an exact sum of eight signed INT8 products. The detailed datapath, MAC parallelism, pipeline, and control implementation are Day 2 architecture decisions.
+The 19-bit result width is the mathematical starting point for an exact sum of eight signed INT8 products. The Day 2 architecture baseline is eight row-parallel MAC lanes, signed 16-bit products, signed 19-bit accumulators/results, a registered-product/accumulate pipeline, and a four-state controller. See [`docs/architecture.md`](docs/architecture.md).
 
 ## Interface proposal
 
-The initial interface is a simple load / compute / result-stream protocol rather than a full AXI interface. See [`docs/interface_contract.md`](docs/interface_contract.md). Cycle-level behavior and reset details must be finalized during Day 2 before RTL implementation.
+The Day 2 baseline uses a simple matrix-load interface, start/done control, and address-based synchronous result reads rather than a full AXI interface. The initial project commit was successfully pushed to the GitHub `main` branch. See [`docs/interface_contract.md`](docs/interface_contract.md) and [`docs/architecture.md`](docs/architecture.md).
 
 ## Technology and toolchain record
 
@@ -61,7 +61,7 @@ docs/            Scope, interface, technology, and project notes
 - [x] SKY130HD platform and primary Liberty/LEF configuration identified
 - [x] Actual available tool versions recorded
 - [x] Repository skeleton and Day 1 completion record prepared
-- [ ] Local Git initial commit (run on the EDA machine)
+- [x] Initial Git commit pushed to GitHub `main`
 - [ ] OpenROAD executable build and GCD smoke test (deferred)
 - [ ] Named RC extraction corner confirmation (deferred)
 
@@ -71,6 +71,19 @@ See [`docs/day1_completion_record.md`](docs/day1_completion_record.md) for the D
 
 Keep the original baseline configuration and raw reports. Change one major variable at a time in controlled experiments. Record the tool, platform, library, corner, constraints, and configuration for every QoR result. Never put estimated values in measured-results tables.
 
+## Day 2 architecture baseline
+
+- [x] Eight parallel MAC lanes, computing one output row at a time
+- [x] Signed 16-bit product and signed 19-bit accumulator/output
+- [x] Register-based logical A/B/C storage organization
+- [x] Registered-product stage followed by accumulation stage
+- [x] Eight issue cycles plus one DRAIN cycle per output row (72 compute/drain cycles total)
+- [x] IDLE / COMPUTE / DRAIN / DONE FSM
+- [x] Load/start/address-based result-read interface contract
+- [x] Timing endpoint groups and candidate critical paths documented
+
+See [`docs/day2_completion_record.md`](docs/day2_completion_record.md) for the Day 2 closeout.
+
 ## Next milestone
 
-**Day 2:** define the microarchitecture, including MAC parallelism, accumulator sizing, data movement, control FSM, and pipeline strategy. Refine and freeze the interface contract before coding RTL.
+**Day 3:** implement the multiplier and eight-lane datapath in synthesizable SystemVerilog, following the signed-width, operand-selection, product-pipeline, and accumulator rules in `docs/architecture.md`.
