@@ -1,0 +1,1037 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+
+-- Running command `
+read_verilog -sv rtl/int8_multiplier.sv rtl/mac_lane.sv rtl/mac_array_8lane.sv rtl/matmul_controller.sv rtl/int8_matmul_accelerator.sv;
+hierarchy -check -top int8_matmul_accelerator;
+proc;
+opt;
+check;
+stat;
+' --
+
+1. Executing Verilog-2005 frontend: rtl/int8_multiplier.sv
+Parsing SystemVerilog input from `rtl/int8_multiplier.sv' to AST representation.
+Generating RTLIL representation for module `\int8_multiplier'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: rtl/mac_lane.sv
+Parsing SystemVerilog input from `rtl/mac_lane.sv' to AST representation.
+Generating RTLIL representation for module `\mac_lane'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: rtl/mac_array_8lane.sv
+Parsing SystemVerilog input from `rtl/mac_array_8lane.sv' to AST representation.
+Generating RTLIL representation for module `\mac_array_8lane'.
+Successfully finished Verilog frontend.
+
+4. Executing Verilog-2005 frontend: rtl/matmul_controller.sv
+Parsing SystemVerilog input from `rtl/matmul_controller.sv' to AST representation.
+Generating RTLIL representation for module `\matmul_controller'.
+Successfully finished Verilog frontend.
+
+5. Executing Verilog-2005 frontend: rtl/int8_matmul_accelerator.sv
+Parsing SystemVerilog input from `rtl/int8_matmul_accelerator.sv' to AST representation.
+Generating RTLIL representation for module `\int8_matmul_accelerator'.
+Successfully finished Verilog frontend.
+
+6. Executing HIERARCHY pass (managing design hierarchy).
+
+6.1. Analyzing design hierarchy..
+Top module:  \int8_matmul_accelerator
+Used module:     \mac_array_8lane
+Used module:         \mac_lane
+Used module:             \int8_multiplier
+Used module:     \matmul_controller
+Parameter \DATA_WIDTH = 8
+
+6.2. Executing AST frontend in derive mode using pre-parsed AST for module `\int8_multiplier'.
+Parameter \DATA_WIDTH = 8
+Generating RTLIL representation for module `$paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000'.
+Parameter \DATA_WIDTH = 8
+Parameter \ACC_WIDTH = 19
+
+6.3. Executing AST frontend in derive mode using pre-parsed AST for module `\mac_lane'.
+Parameter \DATA_WIDTH = 8
+Parameter \ACC_WIDTH = 19
+Generating RTLIL representation for module `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane'.
+Parameter \DATA_WIDTH = 8
+Parameter \ACC_WIDTH = 19
+Found cached RTLIL representation for module `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane'.
+Parameter \DATA_WIDTH = 8
+Parameter \ACC_WIDTH = 19
+Found cached RTLIL representation for module `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane'.
+Parameter \DATA_WIDTH = 8
+Parameter \ACC_WIDTH = 19
+Found cached RTLIL representation for module `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane'.
+Parameter \DATA_WIDTH = 8
+Parameter \ACC_WIDTH = 19
+Found cached RTLIL representation for module `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane'.
+Parameter \DATA_WIDTH = 8
+Parameter \ACC_WIDTH = 19
+Found cached RTLIL representation for module `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane'.
+Parameter \DATA_WIDTH = 8
+Parameter \ACC_WIDTH = 19
+Found cached RTLIL representation for module `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane'.
+Parameter \DATA_WIDTH = 8
+Parameter \ACC_WIDTH = 19
+Found cached RTLIL representation for module `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane'.
+Parameter \LANES = 8
+Parameter \DATA_WIDTH = 8
+Parameter \ACC_WIDTH = 19
+
+6.4. Executing AST frontend in derive mode using pre-parsed AST for module `\mac_array_8lane'.
+Parameter \LANES = 8
+Parameter \DATA_WIDTH = 8
+Parameter \ACC_WIDTH = 19
+Generating RTLIL representation for module `$paramod$f64236c5eff3cae4656f56f38c5989fde8e59d84\mac_array_8lane'.
+Parameter \MATRIX_SIZE = 8
+Parameter \INDEX_WIDTH = 3
+
+6.5. Executing AST frontend in derive mode using pre-parsed AST for module `\matmul_controller'.
+Parameter \MATRIX_SIZE = 8
+Parameter \INDEX_WIDTH = 3
+Generating RTLIL representation for module `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller'.
+
+6.6. Analyzing design hierarchy..
+Top module:  \int8_matmul_accelerator
+Used module:     $paramod$f64236c5eff3cae4656f56f38c5989fde8e59d84\mac_array_8lane
+Used module:         \mac_lane
+Used module:             $paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000
+Used module:     $paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller
+Parameter \DATA_WIDTH = 8
+Parameter \ACC_WIDTH = 19
+Found cached RTLIL representation for module `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane'.
+Parameter \DATA_WIDTH = 8
+Parameter \ACC_WIDTH = 19
+Found cached RTLIL representation for module `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane'.
+Parameter \DATA_WIDTH = 8
+Parameter \ACC_WIDTH = 19
+Found cached RTLIL representation for module `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane'.
+Parameter \DATA_WIDTH = 8
+Parameter \ACC_WIDTH = 19
+Found cached RTLIL representation for module `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane'.
+Parameter \DATA_WIDTH = 8
+Parameter \ACC_WIDTH = 19
+Found cached RTLIL representation for module `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane'.
+Parameter \DATA_WIDTH = 8
+Parameter \ACC_WIDTH = 19
+Found cached RTLIL representation for module `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane'.
+Parameter \DATA_WIDTH = 8
+Parameter \ACC_WIDTH = 19
+Found cached RTLIL representation for module `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane'.
+Parameter \DATA_WIDTH = 8
+Parameter \ACC_WIDTH = 19
+Found cached RTLIL representation for module `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane'.
+
+6.7. Analyzing design hierarchy..
+Top module:  \int8_matmul_accelerator
+Used module:     $paramod$f64236c5eff3cae4656f56f38c5989fde8e59d84\mac_array_8lane
+Used module:         $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane
+Used module:             \int8_multiplier
+Used module:     $paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller
+Parameter \DATA_WIDTH = 8
+Found cached RTLIL representation for module `$paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000'.
+
+6.8. Analyzing design hierarchy..
+Top module:  \int8_matmul_accelerator
+Used module:     $paramod$f64236c5eff3cae4656f56f38c5989fde8e59d84\mac_array_8lane
+Used module:         $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane
+Used module:             $paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000
+Used module:     $paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller
+
+6.9. Analyzing design hierarchy..
+Top module:  \int8_matmul_accelerator
+Used module:     $paramod$f64236c5eff3cae4656f56f38c5989fde8e59d84\mac_array_8lane
+Used module:         $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane
+Used module:             $paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000
+Used module:     $paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller
+Removing unused module `\matmul_controller'.
+Removing unused module `\mac_array_8lane'.
+Removing unused module `\mac_lane'.
+Removing unused module `\int8_multiplier'.
+Removed 4 unused modules.
+
+7. Executing PROC pass (convert processes to netlists).
+
+7.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+7.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $proc$rtl/int8_matmul_accelerator.sv:231$215 in module int8_matmul_accelerator.
+Marked 2 switch rules as full_case in process $proc$rtl/int8_matmul_accelerator.sv:206$212 in module int8_matmul_accelerator.
+Marked 2 switch rules as full_case in process $proc$rtl/int8_matmul_accelerator.sv:181$119 in module int8_matmul_accelerator.
+Marked 3 switch rules as full_case in process $proc$rtl/int8_matmul_accelerator.sv:75$50 in module int8_matmul_accelerator.
+Marked 5 switch rules as full_case in process $proc$rtl/matmul_controller.sv:137$241 in module $paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.
+Marked 4 switch rules as full_case in process $proc$rtl/matmul_controller.sv:0$237 in module $paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.
+Marked 2 switch rules as full_case in process $proc$rtl/mac_lane.sv:49$226 in module $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane.
+Removed a total of 0 dead cases.
+
+7.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 3 redundant assignments.
+Promoted 54 assignments to connections.
+
+7.4. Executing PROC_INIT pass (extract init attributes).
+
+7.5. Executing PROC_ARST pass (detect async resets in processes).
+
+7.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~24 debug messages>
+
+7.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:231$215'.
+     1/2: $0\rd_valid[0:0]
+     2/2: $0\rd_data[18:0]
+Creating decoders for process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:206$212'.
+     1/1: $0\result_valid[0:0]
+Creating decoders for process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+     1/50: $2$fordecl_block$30.lane[31:0]$171
+     2/50: $2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$43_EN[18:0]$195
+     3/50: $2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$43_DATA[18:0]$194
+     4/50: $2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$43_ADDR[31:0]$193
+     5/50: $2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$42_EN[18:0]$192
+     6/50: $2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$42_DATA[18:0]$191
+     7/50: $2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$42_ADDR[31:0]$190
+     8/50: $2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$41_EN[18:0]$189
+     9/50: $2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$41_DATA[18:0]$188
+    10/50: $2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$41_ADDR[31:0]$187
+    11/50: $2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$40_EN[18:0]$186
+    12/50: $2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$40_DATA[18:0]$185
+    13/50: $2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$40_ADDR[31:0]$184
+    14/50: $2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$39_EN[18:0]$183
+    15/50: $2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$39_DATA[18:0]$182
+    16/50: $2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$39_ADDR[31:0]$181
+    17/50: $2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$38_EN[18:0]$180
+    18/50: $2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$38_DATA[18:0]$179
+    19/50: $2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$38_ADDR[31:0]$178
+    20/50: $2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$37_EN[18:0]$177
+    21/50: $2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$37_DATA[18:0]$176
+    22/50: $2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$37_ADDR[31:0]$175
+    23/50: $2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$36_EN[18:0]$174
+    24/50: $2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$36_DATA[18:0]$173
+    25/50: $2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$36_ADDR[31:0]$172
+    26/50: $1$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$43_EN[18:0]$170
+    27/50: $1$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$43_DATA[18:0]$169
+    28/50: $1$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$43_ADDR[31:0]$168
+    29/50: $1$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$42_EN[18:0]$167
+    30/50: $1$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$42_DATA[18:0]$166
+    31/50: $1$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$42_ADDR[31:0]$165
+    32/50: $1$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$41_EN[18:0]$164
+    33/50: $1$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$41_DATA[18:0]$163
+    34/50: $1$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$41_ADDR[31:0]$162
+    35/50: $1$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$40_EN[18:0]$161
+    36/50: $1$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$40_DATA[18:0]$160
+    37/50: $1$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$40_ADDR[31:0]$159
+    38/50: $1$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$39_EN[18:0]$158
+    39/50: $1$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$39_DATA[18:0]$157
+    40/50: $1$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$39_ADDR[31:0]$156
+    41/50: $1$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$38_EN[18:0]$155
+    42/50: $1$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$38_DATA[18:0]$154
+    43/50: $1$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$38_ADDR[31:0]$153
+    44/50: $1$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$37_EN[18:0]$152
+    45/50: $1$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$37_DATA[18:0]$151
+    46/50: $1$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$37_ADDR[31:0]$150
+    47/50: $1$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$36_EN[18:0]$149
+    48/50: $1$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$36_DATA[18:0]$148
+    49/50: $1$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$36_ADDR[31:0]$147
+    50/50: $1$fordecl_block$30.lane[31:0]$146
+Creating decoders for process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:0$109'.
+Creating decoders for process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:75$50'.
+     1/30: $3$lookahead\a_written$48[63:0]$92
+     2/30: $3$bitselwrite$pos$rtl/int8_matmul_accelerator.sv:89$32[5:0]$84
+     3/30: $3$memwr$\a_mem$rtl/int8_matmul_accelerator.sv:88$34_EN[7:0]$88
+     4/30: $3$memwr$\a_mem$rtl/int8_matmul_accelerator.sv:88$34_DATA[7:0]$87
+     5/30: $3$memwr$\a_mem$rtl/int8_matmul_accelerator.sv:88$34_ADDR[5:0]$86
+     6/30: $3$lookahead\b_written$49[63:0]$93
+     7/30: $3$memwr$\b_mem$rtl/int8_matmul_accelerator.sv:95$35_EN[7:0]$91
+     8/30: $3$memwr$\b_mem$rtl/int8_matmul_accelerator.sv:95$35_DATA[7:0]$90
+     9/30: $3$memwr$\b_mem$rtl/int8_matmul_accelerator.sv:95$35_ADDR[5:0]$89
+    10/30: $3$bitselwrite$pos$rtl/int8_matmul_accelerator.sv:96$33[5:0]$85
+    11/30: $2$lookahead\b_written$49[63:0]$82
+    12/30: $2$lookahead\a_written$48[63:0]$81
+    13/30: $2$memwr$\b_mem$rtl/int8_matmul_accelerator.sv:95$35_EN[7:0]$80
+    14/30: $2$memwr$\b_mem$rtl/int8_matmul_accelerator.sv:95$35_DATA[7:0]$79
+    15/30: $2$memwr$\b_mem$rtl/int8_matmul_accelerator.sv:95$35_ADDR[5:0]$78
+    16/30: $2$memwr$\a_mem$rtl/int8_matmul_accelerator.sv:88$34_EN[7:0]$77
+    17/30: $2$memwr$\a_mem$rtl/int8_matmul_accelerator.sv:88$34_DATA[7:0]$76
+    18/30: $2$memwr$\a_mem$rtl/int8_matmul_accelerator.sv:88$34_ADDR[5:0]$75
+    19/30: $2$bitselwrite$pos$rtl/int8_matmul_accelerator.sv:96$33[5:0]$74
+    20/30: $2$bitselwrite$pos$rtl/int8_matmul_accelerator.sv:89$32[5:0]$73
+    21/30: $1$lookahead\b_written$49[63:0]$71
+    22/30: $1$lookahead\a_written$48[63:0]$70
+    23/30: $1$memwr$\b_mem$rtl/int8_matmul_accelerator.sv:95$35_EN[7:0]$69
+    24/30: $1$memwr$\b_mem$rtl/int8_matmul_accelerator.sv:95$35_DATA[7:0]$68
+    25/30: $1$memwr$\b_mem$rtl/int8_matmul_accelerator.sv:95$35_ADDR[5:0]$67
+    26/30: $1$memwr$\a_mem$rtl/int8_matmul_accelerator.sv:88$34_EN[7:0]$66
+    27/30: $1$memwr$\a_mem$rtl/int8_matmul_accelerator.sv:88$34_DATA[7:0]$65
+    28/30: $1$memwr$\a_mem$rtl/int8_matmul_accelerator.sv:88$34_ADDR[5:0]$64
+    29/30: $1$bitselwrite$pos$rtl/int8_matmul_accelerator.sv:96$33[5:0]$63
+    30/30: $1$bitselwrite$pos$rtl/int8_matmul_accelerator.sv:89$32[5:0]$62
+Creating decoders for process `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.$proc$rtl/matmul_controller.sv:137$241'.
+     1/3: $0\state[2:0]
+     2/3: $0\k_idx[2:0]
+     3/3: $0\row_idx[2:0]
+Creating decoders for process `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.$proc$rtl/matmul_controller.sv:0$237'.
+     1/10: $4\next_state[2:0]
+     2/10: $3\next_state[2:0]
+     3/10: $2\next_state[2:0]
+     4/10: $1\next_state[2:0]
+     5/10: $1\load_enable[0:0]
+     6/10: $1\store_row_en[0:0]
+     7/10: $1\mac_acc_clear[0:0]
+     8/10: $1\mac_input_valid[0:0]
+     9/10: $1\done[0:0]
+    10/10: $1\busy[0:0]
+Creating decoders for process `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane.$proc$rtl/mac_lane.sv:49$226'.
+     1/3: $0\product_valid_pipe[0:0]
+     2/3: $0\product_pipe[15:0]
+     3/3: $0\acc[18:0]
+Creating decoders for process `$paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$rtl/int8_multiplier.sv:0$224'.
+
+7.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\int8_matmul_accelerator.\b_vec' from process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:0$109'.
+No latch inferred for signal `\int8_matmul_accelerator.$fordecl_block$28.lane' from process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:0$109'.
+No latch inferred for signal `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.\load_enable' from process `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.$proc$rtl/matmul_controller.sv:0$237'.
+No latch inferred for signal `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.\busy' from process `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.$proc$rtl/matmul_controller.sv:0$237'.
+No latch inferred for signal `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.\done' from process `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.$proc$rtl/matmul_controller.sv:0$237'.
+No latch inferred for signal `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.\mac_input_valid' from process `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.$proc$rtl/matmul_controller.sv:0$237'.
+No latch inferred for signal `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.\mac_acc_clear' from process `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.$proc$rtl/matmul_controller.sv:0$237'.
+No latch inferred for signal `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.\store_row_en' from process `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.$proc$rtl/matmul_controller.sv:0$237'.
+No latch inferred for signal `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.\next_state' from process `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.$proc$rtl/matmul_controller.sv:0$237'.
+No latch inferred for signal `$paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000.\product' from process `$paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$rtl/int8_multiplier.sv:0$224'.
+
+7.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\int8_matmul_accelerator.\rd_data' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:231$215'.
+  created $dff cell `$procdff$782' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.\rd_valid' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:231$215'.
+  created $dff cell `$procdff$783' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.\result_valid' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:206$212'.
+  created $dff cell `$procdff$784' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$fordecl_block$30.lane' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+  created $dff cell `$procdff$785' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$36_ADDR' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+  created $dff cell `$procdff$786' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$36_DATA' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+  created $dff cell `$procdff$787' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$36_EN' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+  created $dff cell `$procdff$788' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$37_ADDR' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+  created $dff cell `$procdff$789' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$37_DATA' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+  created $dff cell `$procdff$790' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$37_EN' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+  created $dff cell `$procdff$791' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$38_ADDR' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+  created $dff cell `$procdff$792' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$38_DATA' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+  created $dff cell `$procdff$793' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$38_EN' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+  created $dff cell `$procdff$794' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$39_ADDR' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+  created $dff cell `$procdff$795' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$39_DATA' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+  created $dff cell `$procdff$796' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$39_EN' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+  created $dff cell `$procdff$797' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$40_ADDR' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+  created $dff cell `$procdff$798' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$40_DATA' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+  created $dff cell `$procdff$799' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$40_EN' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+  created $dff cell `$procdff$800' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$41_ADDR' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+  created $dff cell `$procdff$801' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$41_DATA' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+  created $dff cell `$procdff$802' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$41_EN' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+  created $dff cell `$procdff$803' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$42_ADDR' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+  created $dff cell `$procdff$804' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$42_DATA' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+  created $dff cell `$procdff$805' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$42_EN' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+  created $dff cell `$procdff$806' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$43_ADDR' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+  created $dff cell `$procdff$807' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$43_DATA' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+  created $dff cell `$procdff$808' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$43_EN' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+  created $dff cell `$procdff$809' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.\a_written' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:75$50'.
+  created $dff cell `$procdff$810' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.\b_written' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:75$50'.
+  created $dff cell `$procdff$811' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$bitselwrite$pos$rtl/int8_matmul_accelerator.sv:89$32' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:75$50'.
+  created $dff cell `$procdff$812' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$bitselwrite$pos$rtl/int8_matmul_accelerator.sv:96$33' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:75$50'.
+  created $dff cell `$procdff$813' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\a_mem$rtl/int8_matmul_accelerator.sv:88$34_ADDR' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:75$50'.
+  created $dff cell `$procdff$814' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\a_mem$rtl/int8_matmul_accelerator.sv:88$34_DATA' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:75$50'.
+  created $dff cell `$procdff$815' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\a_mem$rtl/int8_matmul_accelerator.sv:88$34_EN' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:75$50'.
+  created $dff cell `$procdff$816' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\b_mem$rtl/int8_matmul_accelerator.sv:95$35_ADDR' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:75$50'.
+  created $dff cell `$procdff$817' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\b_mem$rtl/int8_matmul_accelerator.sv:95$35_DATA' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:75$50'.
+  created $dff cell `$procdff$818' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\b_mem$rtl/int8_matmul_accelerator.sv:95$35_EN' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:75$50'.
+  created $dff cell `$procdff$819' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$lookahead\a_written$48' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:75$50'.
+  created $dff cell `$procdff$820' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$lookahead\b_written$49' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:75$50'.
+  created $dff cell `$procdff$821' with positive edge clock.
+Creating register for signal `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.\row_idx' using process `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.$proc$rtl/matmul_controller.sv:137$241'.
+  created $dff cell `$procdff$822' with positive edge clock.
+Creating register for signal `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.\k_idx' using process `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.$proc$rtl/matmul_controller.sv:137$241'.
+  created $dff cell `$procdff$823' with positive edge clock.
+Creating register for signal `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.\state' using process `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.$proc$rtl/matmul_controller.sv:137$241'.
+  created $dff cell `$procdff$824' with positive edge clock.
+Creating register for signal `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane.\acc' using process `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane.$proc$rtl/mac_lane.sv:49$226'.
+  created $dff cell `$procdff$825' with positive edge clock.
+Creating register for signal `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane.\product_pipe' using process `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane.$proc$rtl/mac_lane.sv:49$226'.
+  created $dff cell `$procdff$826' with positive edge clock.
+Creating register for signal `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane.\product_valid_pipe' using process `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane.$proc$rtl/mac_lane.sv:49$226'.
+  created $dff cell `$procdff$827' with positive edge clock.
+
+7.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+7.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 2 empty switches in `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:231$215'.
+Removing empty process `int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:231$215'.
+Found and cleaned up 3 empty switches in `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:206$212'.
+Removing empty process `int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:206$212'.
+Found and cleaned up 2 empty switches in `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+Removing empty process `int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+Removing empty process `int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:0$109'.
+Found and cleaned up 3 empty switches in `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:75$50'.
+Removing empty process `int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:75$50'.
+Found and cleaned up 6 empty switches in `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.$proc$rtl/matmul_controller.sv:137$241'.
+Removing empty process `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.$proc$rtl/matmul_controller.sv:137$241'.
+Found and cleaned up 4 empty switches in `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.$proc$rtl/matmul_controller.sv:0$237'.
+Removing empty process `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.$proc$rtl/matmul_controller.sv:0$237'.
+Found and cleaned up 4 empty switches in `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane.$proc$rtl/mac_lane.sv:49$226'.
+Removing empty process `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane.$proc$rtl/mac_lane.sv:49$226'.
+Removing empty process `$paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$rtl/int8_multiplier.sv:0$224'.
+Cleaned up 24 empty switches.
+
+7.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module int8_matmul_accelerator.
+<suppressed ~94 debug messages>
+Optimizing module $paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.
+<suppressed ~8 debug messages>
+Optimizing module $paramod$f64236c5eff3cae4656f56f38c5989fde8e59d84\mac_array_8lane.
+Optimizing module $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane.
+<suppressed ~3 debug messages>
+Optimizing module $paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000.
+
+8. Executing OPT pass (performing simple optimizations).
+
+8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module int8_matmul_accelerator.
+<suppressed ~17 debug messages>
+Optimizing module $paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.
+Optimizing module $paramod$f64236c5eff3cae4656f56f38c5989fde8e59d84\mac_array_8lane.
+Optimizing module $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane.
+Optimizing module $paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000.
+
+8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\int8_matmul_accelerator'.
+<suppressed ~45 debug messages>
+Finding identical cells in module `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller'.
+<suppressed ~45 debug messages>
+Finding identical cells in module `$paramod$f64236c5eff3cae4656f56f38c5989fde8e59d84\mac_array_8lane'.
+Finding identical cells in module `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane'.
+Finding identical cells in module `$paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000'.
+Removed a total of 30 cells.
+
+8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \int8_matmul_accelerator..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 1/2 on $mux $procmux$670.
+    dead port 2/2 on $mux $procmux$670.
+    dead port 1/2 on $mux $procmux$667.
+    dead port 2/2 on $mux $procmux$667.
+    dead port 1/2 on $mux $procmux$640.
+    dead port 2/2 on $mux $procmux$640.
+    dead port 1/2 on $mux $procmux$637.
+    dead port 2/2 on $mux $procmux$637.
+    dead port 1/2 on $mux $procmux$634.
+    dead port 2/2 on $mux $procmux$634.
+    dead port 1/2 on $mux $procmux$631.
+    dead port 2/2 on $mux $procmux$631.
+    dead port 2/2 on $mux $procmux$628.
+    dead port 2/2 on $mux $procmux$622.
+    dead port 2/2 on $mux $procmux$616.
+    dead port 2/2 on $mux $procmux$610.
+    dead port 2/2 on $mux $procmux$604.
+    dead port 2/2 on $mux $procmux$598.
+    dead port 2/2 on $mux $procmux$592.
+    dead port 2/2 on $mux $procmux$586.
+    dead port 1/2 on $mux $procmux$580.
+    dead port 2/2 on $mux $procmux$580.
+    dead port 1/2 on $mux $procmux$577.
+    dead port 2/2 on $mux $procmux$577.
+    dead port 1/2 on $mux $procmux$575.
+    dead port 2/2 on $mux $procmux$575.
+    dead port 2/2 on $mux $procmux$571.
+    dead port 2/2 on $mux $procmux$568.
+    dead port 2/2 on $mux $procmux$562.
+    dead port 2/2 on $mux $procmux$559.
+    dead port 2/2 on $mux $procmux$553.
+    dead port 2/2 on $mux $procmux$550.
+    dead port 2/2 on $mux $procmux$544.
+    dead port 2/2 on $mux $procmux$541.
+    dead port 2/2 on $mux $procmux$535.
+    dead port 2/2 on $mux $procmux$532.
+    dead port 2/2 on $mux $procmux$526.
+    dead port 2/2 on $mux $procmux$523.
+    dead port 2/2 on $mux $procmux$517.
+    dead port 2/2 on $mux $procmux$514.
+    dead port 1/2 on $mux $procmux$508.
+    dead port 2/2 on $mux $procmux$508.
+    dead port 1/2 on $mux $procmux$505.
+    dead port 2/2 on $mux $procmux$505.
+    dead port 1/2 on $mux $procmux$503.
+    dead port 2/2 on $mux $procmux$503.
+    dead port 2/2 on $mux $procmux$499.
+    dead port 2/2 on $mux $procmux$496.
+    dead port 2/2 on $mux $procmux$415.
+    dead port 2/2 on $mux $procmux$409.
+    dead port 2/2 on $mux $procmux$403.
+    dead port 2/2 on $mux $procmux$397.
+    dead port 2/2 on $mux $procmux$391.
+    dead port 2/2 on $mux $procmux$385.
+    dead port 2/2 on $mux $procmux$379.
+    dead port 2/2 on $mux $procmux$373.
+    dead port 2/2 on $mux $procmux$367.
+    dead port 2/2 on $mux $procmux$361.
+    dead port 2/2 on $mux $procmux$355.
+    dead port 2/2 on $mux $procmux$349.
+    dead port 2/2 on $mux $procmux$343.
+    dead port 2/2 on $mux $procmux$337.
+    dead port 2/2 on $mux $procmux$331.
+    dead port 2/2 on $mux $procmux$325.
+    dead port 2/2 on $mux $procmux$319.
+    dead port 2/2 on $mux $procmux$313.
+    dead port 2/2 on $mux $procmux$307.
+    dead port 2/2 on $mux $procmux$301.
+    dead port 2/2 on $mux $procmux$295.
+    dead port 2/2 on $mux $procmux$289.
+    dead port 2/2 on $mux $procmux$283.
+    dead port 2/2 on $mux $procmux$277.
+    dead port 2/2 on $mux $procmux$271.
+Running muxtree optimizer on module $paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 2/2 on $mux $procmux$725.
+    dead port 2/2 on $mux $procmux$715.
+    dead port 2/2 on $mux $procmux$706.
+Running muxtree optimizer on module $paramod$f64236c5eff3cae4656f56f38c5989fde8e59d84\mac_array_8lane..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 76 multiplexer ports.
+<suppressed ~48 debug messages>
+
+8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \int8_matmul_accelerator.
+    Consolidated identical input bits for $mux cell $procmux$548:
+      Old ports: A=8'00000000, B=8'11111111, Y=$procmux$548_Y
+      New ports: A=1'0, B=1'1, Y=$procmux$548_Y [0]
+      New connections: $procmux$548_Y [7:1] = { $procmux$548_Y [0] $procmux$548_Y [0] $procmux$548_Y [0] $procmux$548_Y [0] $procmux$548_Y [0] $procmux$548_Y [0] $procmux$548_Y [0] }
+    Consolidated identical input bits for $mux cell $procmux$512:
+      Old ports: A=8'11111111, B=8'00000000, Y=$procmux$512_Y
+      New ports: A=1'1, B=1'0, Y=$procmux$512_Y [0]
+      New connections: $procmux$512_Y [7:1] = { $procmux$512_Y [0] $procmux$512_Y [0] $procmux$512_Y [0] $procmux$512_Y [0] $procmux$512_Y [0] $procmux$512_Y [0] $procmux$512_Y [0] }
+    Consolidated identical input bits for $mux cell $procmux$400:
+      Old ports: A=19'0000000000000000000, B=19'1111111111111111111, Y=$procmux$400_Y
+      New ports: A=1'0, B=1'1, Y=$procmux$400_Y [0]
+      New connections: $procmux$400_Y [18:1] = { $procmux$400_Y [0] $procmux$400_Y [0] $procmux$400_Y [0] $procmux$400_Y [0] $procmux$400_Y [0] $procmux$400_Y [0] $procmux$400_Y [0] $procmux$400_Y [0] $procmux$400_Y [0] $procmux$400_Y [0] $procmux$400_Y [0] $procmux$400_Y [0] $procmux$400_Y [0] $procmux$400_Y [0] $procmux$400_Y [0] $procmux$400_Y [0] $procmux$400_Y [0] $procmux$400_Y [0] }
+    Consolidated identical input bits for $mux cell $procmux$382:
+      Old ports: A=19'0000000000000000000, B=19'1111111111111111111, Y=$procmux$382_Y
+      New ports: A=1'0, B=1'1, Y=$procmux$382_Y [0]
+      New connections: $procmux$382_Y [18:1] = { $procmux$382_Y [0] $procmux$382_Y [0] $procmux$382_Y [0] $procmux$382_Y [0] $procmux$382_Y [0] $procmux$382_Y [0] $procmux$382_Y [0] $procmux$382_Y [0] $procmux$382_Y [0] $procmux$382_Y [0] $procmux$382_Y [0] $procmux$382_Y [0] $procmux$382_Y [0] $procmux$382_Y [0] $procmux$382_Y [0] $procmux$382_Y [0] $procmux$382_Y [0] $procmux$382_Y [0] }
+    Consolidated identical input bits for $mux cell $procmux$364:
+      Old ports: A=19'0000000000000000000, B=19'1111111111111111111, Y=$procmux$364_Y
+      New ports: A=1'0, B=1'1, Y=$procmux$364_Y [0]
+      New connections: $procmux$364_Y [18:1] = { $procmux$364_Y [0] $procmux$364_Y [0] $procmux$364_Y [0] $procmux$364_Y [0] $procmux$364_Y [0] $procmux$364_Y [0] $procmux$364_Y [0] $procmux$364_Y [0] $procmux$364_Y [0] $procmux$364_Y [0] $procmux$364_Y [0] $procmux$364_Y [0] $procmux$364_Y [0] $procmux$364_Y [0] $procmux$364_Y [0] $procmux$364_Y [0] $procmux$364_Y [0] $procmux$364_Y [0] }
+    Consolidated identical input bits for $mux cell $procmux$346:
+      Old ports: A=19'0000000000000000000, B=19'1111111111111111111, Y=$procmux$346_Y
+      New ports: A=1'0, B=1'1, Y=$procmux$346_Y [0]
+      New connections: $procmux$346_Y [18:1] = { $procmux$346_Y [0] $procmux$346_Y [0] $procmux$346_Y [0] $procmux$346_Y [0] $procmux$346_Y [0] $procmux$346_Y [0] $procmux$346_Y [0] $procmux$346_Y [0] $procmux$346_Y [0] $procmux$346_Y [0] $procmux$346_Y [0] $procmux$346_Y [0] $procmux$346_Y [0] $procmux$346_Y [0] $procmux$346_Y [0] $procmux$346_Y [0] $procmux$346_Y [0] $procmux$346_Y [0] }
+    Consolidated identical input bits for $mux cell $procmux$328:
+      Old ports: A=19'0000000000000000000, B=19'1111111111111111111, Y=$procmux$328_Y
+      New ports: A=1'0, B=1'1, Y=$procmux$328_Y [0]
+      New connections: $procmux$328_Y [18:1] = { $procmux$328_Y [0] $procmux$328_Y [0] $procmux$328_Y [0] $procmux$328_Y [0] $procmux$328_Y [0] $procmux$328_Y [0] $procmux$328_Y [0] $procmux$328_Y [0] $procmux$328_Y [0] $procmux$328_Y [0] $procmux$328_Y [0] $procmux$328_Y [0] $procmux$328_Y [0] $procmux$328_Y [0] $procmux$328_Y [0] $procmux$328_Y [0] $procmux$328_Y [0] $procmux$328_Y [0] }
+    Consolidated identical input bits for $mux cell $procmux$310:
+      Old ports: A=19'0000000000000000000, B=19'1111111111111111111, Y=$procmux$310_Y
+      New ports: A=1'0, B=1'1, Y=$procmux$310_Y [0]
+      New connections: $procmux$310_Y [18:1] = { $procmux$310_Y [0] $procmux$310_Y [0] $procmux$310_Y [0] $procmux$310_Y [0] $procmux$310_Y [0] $procmux$310_Y [0] $procmux$310_Y [0] $procmux$310_Y [0] $procmux$310_Y [0] $procmux$310_Y [0] $procmux$310_Y [0] $procmux$310_Y [0] $procmux$310_Y [0] $procmux$310_Y [0] $procmux$310_Y [0] $procmux$310_Y [0] $procmux$310_Y [0] $procmux$310_Y [0] }
+    Consolidated identical input bits for $mux cell $procmux$292:
+      Old ports: A=19'0000000000000000000, B=19'1111111111111111111, Y=$procmux$292_Y
+      New ports: A=1'0, B=1'1, Y=$procmux$292_Y [0]
+      New connections: $procmux$292_Y [18:1] = { $procmux$292_Y [0] $procmux$292_Y [0] $procmux$292_Y [0] $procmux$292_Y [0] $procmux$292_Y [0] $procmux$292_Y [0] $procmux$292_Y [0] $procmux$292_Y [0] $procmux$292_Y [0] $procmux$292_Y [0] $procmux$292_Y [0] $procmux$292_Y [0] $procmux$292_Y [0] $procmux$292_Y [0] $procmux$292_Y [0] $procmux$292_Y [0] $procmux$292_Y [0] $procmux$292_Y [0] }
+    Consolidated identical input bits for $mux cell $procmux$274:
+      Old ports: A=19'0000000000000000000, B=19'1111111111111111111, Y=$procmux$274_Y
+      New ports: A=1'0, B=1'1, Y=$procmux$274_Y [0]
+      New connections: $procmux$274_Y [18:1] = { $procmux$274_Y [0] $procmux$274_Y [0] $procmux$274_Y [0] $procmux$274_Y [0] $procmux$274_Y [0] $procmux$274_Y [0] $procmux$274_Y [0] $procmux$274_Y [0] $procmux$274_Y [0] $procmux$274_Y [0] $procmux$274_Y [0] $procmux$274_Y [0] $procmux$274_Y [0] $procmux$274_Y [0] $procmux$274_Y [0] $procmux$274_Y [0] $procmux$274_Y [0] $procmux$274_Y [0] }
+  Optimizing cells in module \int8_matmul_accelerator.
+    Consolidated identical input bits for $mux cell $procmux$481:
+      Old ports: A=19'0000000000000000000, B=$2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$36_EN[18:0]$174, Y=$procmux$481_Y
+      New ports: A=1'0, B=$procmux$400_Y [0], Y=$procmux$481_Y [0]
+      New connections: $procmux$481_Y [18:1] = { $procmux$481_Y [0] $procmux$481_Y [0] $procmux$481_Y [0] $procmux$481_Y [0] $procmux$481_Y [0] $procmux$481_Y [0] $procmux$481_Y [0] $procmux$481_Y [0] $procmux$481_Y [0] $procmux$481_Y [0] $procmux$481_Y [0] $procmux$481_Y [0] $procmux$481_Y [0] $procmux$481_Y [0] $procmux$481_Y [0] $procmux$481_Y [0] $procmux$481_Y [0] $procmux$481_Y [0] }
+    Consolidated identical input bits for $mux cell $procmux$472:
+      Old ports: A=19'0000000000000000000, B=$2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$37_EN[18:0]$177, Y=$procmux$472_Y
+      New ports: A=1'0, B=$procmux$382_Y [0], Y=$procmux$472_Y [0]
+      New connections: $procmux$472_Y [18:1] = { $procmux$472_Y [0] $procmux$472_Y [0] $procmux$472_Y [0] $procmux$472_Y [0] $procmux$472_Y [0] $procmux$472_Y [0] $procmux$472_Y [0] $procmux$472_Y [0] $procmux$472_Y [0] $procmux$472_Y [0] $procmux$472_Y [0] $procmux$472_Y [0] $procmux$472_Y [0] $procmux$472_Y [0] $procmux$472_Y [0] $procmux$472_Y [0] $procmux$472_Y [0] $procmux$472_Y [0] }
+    Consolidated identical input bits for $mux cell $procmux$463:
+      Old ports: A=19'0000000000000000000, B=$2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$38_EN[18:0]$180, Y=$procmux$463_Y
+      New ports: A=1'0, B=$procmux$364_Y [0], Y=$procmux$463_Y [0]
+      New connections: $procmux$463_Y [18:1] = { $procmux$463_Y [0] $procmux$463_Y [0] $procmux$463_Y [0] $procmux$463_Y [0] $procmux$463_Y [0] $procmux$463_Y [0] $procmux$463_Y [0] $procmux$463_Y [0] $procmux$463_Y [0] $procmux$463_Y [0] $procmux$463_Y [0] $procmux$463_Y [0] $procmux$463_Y [0] $procmux$463_Y [0] $procmux$463_Y [0] $procmux$463_Y [0] $procmux$463_Y [0] $procmux$463_Y [0] }
+    Consolidated identical input bits for $mux cell $procmux$454:
+      Old ports: A=19'0000000000000000000, B=$2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$39_EN[18:0]$183, Y=$procmux$454_Y
+      New ports: A=1'0, B=$procmux$346_Y [0], Y=$procmux$454_Y [0]
+      New connections: $procmux$454_Y [18:1] = { $procmux$454_Y [0] $procmux$454_Y [0] $procmux$454_Y [0] $procmux$454_Y [0] $procmux$454_Y [0] $procmux$454_Y [0] $procmux$454_Y [0] $procmux$454_Y [0] $procmux$454_Y [0] $procmux$454_Y [0] $procmux$454_Y [0] $procmux$454_Y [0] $procmux$454_Y [0] $procmux$454_Y [0] $procmux$454_Y [0] $procmux$454_Y [0] $procmux$454_Y [0] $procmux$454_Y [0] }
+    Consolidated identical input bits for $mux cell $procmux$445:
+      Old ports: A=19'0000000000000000000, B=$2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$40_EN[18:0]$186, Y=$procmux$445_Y
+      New ports: A=1'0, B=$procmux$328_Y [0], Y=$procmux$445_Y [0]
+      New connections: $procmux$445_Y [18:1] = { $procmux$445_Y [0] $procmux$445_Y [0] $procmux$445_Y [0] $procmux$445_Y [0] $procmux$445_Y [0] $procmux$445_Y [0] $procmux$445_Y [0] $procmux$445_Y [0] $procmux$445_Y [0] $procmux$445_Y [0] $procmux$445_Y [0] $procmux$445_Y [0] $procmux$445_Y [0] $procmux$445_Y [0] $procmux$445_Y [0] $procmux$445_Y [0] $procmux$445_Y [0] $procmux$445_Y [0] }
+    Consolidated identical input bits for $mux cell $procmux$436:
+      Old ports: A=19'0000000000000000000, B=$2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$41_EN[18:0]$189, Y=$procmux$436_Y
+      New ports: A=1'0, B=$procmux$310_Y [0], Y=$procmux$436_Y [0]
+      New connections: $procmux$436_Y [18:1] = { $procmux$436_Y [0] $procmux$436_Y [0] $procmux$436_Y [0] $procmux$436_Y [0] $procmux$436_Y [0] $procmux$436_Y [0] $procmux$436_Y [0] $procmux$436_Y [0] $procmux$436_Y [0] $procmux$436_Y [0] $procmux$436_Y [0] $procmux$436_Y [0] $procmux$436_Y [0] $procmux$436_Y [0] $procmux$436_Y [0] $procmux$436_Y [0] $procmux$436_Y [0] $procmux$436_Y [0] }
+    Consolidated identical input bits for $mux cell $procmux$427:
+      Old ports: A=19'0000000000000000000, B=$2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$42_EN[18:0]$192, Y=$procmux$427_Y
+      New ports: A=1'0, B=$procmux$292_Y [0], Y=$procmux$427_Y [0]
+      New connections: $procmux$427_Y [18:1] = { $procmux$427_Y [0] $procmux$427_Y [0] $procmux$427_Y [0] $procmux$427_Y [0] $procmux$427_Y [0] $procmux$427_Y [0] $procmux$427_Y [0] $procmux$427_Y [0] $procmux$427_Y [0] $procmux$427_Y [0] $procmux$427_Y [0] $procmux$427_Y [0] $procmux$427_Y [0] $procmux$427_Y [0] $procmux$427_Y [0] $procmux$427_Y [0] $procmux$427_Y [0] $procmux$427_Y [0] }
+    Consolidated identical input bits for $mux cell $procmux$418:
+      Old ports: A=19'0000000000000000000, B=$2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$43_EN[18:0]$195, Y=$procmux$418_Y
+      New ports: A=1'0, B=$procmux$274_Y [0], Y=$procmux$418_Y [0]
+      New connections: $procmux$418_Y [18:1] = { $procmux$418_Y [0] $procmux$418_Y [0] $procmux$418_Y [0] $procmux$418_Y [0] $procmux$418_Y [0] $procmux$418_Y [0] $procmux$418_Y [0] $procmux$418_Y [0] $procmux$418_Y [0] $procmux$418_Y [0] $procmux$418_Y [0] $procmux$418_Y [0] $procmux$418_Y [0] $procmux$418_Y [0] $procmux$418_Y [0] $procmux$418_Y [0] $procmux$418_Y [0] $procmux$418_Y [0] }
+    Consolidated identical input bits for $mux cell $procmux$613:
+      Old ports: A=8'00000000, B=$3$memwr$\a_mem$rtl/int8_matmul_accelerator.sv:88$34_EN[7:0]$88, Y=$procmux$613_Y
+      New ports: A=1'0, B=$procmux$512_Y [0], Y=$procmux$613_Y [0]
+      New connections: $procmux$613_Y [7:1] = { $procmux$613_Y [0] $procmux$613_Y [0] $procmux$613_Y [0] $procmux$613_Y [0] $procmux$613_Y [0] $procmux$613_Y [0] $procmux$613_Y [0] }
+    Consolidated identical input bits for $mux cell $procmux$595:
+      Old ports: A=8'00000000, B=$3$memwr$\b_mem$rtl/int8_matmul_accelerator.sv:95$35_EN[7:0]$91, Y=$procmux$595_Y
+      New ports: A=1'0, B=$procmux$548_Y [0], Y=$procmux$595_Y [0]
+      New connections: $procmux$595_Y [7:1] = { $procmux$595_Y [0] $procmux$595_Y [0] $procmux$595_Y [0] $procmux$595_Y [0] $procmux$595_Y [0] $procmux$595_Y [0] $procmux$595_Y [0] }
+  Optimizing cells in module \int8_matmul_accelerator.
+    Consolidated identical input bits for $mux cell $procmux$658:
+      Old ports: A=8'00000000, B=$2$memwr$\a_mem$rtl/int8_matmul_accelerator.sv:88$34_EN[7:0]$77, Y=$procmux$658_Y
+      New ports: A=1'0, B=$procmux$613_Y [0], Y=$procmux$658_Y [0]
+      New connections: $procmux$658_Y [7:1] = { $procmux$658_Y [0] $procmux$658_Y [0] $procmux$658_Y [0] $procmux$658_Y [0] $procmux$658_Y [0] $procmux$658_Y [0] $procmux$658_Y [0] }
+    Consolidated identical input bits for $mux cell $procmux$649:
+      Old ports: A=8'00000000, B=$2$memwr$\b_mem$rtl/int8_matmul_accelerator.sv:95$35_EN[7:0]$80, Y=$procmux$649_Y
+      New ports: A=1'0, B=$procmux$595_Y [0], Y=$procmux$649_Y [0]
+      New connections: $procmux$649_Y [7:1] = { $procmux$649_Y [0] $procmux$649_Y [0] $procmux$649_Y [0] $procmux$649_Y [0] $procmux$649_Y [0] $procmux$649_Y [0] $procmux$649_Y [0] }
+  Optimizing cells in module \int8_matmul_accelerator.
+  Optimizing cells in module $paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.
+    New ctrl vector for $pmux cell $procmux$762: $auto$opt_reduce.cc:137:opt_pmux$839
+  Optimizing cells in module $paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.
+  Optimizing cells in module $paramod$f64236c5eff3cae4656f56f38c5989fde8e59d84\mac_array_8lane.
+  Optimizing cells in module $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane.
+  Optimizing cells in module $paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000.
+Performed a total of 23 changes.
+
+8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\int8_matmul_accelerator'.
+<suppressed ~63 debug messages>
+Finding identical cells in module `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller'.
+Finding identical cells in module `$paramod$f64236c5eff3cae4656f56f38c5989fde8e59d84\mac_array_8lane'.
+Finding identical cells in module `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane'.
+Finding identical cells in module `$paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000'.
+Removed a total of 21 cells.
+
+8.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $procdff$810 ($dff) from module int8_matmul_accelerator (D = $2$lookahead\a_written$48[63:0]$81, Q = \a_written, rval = 64'0000000000000000000000000000000000000000000000000000000000000000).
+Adding SRST signal on $procdff$811 ($dff) from module int8_matmul_accelerator (D = $2$lookahead\b_written$49[63:0]$82, Q = \b_written, rval = 64'0000000000000000000000000000000000000000000000000000000000000000).
+Adding SRST signal on $procdff$782 ($dff) from module int8_matmul_accelerator (D = $procmux$254_Y, Q = \rd_data, rval = 19'0000000000000000000).
+Adding EN signal on $auto$ff.cc:266:slice$842 ($sdff) from module int8_matmul_accelerator (D = $memrd$\c_mem$rtl/int8_matmul_accelerator.sv:245$223_DATA, Q = \rd_data).
+Adding SRST signal on $procdff$783 ($dff) from module int8_matmul_accelerator (D = $logic_and$rtl/int8_matmul_accelerator.sv:242$219_Y, Q = \rd_valid, rval = 1'0).
+Adding SRST signal on $procdff$784 ($dff) from module int8_matmul_accelerator (D = $procmux$259_Y, Q = \result_valid, rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$845 ($sdff) from module int8_matmul_accelerator (D = 1'1, Q = \result_valid).
+Adding EN signal on $procdff$785 ($dff) from module int8_matmul_accelerator (D = $2$fordecl_block$30.lane[31:0]$171, Q = $fordecl_block$30.lane).
+Setting constant 1-bit at position 0 on $procdff$813 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 1 on $procdff$813 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 2 on $procdff$813 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 3 on $procdff$813 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 4 on $procdff$813 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 5 on $procdff$813 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 0 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 1 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 2 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 3 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 4 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 5 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 6 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 7 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 8 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 9 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 10 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 11 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 12 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 13 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 14 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 15 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 16 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 17 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 18 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 19 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 20 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 21 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 22 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 23 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 24 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 25 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 26 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 27 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 28 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 29 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 30 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 31 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 32 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 33 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 34 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 35 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 36 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 37 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 38 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 39 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 40 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 41 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 42 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 43 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 44 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 45 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 46 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 47 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 48 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 49 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 50 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 51 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 52 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 53 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 54 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 55 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 56 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 57 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 58 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 59 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 60 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 61 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 62 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 63 on $procdff$821 ($dff) from module int8_matmul_accelerator.
+Adding SRST signal on $procdff$822 ($dff) from module $paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller (D = $procmux$693_Y, Q = \row_idx, rval = 3'000).
+Adding EN signal on $auto$ff.cc:266:slice$852 ($sdff) from module $paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller (D = $procmux$688_Y, Q = \row_idx).
+Adding SRST signal on $procdff$823 ($dff) from module $paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller (D = $procmux$679_Y, Q = \k_idx, rval = 3'000).
+Adding EN signal on $auto$ff.cc:266:slice$862 ($sdff) from module $paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller (D = $procmux$677_Y, Q = \k_idx).
+Adding SRST signal on $procdff$824 ($dff) from module $paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller (D = \next_state, Q = \state, rval = 3'000).
+Adding SRST signal on $procdff$825 ($dff) from module $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane (D = $procmux$774_Y, Q = \acc, rval = 19'0000000000000000000).
+Adding EN signal on $auto$ff.cc:266:slice$869 ($sdff) from module $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane (D = $add$rtl/mac_lane.sv:77$228_Y, Q = \acc).
+Adding SRST signal on $procdff$826 ($dff) from module $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane (D = $procmux$769_Y, Q = \product_pipe, rval = 16'0000000000000000).
+Adding EN signal on $auto$ff.cc:266:slice$875 ($sdff) from module $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane (D = \product_comb, Q = \product_pipe).
+Adding SRST signal on $procdff$827 ($dff) from module $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane (D = \input_valid, Q = \product_valid_pipe, rval = 1'0).
+
+8.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \int8_matmul_accelerator..
+Finding unused cells or wires in module $paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller..
+Finding unused cells or wires in module $paramod$f64236c5eff3cae4656f56f38c5989fde8e59d84\mac_array_8lane..
+Finding unused cells or wires in module $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane..
+Finding unused cells or wires in module $paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000..
+Removed 52 unused cells and 512 unused wires.
+<suppressed ~58 debug messages>
+
+8.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane.
+Optimizing module $paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.
+Optimizing module $paramod$f64236c5eff3cae4656f56f38c5989fde8e59d84\mac_array_8lane.
+Optimizing module $paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000.
+Optimizing module int8_matmul_accelerator.
+
+8.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+8.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module $paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod$f64236c5eff3cae4656f56f38c5989fde8e59d84\mac_array_8lane..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module $paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \int8_matmul_accelerator..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~34 debug messages>
+
+8.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane.
+  Optimizing cells in module $paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.
+  Optimizing cells in module $paramod$f64236c5eff3cae4656f56f38c5989fde8e59d84\mac_array_8lane.
+  Optimizing cells in module $paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000.
+  Optimizing cells in module \int8_matmul_accelerator.
+Performed a total of 0 changes.
+
+8.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane'.
+Finding identical cells in module `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller'.
+<suppressed ~6 debug messages>
+Finding identical cells in module `$paramod$f64236c5eff3cae4656f56f38c5989fde8e59d84\mac_array_8lane'.
+Finding identical cells in module `$paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000'.
+Finding identical cells in module `\int8_matmul_accelerator'.
+Removed a total of 2 cells.
+
+8.13. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $auto$ff.cc:266:slice$868 ($sdff) from module $paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller (D = \next_state, Q = \state).
+Adding EN signal on $auto$ff.cc:266:slice$841 ($sdff) from module int8_matmul_accelerator (D = $or$rtl/int8_matmul_accelerator.sv:0$107_Y, Q = \b_written).
+Adding EN signal on $auto$ff.cc:266:slice$840 ($sdff) from module int8_matmul_accelerator (D = $or$rtl/int8_matmul_accelerator.sv:0$100_Y, Q = \a_written).
+
+8.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane..
+Finding unused cells or wires in module $paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller..
+Finding unused cells or wires in module $paramod$f64236c5eff3cae4656f56f38c5989fde8e59d84\mac_array_8lane..
+Finding unused cells or wires in module $paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000..
+Finding unused cells or wires in module \int8_matmul_accelerator..
+Removed 4 unused cells and 6 unused wires.
+<suppressed ~6 debug messages>
+
+8.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane.
+Optimizing module $paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.
+Optimizing module $paramod$f64236c5eff3cae4656f56f38c5989fde8e59d84\mac_array_8lane.
+Optimizing module $paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000.
+Optimizing module int8_matmul_accelerator.
+
+8.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+8.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module $paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod$f64236c5eff3cae4656f56f38c5989fde8e59d84\mac_array_8lane..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module $paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \int8_matmul_accelerator..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~32 debug messages>
+
+8.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane.
+  Optimizing cells in module $paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.
+  Optimizing cells in module $paramod$f64236c5eff3cae4656f56f38c5989fde8e59d84\mac_array_8lane.
+  Optimizing cells in module $paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000.
+  Optimizing cells in module \int8_matmul_accelerator.
+Performed a total of 0 changes.
+
+8.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane'.
+Finding identical cells in module `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller'.
+Finding identical cells in module `$paramod$f64236c5eff3cae4656f56f38c5989fde8e59d84\mac_array_8lane'.
+Finding identical cells in module `$paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000'.
+Finding identical cells in module `\int8_matmul_accelerator'.
+Removed a total of 0 cells.
+
+8.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+8.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane..
+Finding unused cells or wires in module $paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller..
+Finding unused cells or wires in module $paramod$f64236c5eff3cae4656f56f38c5989fde8e59d84\mac_array_8lane..
+Finding unused cells or wires in module $paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000..
+Finding unused cells or wires in module \int8_matmul_accelerator..
+
+8.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane.
+Optimizing module $paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.
+Optimizing module $paramod$f64236c5eff3cae4656f56f38c5989fde8e59d84\mac_array_8lane.
+Optimizing module $paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000.
+Optimizing module int8_matmul_accelerator.
+
+8.23. Finished OPT passes. (There is nothing left to do.)
+
+9. Executing CHECK pass (checking for obvious problems).
+Checking module $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane...
+Checking module $paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller...
+Checking module $paramod$f64236c5eff3cae4656f56f38c5989fde8e59d84\mac_array_8lane...
+Checking module $paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000...
+Checking module int8_matmul_accelerator...
+Found and reported 0 problems.
+
+10. Printing statistics.
+
+=== $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane ===
+
+   Number of wires:                 14
+   Number of wire bits:            112
+   Number of public wires:          11
+   Number of public wire bits:      91
+   Number of ports:                  7
+   Number of port bits:             39
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  7
+     $add                            1
+     $not                            1
+     $paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000      1
+     $reduce_or                      1
+     $sdff                           1
+     $sdffe                          2
+
+=== $paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller ===
+
+   Number of wires:                 37
+   Number of wire bits:             59
+   Number of public wires:          13
+   Number of public wire bits:      21
+   Number of ports:                 11
+   Number of port bits:             15
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 34
+     $add                            2
+     $eq                             6
+     $logic_and                      1
+     $logic_not                      2
+     $mux                           11
+     $ne                             2
+     $not                            2
+     $pmux                           1
+     $reduce_and                     2
+     $reduce_or                      2
+     $sdffe                          3
+
+=== $paramod$f64236c5eff3cae4656f56f38c5989fde8e59d84\mac_array_8lane ===
+
+   Number of wires:                  7
+   Number of wire bits:            228
+   Number of public wires:           7
+   Number of public wire bits:     228
+   Number of ports:                  7
+   Number of port bits:            228
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  8
+     $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane      8
+
+=== $paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000 ===
+
+   Number of wires:                  3
+   Number of wire bits:             32
+   Number of public wires:           3
+   Number of public wire bits:      32
+   Number of ports:                  3
+   Number of port bits:             32
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  1
+     $mul                            1
+
+=== int8_matmul_accelerator ===
+
+   Number of wires:                107
+   Number of wire bits:           2046
+   Number of public wires:          28
+   Number of public wire bits:     414
+   Number of ports:                 16
+   Number of port bits:             51
+   Number of memories:               3
+   Number of memory bits:         2240
+   Number of processes:              0
+   Number of cells:                107
+     $add                            7
+     $and                            2
+     $logic_and                      6
+     $logic_not                      1
+     $memrd                         10
+     $memwr_v2                      10
+     $mux                           52
+     $neg                            1
+     $not                            3
+     $or                             2
+     $paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller      1
+     $paramod$f64236c5eff3cae4656f56f38c5989fde8e59d84\mac_array_8lane      1
+     $reduce_and                     4
+     $reduce_or                      1
+     $sdff                           1
+     $sdffe                          4
+     $shift                          1
+
+=== design hierarchy ===
+
+   int8_matmul_accelerator           1
+     $paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller      1
+     $paramod$f64236c5eff3cae4656f56f38c5989fde8e59d84\mac_array_8lane      1
+       $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane      8
+         $paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000      1
+
+   Number of wires:                287
+   Number of wire bits:           3485
+   Number of public wires:         160
+   Number of public wire bits:    1647
+   Number of ports:                114
+   Number of port bits:            862
+   Number of memories:               3
+   Number of memory bits:         2240
+   Number of processes:              0
+   Number of cells:                195
+     $add                           17
+     $and                            2
+     $eq                             6
+     $logic_and                      7
+     $logic_not                      3
+     $memrd                         10
+     $memwr_v2                      10
+     $mul                            8
+     $mux                           63
+     $ne                             2
+     $neg                            1
+     $not                           13
+     $or                             2
+     $pmux                           1
+     $reduce_and                     6
+     $reduce_or                     11
+     $sdff                           9
+     $sdffe                         23
+     $shift                          1
+
+End of script. Logfile hash: 9118169f2a, CPU: user 0.36s system 0.01s, MEM: 18.28 MB peak
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+Time spent: 23% 5x opt_expr (0 sec), 15% 3x opt_clean (0 sec), ...
