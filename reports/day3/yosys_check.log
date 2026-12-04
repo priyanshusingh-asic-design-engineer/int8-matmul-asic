@@ -1,0 +1,324 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+
+-- Running command `
+read_verilog -sv rtl/int8_multiplier.sv rtl/mac_lane.sv rtl/mac_array_8lane.sv;
+hierarchy -check -top mac_array_8lane;
+proc;
+opt;
+check;
+stat;
+' --
+
+1. Executing Verilog-2005 frontend: rtl/int8_multiplier.sv
+Parsing SystemVerilog input from `rtl/int8_multiplier.sv' to AST representation.
+Generating RTLIL representation for module `\int8_multiplier'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: rtl/mac_lane.sv
+Parsing SystemVerilog input from `rtl/mac_lane.sv' to AST representation.
+Generating RTLIL representation for module `\mac_lane'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: rtl/mac_array_8lane.sv
+Parsing SystemVerilog input from `rtl/mac_array_8lane.sv' to AST representation.
+Generating RTLIL representation for module `\mac_array_8lane'.
+Successfully finished Verilog frontend.
+
+4. Executing HIERARCHY pass (managing design hierarchy).
+
+4.1. Analyzing design hierarchy..
+Top module:  \mac_array_8lane
+Used module:     \mac_lane
+Used module:         \int8_multiplier
+Parameter \DATA_WIDTH = 8
+
+4.2. Executing AST frontend in derive mode using pre-parsed AST for module `\int8_multiplier'.
+Parameter \DATA_WIDTH = 8
+Generating RTLIL representation for module `$paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000'.
+Parameter \DATA_WIDTH = 8
+Parameter \ACC_WIDTH = 19
+
+4.3. Executing AST frontend in derive mode using pre-parsed AST for module `\mac_lane'.
+Parameter \DATA_WIDTH = 8
+Parameter \ACC_WIDTH = 19
+Generating RTLIL representation for module `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane'.
+Parameter \DATA_WIDTH = 8
+Parameter \ACC_WIDTH = 19
+Found cached RTLIL representation for module `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane'.
+Parameter \DATA_WIDTH = 8
+Parameter \ACC_WIDTH = 19
+Found cached RTLIL representation for module `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane'.
+Parameter \DATA_WIDTH = 8
+Parameter \ACC_WIDTH = 19
+Found cached RTLIL representation for module `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane'.
+Parameter \DATA_WIDTH = 8
+Parameter \ACC_WIDTH = 19
+Found cached RTLIL representation for module `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane'.
+Parameter \DATA_WIDTH = 8
+Parameter \ACC_WIDTH = 19
+Found cached RTLIL representation for module `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane'.
+Parameter \DATA_WIDTH = 8
+Parameter \ACC_WIDTH = 19
+Found cached RTLIL representation for module `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane'.
+Parameter \DATA_WIDTH = 8
+Parameter \ACC_WIDTH = 19
+Found cached RTLIL representation for module `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane'.
+
+4.4. Analyzing design hierarchy..
+Top module:  \mac_array_8lane
+Used module:     $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane
+Used module:         \int8_multiplier
+Parameter \DATA_WIDTH = 8
+Found cached RTLIL representation for module `$paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000'.
+
+4.5. Analyzing design hierarchy..
+Top module:  \mac_array_8lane
+Used module:     $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane
+Used module:         $paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000
+
+4.6. Analyzing design hierarchy..
+Top module:  \mac_array_8lane
+Used module:     $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane
+Used module:         $paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000
+Removing unused module `\mac_lane'.
+Removing unused module `\int8_multiplier'.
+Removed 2 unused modules.
+
+5. Executing PROC pass (convert processes to netlists).
+
+5.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+5.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 2 switch rules as full_case in process $proc$rtl/mac_lane.sv:49$16 in module $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane.
+Removed a total of 0 dead cases.
+
+5.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 1 redundant assignment.
+Promoted 1 assignment to connection.
+
+5.4. Executing PROC_INIT pass (extract init attributes).
+
+5.5. Executing PROC_ARST pass (detect async resets in processes).
+
+5.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~4 debug messages>
+
+5.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane.$proc$rtl/mac_lane.sv:49$16'.
+     1/3: $0\product_valid_pipe[0:0]
+     2/3: $0\product_pipe[15:0]
+     3/3: $0\acc[18:0]
+Creating decoders for process `$paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$rtl/int8_multiplier.sv:0$14'.
+
+5.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `$paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000.\product' from process `$paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$rtl/int8_multiplier.sv:0$14'.
+
+5.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane.\acc' using process `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane.$proc$rtl/mac_lane.sv:49$16'.
+  created $dff cell `$procdff$35' with positive edge clock.
+Creating register for signal `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane.\product_pipe' using process `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane.$proc$rtl/mac_lane.sv:49$16'.
+  created $dff cell `$procdff$36' with positive edge clock.
+Creating register for signal `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane.\product_valid_pipe' using process `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane.$proc$rtl/mac_lane.sv:49$16'.
+  created $dff cell `$procdff$37' with positive edge clock.
+
+5.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+5.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 4 empty switches in `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane.$proc$rtl/mac_lane.sv:49$16'.
+Removing empty process `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane.$proc$rtl/mac_lane.sv:49$16'.
+Removing empty process `$paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$rtl/int8_multiplier.sv:0$14'.
+Cleaned up 4 empty switches.
+
+5.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module mac_array_8lane.
+Optimizing module $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane.
+<suppressed ~3 debug messages>
+Optimizing module $paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000.
+
+6. Executing OPT pass (performing simple optimizations).
+
+6.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module mac_array_8lane.
+Optimizing module $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane.
+Optimizing module $paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000.
+
+6.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\mac_array_8lane'.
+Finding identical cells in module `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane'.
+Finding identical cells in module `$paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000'.
+Removed a total of 0 cells.
+
+6.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \mac_array_8lane..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+<suppressed ~3 debug messages>
+
+6.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \mac_array_8lane.
+  Optimizing cells in module $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane.
+  Optimizing cells in module $paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000.
+Performed a total of 0 changes.
+
+6.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\mac_array_8lane'.
+Finding identical cells in module `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane'.
+Finding identical cells in module `$paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000'.
+Removed a total of 0 cells.
+
+6.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $procdff$35 ($dff) from module $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane (D = $procmux$27_Y, Q = \acc, rval = 19'0000000000000000000).
+Adding EN signal on $auto$ff.cc:266:slice$38 ($sdff) from module $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane (D = $add$rtl/mac_lane.sv:77$18_Y, Q = \acc).
+Adding SRST signal on $procdff$36 ($dff) from module $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane (D = $procmux$22_Y, Q = \product_pipe, rval = 16'0000000000000000).
+Adding EN signal on $auto$ff.cc:266:slice$44 ($sdff) from module $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane (D = \product_comb, Q = \product_pipe).
+Adding SRST signal on $procdff$37 ($dff) from module $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane (D = \input_valid, Q = \product_valid_pipe, rval = 1'0).
+
+6.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \mac_array_8lane..
+Finding unused cells or wires in module $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane..
+Finding unused cells or wires in module $paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000..
+Removed 7 unused cells and 26 unused wires.
+<suppressed ~10 debug messages>
+
+6.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane.
+Optimizing module $paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000.
+Optimizing module mac_array_8lane.
+
+6.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+6.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module $paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \mac_array_8lane..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+6.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane.
+  Optimizing cells in module $paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000.
+  Optimizing cells in module \mac_array_8lane.
+Performed a total of 0 changes.
+
+6.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane'.
+Finding identical cells in module `$paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000'.
+Finding identical cells in module `\mac_array_8lane'.
+Removed a total of 0 cells.
+
+6.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane..
+Finding unused cells or wires in module $paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000..
+Finding unused cells or wires in module \mac_array_8lane..
+
+6.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane.
+Optimizing module $paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000.
+Optimizing module mac_array_8lane.
+
+6.16. Finished OPT passes. (There is nothing left to do.)
+
+7. Executing CHECK pass (checking for obvious problems).
+Checking module $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane...
+Checking module $paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000...
+Checking module mac_array_8lane...
+Found and reported 0 problems.
+
+8. Printing statistics.
+
+=== $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane ===
+
+   Number of wires:                 14
+   Number of wire bits:            112
+   Number of public wires:          11
+   Number of public wire bits:      91
+   Number of ports:                  7
+   Number of port bits:             39
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  7
+     $add                            1
+     $not                            1
+     $paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000      1
+     $reduce_or                      1
+     $sdff                           1
+     $sdffe                          2
+
+=== $paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000 ===
+
+   Number of wires:                  3
+   Number of wire bits:             32
+   Number of public wires:           3
+   Number of public wire bits:      32
+   Number of ports:                  3
+   Number of port bits:             32
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  1
+     $mul                            1
+
+=== mac_array_8lane ===
+
+   Number of wires:                  7
+   Number of wire bits:            228
+   Number of public wires:           7
+   Number of public wire bits:     228
+   Number of ports:                  7
+   Number of port bits:            228
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  8
+     $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane      8
+
+=== design hierarchy ===
+
+   mac_array_8lane                   1
+     $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane      8
+       $paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000      1
+
+   Number of wires:                143
+   Number of wire bits:           1380
+   Number of public wires:         119
+   Number of public wire bits:    1212
+   Number of ports:                 87
+   Number of port bits:            796
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 56
+     $add                            8
+     $mul                            8
+     $not                            8
+     $reduce_or                      8
+     $sdff                           8
+     $sdffe                         16
+
+End of script. Logfile hash: d1f6c6c856, CPU: user 0.06s system 0.00s, MEM: 14.43 MB peak
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+Time spent: 28% 4x opt_expr (0 sec), 15% 4x read_verilog (0 sec), ...
