@@ -1,0 +1,79 @@
+
+Testing incomplete matrix loading...
+PASS: Incomplete matrix loading rejected.
+
+====================================
+TEST: Identity matrix
+====================================
+Computation completed.
+Completion wait cycles: 80
+PASS: Identity matrix
+All 64 output elements matched.
+
+====================================
+TEST: Zero matrices
+====================================
+Computation completed.
+Completion wait cycles: 80
+PASS: Zero matrices
+All 64 output elements matched.
+
+====================================
+TEST: Mixed signed matrices
+====================================
+Computation completed.
+Completion wait cycles: 80
+PASS: Mixed signed matrices
+All 64 output elements matched.
+
+====================================
+TEST: Maximum positive INT8 boundary
+====================================
+Computation completed.
+Completion wait cycles: 80
+PASS: Maximum positive INT8 boundary
+All 64 output elements matched.
+
+====================================
+TEST: Minimum INT8 multiplied by minimum INT8
+====================================
+Computation completed.
+Completion wait cycles: 80
+PASS: Minimum INT8 multiplied by minimum INT8
+All 64 output elements matched.
+
+====================================
+TEST: Minimum by maximum INT8 boundary
+====================================
+Computation completed.
+Completion wait cycles: 80
+PASS: Minimum by maximum INT8 boundary
+All 64 output elements matched.
+
+====================================
+TEST: Random signed INT8 matrices
+====================================
+Computation completed.
+Completion wait cycles: 80
+PASS: Random signed INT8 matrices
+All 64 output elements matched.
+
+Testing reset during computation...
+PASS: Reset successfully aborted computation.
+
+====================================
+TEST: Random matrices after reset and reload
+====================================
+Computation completed.
+Completion wait cycles: 80
+PASS: Random matrices after reset and reload
+All 64 output elements matched.
+
+==========================================
+DAY 5 FUNCTIONAL VERIFICATION PASSED
+All test scenarios completed successfully.
+==========================================
+- tb/day5/tb_day5_functional.sv:559: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.032 2025-01-01
+- Verilator: $finish at 23ns; walltime 0.017 s; speed 1.418 us/s
+- Verilator: cpu 0.016 s on 1 threads; alloced 26 MB
