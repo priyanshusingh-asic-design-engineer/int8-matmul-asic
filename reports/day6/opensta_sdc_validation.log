@@ -1,0 +1,17 @@
+================================
+CLOCK VALIDATION
+================================
+Clock                   Period          Waveform
+----------------------------------------------------
+core_clk                 10.00        0.00      5.00
+================================
+PORT VALIDATION
+================================
+INPUT PORTS:
+_60067a3bdc560000_p_Port _00dc8b3bdc560000_p_Port _2097883bdc560000_p_Port _904e913cdc560000_p_Port _904f913cdc560000_p_Port _1051913cdc560000_p_Port _e051913cdc560000_p_Port _b052913cdc560000_p_Port _7053913cdc560000_p_Port _0054913cdc560000_p_Port _0055913cdc560000_p_Port _a056913cdc560000_p_Port _7057913cdc560000_p_Port _4058913cdc560000_p_Port _0059913cdc560000_p_Port _9059913cdc560000_p_Port _905a913cdc560000_p_Port _405b913cdc560000_p_Port _f05b913cdc560000_p_Port _c05c913cdc560000_p_Port _905e913cdc560000_p_Port _605f913cdc560000_p_Port _3060913cdc560000_p_Port _f060913cdc560000_p_Port _8061913cdc560000_p_Port _8062913cdc560000_p_Port
+OUTPUT PORTS:
+_b0a28d3cdc560000_p_Port _704b913cdc560000_p_Port _904c913cdc560000_p_Port _904d913cdc560000_p_Port _2064913cdc560000_p_Port _f064913cdc560000_p_Port _c065913cdc560000_p_Port _8066913cdc560000_p_Port _1067913cdc560000_p_Port _1068913cdc560000_p_Port _c068913cdc560000_p_Port _7069913cdc560000_p_Port _206a913cdc560000_p_Port _c067913cdc560000_p_Port _c06b913cdc560000_p_Port _706c913cdc560000_p_Port _206d913cdc560000_p_Port _d06d913cdc560000_p_Port _806e913cdc560000_p_Port _306f913cdc560000_p_Port _e06f913cdc560000_p_Port _9070913cdc560000_p_Port _4071913cdc560000_p_Port _1072913cdc560000_p_Port _1073913cdc560000_p_Port
+Liberty time unit: 1ns
+================================
+SDC VALIDATION COMPLETED
+================================
