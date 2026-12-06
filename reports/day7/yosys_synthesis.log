@@ -1,0 +1,2213 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+
+-- Executing script file `scripts/day7/synth.ys' --
+
+1. Executing Liberty frontend: /home/priya/eda/OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+Imported 428 cell types from liberty file.
+
+2. Executing Verilog-2005 frontend: rtl/int8_multiplier.sv
+Parsing SystemVerilog input from `rtl/int8_multiplier.sv' to AST representation.
+Generating RTLIL representation for module `\int8_multiplier'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: rtl/mac_lane.sv
+Parsing SystemVerilog input from `rtl/mac_lane.sv' to AST representation.
+Generating RTLIL representation for module `\mac_lane'.
+Successfully finished Verilog frontend.
+
+4. Executing Verilog-2005 frontend: rtl/mac_array_8lane.sv
+Parsing SystemVerilog input from `rtl/mac_array_8lane.sv' to AST representation.
+Generating RTLIL representation for module `\mac_array_8lane'.
+Successfully finished Verilog frontend.
+
+5. Executing Verilog-2005 frontend: rtl/matmul_controller.sv
+Parsing SystemVerilog input from `rtl/matmul_controller.sv' to AST representation.
+Generating RTLIL representation for module `\matmul_controller'.
+Successfully finished Verilog frontend.
+
+6. Executing Verilog-2005 frontend: rtl/int8_matmul_accelerator.sv
+Parsing SystemVerilog input from `rtl/int8_matmul_accelerator.sv' to AST representation.
+Generating RTLIL representation for module `\int8_matmul_accelerator'.
+Successfully finished Verilog frontend.
+
+7. Executing HIERARCHY pass (managing design hierarchy).
+
+7.1. Analyzing design hierarchy..
+Top module:  \int8_matmul_accelerator
+Used module:     \mac_array_8lane
+Used module:         \mac_lane
+Used module:             \int8_multiplier
+Used module:     \matmul_controller
+Parameter \DATA_WIDTH = 8
+
+7.2. Executing AST frontend in derive mode using pre-parsed AST for module `\int8_multiplier'.
+Parameter \DATA_WIDTH = 8
+Generating RTLIL representation for module `$paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000'.
+Parameter \DATA_WIDTH = 8
+Parameter \ACC_WIDTH = 19
+
+7.3. Executing AST frontend in derive mode using pre-parsed AST for module `\mac_lane'.
+Parameter \DATA_WIDTH = 8
+Parameter \ACC_WIDTH = 19
+Generating RTLIL representation for module `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane'.
+Parameter \DATA_WIDTH = 8
+Parameter \ACC_WIDTH = 19
+Found cached RTLIL representation for module `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane'.
+Parameter \DATA_WIDTH = 8
+Parameter \ACC_WIDTH = 19
+Found cached RTLIL representation for module `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane'.
+Parameter \DATA_WIDTH = 8
+Parameter \ACC_WIDTH = 19
+Found cached RTLIL representation for module `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane'.
+Parameter \DATA_WIDTH = 8
+Parameter \ACC_WIDTH = 19
+Found cached RTLIL representation for module `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane'.
+Parameter \DATA_WIDTH = 8
+Parameter \ACC_WIDTH = 19
+Found cached RTLIL representation for module `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane'.
+Parameter \DATA_WIDTH = 8
+Parameter \ACC_WIDTH = 19
+Found cached RTLIL representation for module `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane'.
+Parameter \DATA_WIDTH = 8
+Parameter \ACC_WIDTH = 19
+Found cached RTLIL representation for module `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane'.
+Parameter \LANES = 8
+Parameter \DATA_WIDTH = 8
+Parameter \ACC_WIDTH = 19
+
+7.4. Executing AST frontend in derive mode using pre-parsed AST for module `\mac_array_8lane'.
+Parameter \LANES = 8
+Parameter \DATA_WIDTH = 8
+Parameter \ACC_WIDTH = 19
+Generating RTLIL representation for module `$paramod$f64236c5eff3cae4656f56f38c5989fde8e59d84\mac_array_8lane'.
+Parameter \MATRIX_SIZE = 8
+Parameter \INDEX_WIDTH = 3
+
+7.5. Executing AST frontend in derive mode using pre-parsed AST for module `\matmul_controller'.
+Parameter \MATRIX_SIZE = 8
+Parameter \INDEX_WIDTH = 3
+Generating RTLIL representation for module `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller'.
+
+7.6. Analyzing design hierarchy..
+Top module:  \int8_matmul_accelerator
+Used module:     $paramod$f64236c5eff3cae4656f56f38c5989fde8e59d84\mac_array_8lane
+Used module:         \mac_lane
+Used module:             $paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000
+Used module:     $paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller
+Parameter \DATA_WIDTH = 8
+Parameter \ACC_WIDTH = 19
+Found cached RTLIL representation for module `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane'.
+Parameter \DATA_WIDTH = 8
+Parameter \ACC_WIDTH = 19
+Found cached RTLIL representation for module `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane'.
+Parameter \DATA_WIDTH = 8
+Parameter \ACC_WIDTH = 19
+Found cached RTLIL representation for module `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane'.
+Parameter \DATA_WIDTH = 8
+Parameter \ACC_WIDTH = 19
+Found cached RTLIL representation for module `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane'.
+Parameter \DATA_WIDTH = 8
+Parameter \ACC_WIDTH = 19
+Found cached RTLIL representation for module `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane'.
+Parameter \DATA_WIDTH = 8
+Parameter \ACC_WIDTH = 19
+Found cached RTLIL representation for module `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane'.
+Parameter \DATA_WIDTH = 8
+Parameter \ACC_WIDTH = 19
+Found cached RTLIL representation for module `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane'.
+Parameter \DATA_WIDTH = 8
+Parameter \ACC_WIDTH = 19
+Found cached RTLIL representation for module `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane'.
+
+7.7. Analyzing design hierarchy..
+Top module:  \int8_matmul_accelerator
+Used module:     $paramod$f64236c5eff3cae4656f56f38c5989fde8e59d84\mac_array_8lane
+Used module:         $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane
+Used module:             \int8_multiplier
+Used module:     $paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller
+Parameter \DATA_WIDTH = 8
+Found cached RTLIL representation for module `$paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000'.
+
+7.8. Analyzing design hierarchy..
+Top module:  \int8_matmul_accelerator
+Used module:     $paramod$f64236c5eff3cae4656f56f38c5989fde8e59d84\mac_array_8lane
+Used module:         $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane
+Used module:             $paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000
+Used module:     $paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller
+
+7.9. Analyzing design hierarchy..
+Top module:  \int8_matmul_accelerator
+Used module:     $paramod$f64236c5eff3cae4656f56f38c5989fde8e59d84\mac_array_8lane
+Used module:         $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane
+Used module:             $paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000
+Used module:     $paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller
+Removing unused module `\matmul_controller'.
+Removing unused module `\mac_array_8lane'.
+Removing unused module `\mac_lane'.
+Removing unused module `\int8_multiplier'.
+Removed 4 unused modules.
+
+8. Executing SYNTH pass.
+
+8.1. Executing HIERARCHY pass (managing design hierarchy).
+
+8.1.1. Analyzing design hierarchy..
+Top module:  \int8_matmul_accelerator
+Used module:     $paramod$f64236c5eff3cae4656f56f38c5989fde8e59d84\mac_array_8lane
+Used module:         $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane
+Used module:             $paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000
+Used module:     $paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller
+
+8.1.2. Analyzing design hierarchy..
+Top module:  \int8_matmul_accelerator
+Used module:     $paramod$f64236c5eff3cae4656f56f38c5989fde8e59d84\mac_array_8lane
+Used module:         $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane
+Used module:             $paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000
+Used module:     $paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller
+Removed 0 unused modules.
+
+8.2. Executing PROC pass (convert processes to netlists).
+
+8.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+8.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $proc$rtl/int8_matmul_accelerator.sv:231$215 in module int8_matmul_accelerator.
+Marked 2 switch rules as full_case in process $proc$rtl/int8_matmul_accelerator.sv:206$212 in module int8_matmul_accelerator.
+Marked 2 switch rules as full_case in process $proc$rtl/int8_matmul_accelerator.sv:181$119 in module int8_matmul_accelerator.
+Marked 3 switch rules as full_case in process $proc$rtl/int8_matmul_accelerator.sv:75$50 in module int8_matmul_accelerator.
+Marked 5 switch rules as full_case in process $proc$rtl/matmul_controller.sv:137$241 in module $paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.
+Marked 4 switch rules as full_case in process $proc$rtl/matmul_controller.sv:0$237 in module $paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.
+Marked 2 switch rules as full_case in process $proc$rtl/mac_lane.sv:49$226 in module $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane.
+Removed a total of 0 dead cases.
+
+8.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 3 redundant assignments.
+Promoted 54 assignments to connections.
+
+8.2.4. Executing PROC_INIT pass (extract init attributes).
+
+8.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+8.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~24 debug messages>
+
+8.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:231$215'.
+     1/2: $0\rd_valid[0:0]
+     2/2: $0\rd_data[18:0]
+Creating decoders for process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:206$212'.
+     1/1: $0\result_valid[0:0]
+Creating decoders for process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+     1/50: $2$fordecl_block$30.lane[31:0]$171
+     2/50: $2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$43_EN[18:0]$195
+     3/50: $2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$43_DATA[18:0]$194
+     4/50: $2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$43_ADDR[31:0]$193
+     5/50: $2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$42_EN[18:0]$192
+     6/50: $2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$42_DATA[18:0]$191
+     7/50: $2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$42_ADDR[31:0]$190
+     8/50: $2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$41_EN[18:0]$189
+     9/50: $2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$41_DATA[18:0]$188
+    10/50: $2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$41_ADDR[31:0]$187
+    11/50: $2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$40_EN[18:0]$186
+    12/50: $2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$40_DATA[18:0]$185
+    13/50: $2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$40_ADDR[31:0]$184
+    14/50: $2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$39_EN[18:0]$183
+    15/50: $2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$39_DATA[18:0]$182
+    16/50: $2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$39_ADDR[31:0]$181
+    17/50: $2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$38_EN[18:0]$180
+    18/50: $2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$38_DATA[18:0]$179
+    19/50: $2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$38_ADDR[31:0]$178
+    20/50: $2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$37_EN[18:0]$177
+    21/50: $2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$37_DATA[18:0]$176
+    22/50: $2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$37_ADDR[31:0]$175
+    23/50: $2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$36_EN[18:0]$174
+    24/50: $2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$36_DATA[18:0]$173
+    25/50: $2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$36_ADDR[31:0]$172
+    26/50: $1$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$43_EN[18:0]$170
+    27/50: $1$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$43_DATA[18:0]$169
+    28/50: $1$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$43_ADDR[31:0]$168
+    29/50: $1$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$42_EN[18:0]$167
+    30/50: $1$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$42_DATA[18:0]$166
+    31/50: $1$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$42_ADDR[31:0]$165
+    32/50: $1$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$41_EN[18:0]$164
+    33/50: $1$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$41_DATA[18:0]$163
+    34/50: $1$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$41_ADDR[31:0]$162
+    35/50: $1$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$40_EN[18:0]$161
+    36/50: $1$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$40_DATA[18:0]$160
+    37/50: $1$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$40_ADDR[31:0]$159
+    38/50: $1$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$39_EN[18:0]$158
+    39/50: $1$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$39_DATA[18:0]$157
+    40/50: $1$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$39_ADDR[31:0]$156
+    41/50: $1$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$38_EN[18:0]$155
+    42/50: $1$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$38_DATA[18:0]$154
+    43/50: $1$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$38_ADDR[31:0]$153
+    44/50: $1$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$37_EN[18:0]$152
+    45/50: $1$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$37_DATA[18:0]$151
+    46/50: $1$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$37_ADDR[31:0]$150
+    47/50: $1$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$36_EN[18:0]$149
+    48/50: $1$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$36_DATA[18:0]$148
+    49/50: $1$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$36_ADDR[31:0]$147
+    50/50: $1$fordecl_block$30.lane[31:0]$146
+Creating decoders for process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:0$109'.
+Creating decoders for process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:75$50'.
+     1/30: $3$lookahead\a_written$48[63:0]$92
+     2/30: $3$bitselwrite$pos$rtl/int8_matmul_accelerator.sv:89$32[5:0]$84
+     3/30: $3$memwr$\a_mem$rtl/int8_matmul_accelerator.sv:88$34_EN[7:0]$88
+     4/30: $3$memwr$\a_mem$rtl/int8_matmul_accelerator.sv:88$34_DATA[7:0]$87
+     5/30: $3$memwr$\a_mem$rtl/int8_matmul_accelerator.sv:88$34_ADDR[5:0]$86
+     6/30: $3$lookahead\b_written$49[63:0]$93
+     7/30: $3$memwr$\b_mem$rtl/int8_matmul_accelerator.sv:95$35_EN[7:0]$91
+     8/30: $3$memwr$\b_mem$rtl/int8_matmul_accelerator.sv:95$35_DATA[7:0]$90
+     9/30: $3$memwr$\b_mem$rtl/int8_matmul_accelerator.sv:95$35_ADDR[5:0]$89
+    10/30: $3$bitselwrite$pos$rtl/int8_matmul_accelerator.sv:96$33[5:0]$85
+    11/30: $2$lookahead\b_written$49[63:0]$82
+    12/30: $2$lookahead\a_written$48[63:0]$81
+    13/30: $2$memwr$\b_mem$rtl/int8_matmul_accelerator.sv:95$35_EN[7:0]$80
+    14/30: $2$memwr$\b_mem$rtl/int8_matmul_accelerator.sv:95$35_DATA[7:0]$79
+    15/30: $2$memwr$\b_mem$rtl/int8_matmul_accelerator.sv:95$35_ADDR[5:0]$78
+    16/30: $2$memwr$\a_mem$rtl/int8_matmul_accelerator.sv:88$34_EN[7:0]$77
+    17/30: $2$memwr$\a_mem$rtl/int8_matmul_accelerator.sv:88$34_DATA[7:0]$76
+    18/30: $2$memwr$\a_mem$rtl/int8_matmul_accelerator.sv:88$34_ADDR[5:0]$75
+    19/30: $2$bitselwrite$pos$rtl/int8_matmul_accelerator.sv:96$33[5:0]$74
+    20/30: $2$bitselwrite$pos$rtl/int8_matmul_accelerator.sv:89$32[5:0]$73
+    21/30: $1$lookahead\b_written$49[63:0]$71
+    22/30: $1$lookahead\a_written$48[63:0]$70
+    23/30: $1$memwr$\b_mem$rtl/int8_matmul_accelerator.sv:95$35_EN[7:0]$69
+    24/30: $1$memwr$\b_mem$rtl/int8_matmul_accelerator.sv:95$35_DATA[7:0]$68
+    25/30: $1$memwr$\b_mem$rtl/int8_matmul_accelerator.sv:95$35_ADDR[5:0]$67
+    26/30: $1$memwr$\a_mem$rtl/int8_matmul_accelerator.sv:88$34_EN[7:0]$66
+    27/30: $1$memwr$\a_mem$rtl/int8_matmul_accelerator.sv:88$34_DATA[7:0]$65
+    28/30: $1$memwr$\a_mem$rtl/int8_matmul_accelerator.sv:88$34_ADDR[5:0]$64
+    29/30: $1$bitselwrite$pos$rtl/int8_matmul_accelerator.sv:96$33[5:0]$63
+    30/30: $1$bitselwrite$pos$rtl/int8_matmul_accelerator.sv:89$32[5:0]$62
+Creating decoders for process `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.$proc$rtl/matmul_controller.sv:137$241'.
+     1/3: $0\state[2:0]
+     2/3: $0\k_idx[2:0]
+     3/3: $0\row_idx[2:0]
+Creating decoders for process `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.$proc$rtl/matmul_controller.sv:0$237'.
+     1/10: $4\next_state[2:0]
+     2/10: $3\next_state[2:0]
+     3/10: $2\next_state[2:0]
+     4/10: $1\next_state[2:0]
+     5/10: $1\load_enable[0:0]
+     6/10: $1\store_row_en[0:0]
+     7/10: $1\mac_acc_clear[0:0]
+     8/10: $1\mac_input_valid[0:0]
+     9/10: $1\done[0:0]
+    10/10: $1\busy[0:0]
+Creating decoders for process `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane.$proc$rtl/mac_lane.sv:49$226'.
+     1/3: $0\product_valid_pipe[0:0]
+     2/3: $0\product_pipe[15:0]
+     3/3: $0\acc[18:0]
+Creating decoders for process `$paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$rtl/int8_multiplier.sv:0$224'.
+
+8.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\int8_matmul_accelerator.\b_vec' from process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:0$109'.
+No latch inferred for signal `\int8_matmul_accelerator.$fordecl_block$28.lane' from process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:0$109'.
+No latch inferred for signal `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.\load_enable' from process `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.$proc$rtl/matmul_controller.sv:0$237'.
+No latch inferred for signal `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.\busy' from process `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.$proc$rtl/matmul_controller.sv:0$237'.
+No latch inferred for signal `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.\done' from process `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.$proc$rtl/matmul_controller.sv:0$237'.
+No latch inferred for signal `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.\mac_input_valid' from process `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.$proc$rtl/matmul_controller.sv:0$237'.
+No latch inferred for signal `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.\mac_acc_clear' from process `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.$proc$rtl/matmul_controller.sv:0$237'.
+No latch inferred for signal `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.\store_row_en' from process `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.$proc$rtl/matmul_controller.sv:0$237'.
+No latch inferred for signal `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.\next_state' from process `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.$proc$rtl/matmul_controller.sv:0$237'.
+No latch inferred for signal `$paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000.\product' from process `$paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$rtl/int8_multiplier.sv:0$224'.
+
+8.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\int8_matmul_accelerator.\rd_data' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:231$215'.
+  created $dff cell `$procdff$782' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.\rd_valid' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:231$215'.
+  created $dff cell `$procdff$783' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.\result_valid' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:206$212'.
+  created $dff cell `$procdff$784' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$fordecl_block$30.lane' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+  created $dff cell `$procdff$785' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$36_ADDR' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+  created $dff cell `$procdff$786' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$36_DATA' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+  created $dff cell `$procdff$787' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$36_EN' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+  created $dff cell `$procdff$788' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$37_ADDR' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+  created $dff cell `$procdff$789' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$37_DATA' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+  created $dff cell `$procdff$790' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$37_EN' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+  created $dff cell `$procdff$791' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$38_ADDR' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+  created $dff cell `$procdff$792' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$38_DATA' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+  created $dff cell `$procdff$793' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$38_EN' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+  created $dff cell `$procdff$794' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$39_ADDR' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+  created $dff cell `$procdff$795' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$39_DATA' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+  created $dff cell `$procdff$796' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$39_EN' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+  created $dff cell `$procdff$797' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$40_ADDR' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+  created $dff cell `$procdff$798' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$40_DATA' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+  created $dff cell `$procdff$799' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$40_EN' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+  created $dff cell `$procdff$800' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$41_ADDR' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+  created $dff cell `$procdff$801' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$41_DATA' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+  created $dff cell `$procdff$802' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$41_EN' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+  created $dff cell `$procdff$803' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$42_ADDR' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+  created $dff cell `$procdff$804' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$42_DATA' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+  created $dff cell `$procdff$805' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$42_EN' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+  created $dff cell `$procdff$806' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$43_ADDR' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+  created $dff cell `$procdff$807' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$43_DATA' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+  created $dff cell `$procdff$808' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$43_EN' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+  created $dff cell `$procdff$809' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.\a_written' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:75$50'.
+  created $dff cell `$procdff$810' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.\b_written' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:75$50'.
+  created $dff cell `$procdff$811' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$bitselwrite$pos$rtl/int8_matmul_accelerator.sv:89$32' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:75$50'.
+  created $dff cell `$procdff$812' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$bitselwrite$pos$rtl/int8_matmul_accelerator.sv:96$33' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:75$50'.
+  created $dff cell `$procdff$813' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\a_mem$rtl/int8_matmul_accelerator.sv:88$34_ADDR' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:75$50'.
+  created $dff cell `$procdff$814' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\a_mem$rtl/int8_matmul_accelerator.sv:88$34_DATA' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:75$50'.
+  created $dff cell `$procdff$815' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\a_mem$rtl/int8_matmul_accelerator.sv:88$34_EN' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:75$50'.
+  created $dff cell `$procdff$816' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\b_mem$rtl/int8_matmul_accelerator.sv:95$35_ADDR' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:75$50'.
+  created $dff cell `$procdff$817' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\b_mem$rtl/int8_matmul_accelerator.sv:95$35_DATA' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:75$50'.
+  created $dff cell `$procdff$818' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$memwr$\b_mem$rtl/int8_matmul_accelerator.sv:95$35_EN' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:75$50'.
+  created $dff cell `$procdff$819' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$lookahead\a_written$48' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:75$50'.
+  created $dff cell `$procdff$820' with positive edge clock.
+Creating register for signal `\int8_matmul_accelerator.$lookahead\b_written$49' using process `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:75$50'.
+  created $dff cell `$procdff$821' with positive edge clock.
+Creating register for signal `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.\row_idx' using process `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.$proc$rtl/matmul_controller.sv:137$241'.
+  created $dff cell `$procdff$822' with positive edge clock.
+Creating register for signal `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.\k_idx' using process `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.$proc$rtl/matmul_controller.sv:137$241'.
+  created $dff cell `$procdff$823' with positive edge clock.
+Creating register for signal `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.\state' using process `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.$proc$rtl/matmul_controller.sv:137$241'.
+  created $dff cell `$procdff$824' with positive edge clock.
+Creating register for signal `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane.\acc' using process `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane.$proc$rtl/mac_lane.sv:49$226'.
+  created $dff cell `$procdff$825' with positive edge clock.
+Creating register for signal `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane.\product_pipe' using process `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane.$proc$rtl/mac_lane.sv:49$226'.
+  created $dff cell `$procdff$826' with positive edge clock.
+Creating register for signal `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane.\product_valid_pipe' using process `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane.$proc$rtl/mac_lane.sv:49$226'.
+  created $dff cell `$procdff$827' with positive edge clock.
+
+8.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+8.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 2 empty switches in `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:231$215'.
+Removing empty process `int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:231$215'.
+Found and cleaned up 3 empty switches in `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:206$212'.
+Removing empty process `int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:206$212'.
+Found and cleaned up 2 empty switches in `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+Removing empty process `int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:181$119'.
+Removing empty process `int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:0$109'.
+Found and cleaned up 3 empty switches in `\int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:75$50'.
+Removing empty process `int8_matmul_accelerator.$proc$rtl/int8_matmul_accelerator.sv:75$50'.
+Found and cleaned up 6 empty switches in `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.$proc$rtl/matmul_controller.sv:137$241'.
+Removing empty process `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.$proc$rtl/matmul_controller.sv:137$241'.
+Found and cleaned up 4 empty switches in `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.$proc$rtl/matmul_controller.sv:0$237'.
+Removing empty process `$paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.$proc$rtl/matmul_controller.sv:0$237'.
+Found and cleaned up 4 empty switches in `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane.$proc$rtl/mac_lane.sv:49$226'.
+Removing empty process `$paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane.$proc$rtl/mac_lane.sv:49$226'.
+Removing empty process `$paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000.$proc$rtl/int8_multiplier.sv:0$224'.
+Cleaned up 24 empty switches.
+
+8.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module int8_matmul_accelerator.
+<suppressed ~94 debug messages>
+Optimizing module $paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.
+<suppressed ~8 debug messages>
+Optimizing module $paramod$f64236c5eff3cae4656f56f38c5989fde8e59d84\mac_array_8lane.
+Optimizing module $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane.
+<suppressed ~3 debug messages>
+Optimizing module $paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000.
+
+8.3. Executing FLATTEN pass (flatten design).
+Deleting now unused module $paramod$1b22ad030d56f408d42ba88d9ace9622eeee7fb2\matmul_controller.
+Deleting now unused module $paramod$f64236c5eff3cae4656f56f38c5989fde8e59d84\mac_array_8lane.
+Deleting now unused module $paramod$09e25a8fb670f52913b761d6a7afffe6c760cdec\mac_lane.
+Deleting now unused module $paramod\int8_multiplier\DATA_WIDTH=s32'00000000000000000000000000001000.
+<suppressed ~11 debug messages>
+
+8.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module int8_matmul_accelerator.
+<suppressed ~17 debug messages>
+
+8.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \int8_matmul_accelerator..
+Removed 64 unused cells and 484 unused wires.
+<suppressed ~66 debug messages>
+
+8.6. Executing CHECK pass (checking for obvious problems).
+Checking module int8_matmul_accelerator...
+Found and reported 0 problems.
+
+8.7. Executing OPT pass (performing simple optimizations).
+
+8.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module int8_matmul_accelerator.
+
+8.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\int8_matmul_accelerator'.
+<suppressed ~75 debug messages>
+Removed a total of 25 cells.
+
+8.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \int8_matmul_accelerator..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 2/2 on $mux $flatten\u_controller.$procmux$706.
+    dead port 2/2 on $mux $flatten\u_controller.$procmux$715.
+    dead port 2/2 on $mux $flatten\u_controller.$procmux$725.
+    dead port 2/2 on $mux $procmux$277.
+    dead port 2/2 on $mux $procmux$283.
+    dead port 2/2 on $mux $procmux$289.
+    dead port 2/2 on $mux $procmux$295.
+    dead port 2/2 on $mux $procmux$301.
+    dead port 2/2 on $mux $procmux$307.
+    dead port 2/2 on $mux $procmux$313.
+    dead port 2/2 on $mux $procmux$319.
+    dead port 2/2 on $mux $procmux$325.
+    dead port 2/2 on $mux $procmux$331.
+    dead port 2/2 on $mux $procmux$337.
+    dead port 2/2 on $mux $procmux$343.
+    dead port 2/2 on $mux $procmux$349.
+    dead port 2/2 on $mux $procmux$355.
+    dead port 2/2 on $mux $procmux$361.
+    dead port 2/2 on $mux $procmux$367.
+    dead port 2/2 on $mux $procmux$373.
+    dead port 2/2 on $mux $procmux$379.
+    dead port 2/2 on $mux $procmux$385.
+    dead port 2/2 on $mux $procmux$391.
+    dead port 2/2 on $mux $procmux$397.
+    dead port 2/2 on $mux $procmux$403.
+    dead port 2/2 on $mux $procmux$409.
+    dead port 2/2 on $mux $procmux$415.
+    dead port 2/2 on $mux $procmux$496.
+    dead port 2/2 on $mux $procmux$499.
+    dead port 2/2 on $mux $procmux$514.
+    dead port 2/2 on $mux $procmux$517.
+    dead port 2/2 on $mux $procmux$523.
+    dead port 2/2 on $mux $procmux$526.
+    dead port 2/2 on $mux $procmux$532.
+    dead port 2/2 on $mux $procmux$535.
+    dead port 2/2 on $mux $procmux$541.
+    dead port 2/2 on $mux $procmux$544.
+    dead port 2/2 on $mux $procmux$550.
+    dead port 2/2 on $mux $procmux$553.
+    dead port 2/2 on $mux $procmux$559.
+    dead port 2/2 on $mux $procmux$562.
+    dead port 2/2 on $mux $procmux$568.
+    dead port 2/2 on $mux $procmux$571.
+    dead port 2/2 on $mux $procmux$586.
+    dead port 2/2 on $mux $procmux$592.
+    dead port 2/2 on $mux $procmux$598.
+    dead port 2/2 on $mux $procmux$604.
+    dead port 2/2 on $mux $procmux$610.
+    dead port 2/2 on $mux $procmux$616.
+    dead port 2/2 on $mux $procmux$622.
+    dead port 2/2 on $mux $procmux$628.
+Removed 51 multiplexer ports.
+<suppressed ~68 debug messages>
+
+8.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \int8_matmul_accelerator.
+    Consolidated identical input bits for $mux cell $procmux$274:
+      Old ports: A=19'0000000000000000000, B=19'1111111111111111111, Y=$procmux$274_Y
+      New ports: A=1'0, B=1'1, Y=$procmux$274_Y [0]
+      New connections: $procmux$274_Y [18:1] = { $procmux$274_Y [0] $procmux$274_Y [0] $procmux$274_Y [0] $procmux$274_Y [0] $procmux$274_Y [0] $procmux$274_Y [0] $procmux$274_Y [0] $procmux$274_Y [0] $procmux$274_Y [0] $procmux$274_Y [0] $procmux$274_Y [0] $procmux$274_Y [0] $procmux$274_Y [0] $procmux$274_Y [0] $procmux$274_Y [0] $procmux$274_Y [0] $procmux$274_Y [0] $procmux$274_Y [0] }
+    Consolidated identical input bits for $mux cell $procmux$292:
+      Old ports: A=19'0000000000000000000, B=19'1111111111111111111, Y=$procmux$292_Y
+      New ports: A=1'0, B=1'1, Y=$procmux$292_Y [0]
+      New connections: $procmux$292_Y [18:1] = { $procmux$292_Y [0] $procmux$292_Y [0] $procmux$292_Y [0] $procmux$292_Y [0] $procmux$292_Y [0] $procmux$292_Y [0] $procmux$292_Y [0] $procmux$292_Y [0] $procmux$292_Y [0] $procmux$292_Y [0] $procmux$292_Y [0] $procmux$292_Y [0] $procmux$292_Y [0] $procmux$292_Y [0] $procmux$292_Y [0] $procmux$292_Y [0] $procmux$292_Y [0] $procmux$292_Y [0] }
+    Consolidated identical input bits for $mux cell $procmux$310:
+      Old ports: A=19'0000000000000000000, B=19'1111111111111111111, Y=$procmux$310_Y
+      New ports: A=1'0, B=1'1, Y=$procmux$310_Y [0]
+      New connections: $procmux$310_Y [18:1] = { $procmux$310_Y [0] $procmux$310_Y [0] $procmux$310_Y [0] $procmux$310_Y [0] $procmux$310_Y [0] $procmux$310_Y [0] $procmux$310_Y [0] $procmux$310_Y [0] $procmux$310_Y [0] $procmux$310_Y [0] $procmux$310_Y [0] $procmux$310_Y [0] $procmux$310_Y [0] $procmux$310_Y [0] $procmux$310_Y [0] $procmux$310_Y [0] $procmux$310_Y [0] $procmux$310_Y [0] }
+    Consolidated identical input bits for $mux cell $procmux$328:
+      Old ports: A=19'0000000000000000000, B=19'1111111111111111111, Y=$procmux$328_Y
+      New ports: A=1'0, B=1'1, Y=$procmux$328_Y [0]
+      New connections: $procmux$328_Y [18:1] = { $procmux$328_Y [0] $procmux$328_Y [0] $procmux$328_Y [0] $procmux$328_Y [0] $procmux$328_Y [0] $procmux$328_Y [0] $procmux$328_Y [0] $procmux$328_Y [0] $procmux$328_Y [0] $procmux$328_Y [0] $procmux$328_Y [0] $procmux$328_Y [0] $procmux$328_Y [0] $procmux$328_Y [0] $procmux$328_Y [0] $procmux$328_Y [0] $procmux$328_Y [0] $procmux$328_Y [0] }
+    Consolidated identical input bits for $mux cell $procmux$346:
+      Old ports: A=19'0000000000000000000, B=19'1111111111111111111, Y=$procmux$346_Y
+      New ports: A=1'0, B=1'1, Y=$procmux$346_Y [0]
+      New connections: $procmux$346_Y [18:1] = { $procmux$346_Y [0] $procmux$346_Y [0] $procmux$346_Y [0] $procmux$346_Y [0] $procmux$346_Y [0] $procmux$346_Y [0] $procmux$346_Y [0] $procmux$346_Y [0] $procmux$346_Y [0] $procmux$346_Y [0] $procmux$346_Y [0] $procmux$346_Y [0] $procmux$346_Y [0] $procmux$346_Y [0] $procmux$346_Y [0] $procmux$346_Y [0] $procmux$346_Y [0] $procmux$346_Y [0] }
+    Consolidated identical input bits for $mux cell $procmux$364:
+      Old ports: A=19'0000000000000000000, B=19'1111111111111111111, Y=$procmux$364_Y
+      New ports: A=1'0, B=1'1, Y=$procmux$364_Y [0]
+      New connections: $procmux$364_Y [18:1] = { $procmux$364_Y [0] $procmux$364_Y [0] $procmux$364_Y [0] $procmux$364_Y [0] $procmux$364_Y [0] $procmux$364_Y [0] $procmux$364_Y [0] $procmux$364_Y [0] $procmux$364_Y [0] $procmux$364_Y [0] $procmux$364_Y [0] $procmux$364_Y [0] $procmux$364_Y [0] $procmux$364_Y [0] $procmux$364_Y [0] $procmux$364_Y [0] $procmux$364_Y [0] $procmux$364_Y [0] }
+    Consolidated identical input bits for $mux cell $procmux$382:
+      Old ports: A=19'0000000000000000000, B=19'1111111111111111111, Y=$procmux$382_Y
+      New ports: A=1'0, B=1'1, Y=$procmux$382_Y [0]
+      New connections: $procmux$382_Y [18:1] = { $procmux$382_Y [0] $procmux$382_Y [0] $procmux$382_Y [0] $procmux$382_Y [0] $procmux$382_Y [0] $procmux$382_Y [0] $procmux$382_Y [0] $procmux$382_Y [0] $procmux$382_Y [0] $procmux$382_Y [0] $procmux$382_Y [0] $procmux$382_Y [0] $procmux$382_Y [0] $procmux$382_Y [0] $procmux$382_Y [0] $procmux$382_Y [0] $procmux$382_Y [0] $procmux$382_Y [0] }
+    Consolidated identical input bits for $mux cell $procmux$400:
+      Old ports: A=19'0000000000000000000, B=19'1111111111111111111, Y=$procmux$400_Y
+      New ports: A=1'0, B=1'1, Y=$procmux$400_Y [0]
+      New connections: $procmux$400_Y [18:1] = { $procmux$400_Y [0] $procmux$400_Y [0] $procmux$400_Y [0] $procmux$400_Y [0] $procmux$400_Y [0] $procmux$400_Y [0] $procmux$400_Y [0] $procmux$400_Y [0] $procmux$400_Y [0] $procmux$400_Y [0] $procmux$400_Y [0] $procmux$400_Y [0] $procmux$400_Y [0] $procmux$400_Y [0] $procmux$400_Y [0] $procmux$400_Y [0] $procmux$400_Y [0] $procmux$400_Y [0] }
+    Consolidated identical input bits for $mux cell $procmux$512:
+      Old ports: A=8'11111111, B=8'00000000, Y=$procmux$512_Y
+      New ports: A=1'1, B=1'0, Y=$procmux$512_Y [0]
+      New connections: $procmux$512_Y [7:1] = { $procmux$512_Y [0] $procmux$512_Y [0] $procmux$512_Y [0] $procmux$512_Y [0] $procmux$512_Y [0] $procmux$512_Y [0] $procmux$512_Y [0] }
+    Consolidated identical input bits for $mux cell $procmux$548:
+      Old ports: A=8'00000000, B=8'11111111, Y=$procmux$548_Y
+      New ports: A=1'0, B=1'1, Y=$procmux$548_Y [0]
+      New connections: $procmux$548_Y [7:1] = { $procmux$548_Y [0] $procmux$548_Y [0] $procmux$548_Y [0] $procmux$548_Y [0] $procmux$548_Y [0] $procmux$548_Y [0] $procmux$548_Y [0] }
+    New ctrl vector for $pmux cell $flatten\u_controller.$procmux$762: $auto$opt_reduce.cc:137:opt_pmux$850
+  Optimizing cells in module \int8_matmul_accelerator.
+    Consolidated identical input bits for $mux cell $procmux$418:
+      Old ports: A=19'0000000000000000000, B=$2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$43_EN[18:0]$195, Y=$0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$43_EN[18:0]$144
+      New ports: A=1'0, B=$procmux$274_Y [0], Y=$0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$43_EN[18:0]$144 [0]
+      New connections: $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$43_EN[18:0]$144 [18:1] = { $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$43_EN[18:0]$144 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$43_EN[18:0]$144 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$43_EN[18:0]$144 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$43_EN[18:0]$144 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$43_EN[18:0]$144 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$43_EN[18:0]$144 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$43_EN[18:0]$144 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$43_EN[18:0]$144 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$43_EN[18:0]$144 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$43_EN[18:0]$144 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$43_EN[18:0]$144 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$43_EN[18:0]$144 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$43_EN[18:0]$144 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$43_EN[18:0]$144 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$43_EN[18:0]$144 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$43_EN[18:0]$144 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$43_EN[18:0]$144 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$43_EN[18:0]$144 [0] }
+    Consolidated identical input bits for $mux cell $procmux$427:
+      Old ports: A=19'0000000000000000000, B=$2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$42_EN[18:0]$192, Y=$0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$42_EN[18:0]$141
+      New ports: A=1'0, B=$procmux$292_Y [0], Y=$0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$42_EN[18:0]$141 [0]
+      New connections: $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$42_EN[18:0]$141 [18:1] = { $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$42_EN[18:0]$141 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$42_EN[18:0]$141 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$42_EN[18:0]$141 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$42_EN[18:0]$141 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$42_EN[18:0]$141 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$42_EN[18:0]$141 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$42_EN[18:0]$141 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$42_EN[18:0]$141 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$42_EN[18:0]$141 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$42_EN[18:0]$141 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$42_EN[18:0]$141 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$42_EN[18:0]$141 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$42_EN[18:0]$141 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$42_EN[18:0]$141 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$42_EN[18:0]$141 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$42_EN[18:0]$141 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$42_EN[18:0]$141 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$42_EN[18:0]$141 [0] }
+    Consolidated identical input bits for $mux cell $procmux$436:
+      Old ports: A=19'0000000000000000000, B=$2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$41_EN[18:0]$189, Y=$0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$41_EN[18:0]$138
+      New ports: A=1'0, B=$procmux$310_Y [0], Y=$0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$41_EN[18:0]$138 [0]
+      New connections: $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$41_EN[18:0]$138 [18:1] = { $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$41_EN[18:0]$138 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$41_EN[18:0]$138 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$41_EN[18:0]$138 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$41_EN[18:0]$138 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$41_EN[18:0]$138 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$41_EN[18:0]$138 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$41_EN[18:0]$138 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$41_EN[18:0]$138 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$41_EN[18:0]$138 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$41_EN[18:0]$138 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$41_EN[18:0]$138 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$41_EN[18:0]$138 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$41_EN[18:0]$138 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$41_EN[18:0]$138 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$41_EN[18:0]$138 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$41_EN[18:0]$138 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$41_EN[18:0]$138 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$41_EN[18:0]$138 [0] }
+    Consolidated identical input bits for $mux cell $procmux$445:
+      Old ports: A=19'0000000000000000000, B=$2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$40_EN[18:0]$186, Y=$0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$40_EN[18:0]$135
+      New ports: A=1'0, B=$procmux$328_Y [0], Y=$0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$40_EN[18:0]$135 [0]
+      New connections: $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$40_EN[18:0]$135 [18:1] = { $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$40_EN[18:0]$135 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$40_EN[18:0]$135 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$40_EN[18:0]$135 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$40_EN[18:0]$135 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$40_EN[18:0]$135 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$40_EN[18:0]$135 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$40_EN[18:0]$135 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$40_EN[18:0]$135 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$40_EN[18:0]$135 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$40_EN[18:0]$135 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$40_EN[18:0]$135 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$40_EN[18:0]$135 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$40_EN[18:0]$135 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$40_EN[18:0]$135 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$40_EN[18:0]$135 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$40_EN[18:0]$135 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$40_EN[18:0]$135 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$40_EN[18:0]$135 [0] }
+    Consolidated identical input bits for $mux cell $procmux$454:
+      Old ports: A=19'0000000000000000000, B=$2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$39_EN[18:0]$183, Y=$0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$39_EN[18:0]$132
+      New ports: A=1'0, B=$procmux$346_Y [0], Y=$0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$39_EN[18:0]$132 [0]
+      New connections: $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$39_EN[18:0]$132 [18:1] = { $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$39_EN[18:0]$132 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$39_EN[18:0]$132 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$39_EN[18:0]$132 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$39_EN[18:0]$132 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$39_EN[18:0]$132 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$39_EN[18:0]$132 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$39_EN[18:0]$132 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$39_EN[18:0]$132 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$39_EN[18:0]$132 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$39_EN[18:0]$132 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$39_EN[18:0]$132 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$39_EN[18:0]$132 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$39_EN[18:0]$132 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$39_EN[18:0]$132 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$39_EN[18:0]$132 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$39_EN[18:0]$132 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$39_EN[18:0]$132 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$39_EN[18:0]$132 [0] }
+    Consolidated identical input bits for $mux cell $procmux$463:
+      Old ports: A=19'0000000000000000000, B=$2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$38_EN[18:0]$180, Y=$0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$38_EN[18:0]$129
+      New ports: A=1'0, B=$procmux$364_Y [0], Y=$0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$38_EN[18:0]$129 [0]
+      New connections: $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$38_EN[18:0]$129 [18:1] = { $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$38_EN[18:0]$129 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$38_EN[18:0]$129 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$38_EN[18:0]$129 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$38_EN[18:0]$129 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$38_EN[18:0]$129 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$38_EN[18:0]$129 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$38_EN[18:0]$129 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$38_EN[18:0]$129 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$38_EN[18:0]$129 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$38_EN[18:0]$129 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$38_EN[18:0]$129 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$38_EN[18:0]$129 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$38_EN[18:0]$129 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$38_EN[18:0]$129 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$38_EN[18:0]$129 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$38_EN[18:0]$129 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$38_EN[18:0]$129 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$38_EN[18:0]$129 [0] }
+    Consolidated identical input bits for $mux cell $procmux$472:
+      Old ports: A=19'0000000000000000000, B=$2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$37_EN[18:0]$177, Y=$0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$37_EN[18:0]$126
+      New ports: A=1'0, B=$procmux$382_Y [0], Y=$0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$37_EN[18:0]$126 [0]
+      New connections: $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$37_EN[18:0]$126 [18:1] = { $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$37_EN[18:0]$126 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$37_EN[18:0]$126 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$37_EN[18:0]$126 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$37_EN[18:0]$126 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$37_EN[18:0]$126 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$37_EN[18:0]$126 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$37_EN[18:0]$126 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$37_EN[18:0]$126 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$37_EN[18:0]$126 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$37_EN[18:0]$126 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$37_EN[18:0]$126 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$37_EN[18:0]$126 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$37_EN[18:0]$126 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$37_EN[18:0]$126 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$37_EN[18:0]$126 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$37_EN[18:0]$126 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$37_EN[18:0]$126 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$37_EN[18:0]$126 [0] }
+    Consolidated identical input bits for $mux cell $procmux$481:
+      Old ports: A=19'0000000000000000000, B=$2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$36_EN[18:0]$174, Y=$0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$36_EN[18:0]$123
+      New ports: A=1'0, B=$procmux$400_Y [0], Y=$0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$36_EN[18:0]$123 [0]
+      New connections: $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$36_EN[18:0]$123 [18:1] = { $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$36_EN[18:0]$123 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$36_EN[18:0]$123 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$36_EN[18:0]$123 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$36_EN[18:0]$123 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$36_EN[18:0]$123 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$36_EN[18:0]$123 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$36_EN[18:0]$123 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$36_EN[18:0]$123 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$36_EN[18:0]$123 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$36_EN[18:0]$123 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$36_EN[18:0]$123 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$36_EN[18:0]$123 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$36_EN[18:0]$123 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$36_EN[18:0]$123 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$36_EN[18:0]$123 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$36_EN[18:0]$123 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$36_EN[18:0]$123 [0] $0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$36_EN[18:0]$123 [0] }
+    Consolidated identical input bits for $mux cell $procmux$595:
+      Old ports: A=8'00000000, B=$3$memwr$\b_mem$rtl/int8_matmul_accelerator.sv:95$35_EN[7:0]$91, Y=$procmux$595_Y
+      New ports: A=1'0, B=$procmux$548_Y [0], Y=$procmux$595_Y [0]
+      New connections: $procmux$595_Y [7:1] = { $procmux$595_Y [0] $procmux$595_Y [0] $procmux$595_Y [0] $procmux$595_Y [0] $procmux$595_Y [0] $procmux$595_Y [0] $procmux$595_Y [0] }
+    Consolidated identical input bits for $mux cell $procmux$613:
+      Old ports: A=8'00000000, B=$3$memwr$\a_mem$rtl/int8_matmul_accelerator.sv:88$34_EN[7:0]$88, Y=$procmux$613_Y
+      New ports: A=1'0, B=$procmux$512_Y [0], Y=$procmux$613_Y [0]
+      New connections: $procmux$613_Y [7:1] = { $procmux$613_Y [0] $procmux$613_Y [0] $procmux$613_Y [0] $procmux$613_Y [0] $procmux$613_Y [0] $procmux$613_Y [0] $procmux$613_Y [0] }
+  Optimizing cells in module \int8_matmul_accelerator.
+    Consolidated identical input bits for $mux cell $procmux$649:
+      Old ports: A=8'00000000, B=$2$memwr$\b_mem$rtl/int8_matmul_accelerator.sv:95$35_EN[7:0]$80, Y=$0$memwr$\b_mem$rtl/int8_matmul_accelerator.sv:95$35_EN[7:0]$58
+      New ports: A=1'0, B=$procmux$595_Y [0], Y=$0$memwr$\b_mem$rtl/int8_matmul_accelerator.sv:95$35_EN[7:0]$58 [0]
+      New connections: $0$memwr$\b_mem$rtl/int8_matmul_accelerator.sv:95$35_EN[7:0]$58 [7:1] = { $0$memwr$\b_mem$rtl/int8_matmul_accelerator.sv:95$35_EN[7:0]$58 [0] $0$memwr$\b_mem$rtl/int8_matmul_accelerator.sv:95$35_EN[7:0]$58 [0] $0$memwr$\b_mem$rtl/int8_matmul_accelerator.sv:95$35_EN[7:0]$58 [0] $0$memwr$\b_mem$rtl/int8_matmul_accelerator.sv:95$35_EN[7:0]$58 [0] $0$memwr$\b_mem$rtl/int8_matmul_accelerator.sv:95$35_EN[7:0]$58 [0] $0$memwr$\b_mem$rtl/int8_matmul_accelerator.sv:95$35_EN[7:0]$58 [0] $0$memwr$\b_mem$rtl/int8_matmul_accelerator.sv:95$35_EN[7:0]$58 [0] }
+    Consolidated identical input bits for $mux cell $procmux$658:
+      Old ports: A=8'00000000, B=$2$memwr$\a_mem$rtl/int8_matmul_accelerator.sv:88$34_EN[7:0]$77, Y=$0$memwr$\a_mem$rtl/int8_matmul_accelerator.sv:88$34_EN[7:0]$55
+      New ports: A=1'0, B=$procmux$613_Y [0], Y=$0$memwr$\a_mem$rtl/int8_matmul_accelerator.sv:88$34_EN[7:0]$55 [0]
+      New connections: $0$memwr$\a_mem$rtl/int8_matmul_accelerator.sv:88$34_EN[7:0]$55 [7:1] = { $0$memwr$\a_mem$rtl/int8_matmul_accelerator.sv:88$34_EN[7:0]$55 [0] $0$memwr$\a_mem$rtl/int8_matmul_accelerator.sv:88$34_EN[7:0]$55 [0] $0$memwr$\a_mem$rtl/int8_matmul_accelerator.sv:88$34_EN[7:0]$55 [0] $0$memwr$\a_mem$rtl/int8_matmul_accelerator.sv:88$34_EN[7:0]$55 [0] $0$memwr$\a_mem$rtl/int8_matmul_accelerator.sv:88$34_EN[7:0]$55 [0] $0$memwr$\a_mem$rtl/int8_matmul_accelerator.sv:88$34_EN[7:0]$55 [0] $0$memwr$\a_mem$rtl/int8_matmul_accelerator.sv:88$34_EN[7:0]$55 [0] }
+  Optimizing cells in module \int8_matmul_accelerator.
+Performed a total of 23 changes.
+
+8.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\int8_matmul_accelerator'.
+<suppressed ~84 debug messages>
+Removed a total of 28 cells.
+
+8.7.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+8.7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \int8_matmul_accelerator..
+Removed 0 unused cells and 97 unused wires.
+<suppressed ~1 debug messages>
+
+8.7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module int8_matmul_accelerator.
+
+8.7.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+8.7.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \int8_matmul_accelerator..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~54 debug messages>
+
+8.7.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \int8_matmul_accelerator.
+Performed a total of 0 changes.
+
+8.7.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\int8_matmul_accelerator'.
+Removed a total of 0 cells.
+
+8.7.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+8.7.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \int8_matmul_accelerator..
+
+8.7.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module int8_matmul_accelerator.
+
+8.7.16. Finished OPT passes. (There is nothing left to do.)
+
+8.8. Executing FSM pass (extract and optimize FSM).
+
+8.8.1. Executing FSM_DETECT pass (finding FSMs in design).
+Found FSM state register int8_matmul_accelerator.u_controller.state.
+
+8.8.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+Extracting FSM `\u_controller.state' from module `\int8_matmul_accelerator'.
+  found $dff cell for state register: $flatten\u_controller.$procdff$824
+  root of input selection tree: $flatten\u_controller.$0\state[2:0]
+  found reset state: 3'000 (guessed from mux tree)
+  found ctrl input: \rst_n
+  found state code: 3'000
+  found ctrl input: $flatten\u_controller.$eq$rtl/matmul_controller.sv:174$248_Y
+  found ctrl input: $flatten\u_controller.$procmux$731_CMP
+  found ctrl input: $flatten\u_controller.$eq$rtl/matmul_controller.sv:162$245_Y
+  found ctrl input: $flatten\u_controller.$eq$rtl/matmul_controller.sv:153$243_Y
+  found ctrl input: $flatten\u_controller.$eq$rtl/matmul_controller.sv:103$240_Y
+  found state code: 3'001
+  found state code: 3'100
+  found state code: 3'011
+  found ctrl input: $flatten\u_controller.$eq$rtl/matmul_controller.sv:164$246_Y
+  found state code: 3'010
+  found ctrl input: \start_accepted
+  found ctrl output: $flatten\u_controller.$procmux$759_CMP
+  found ctrl output: $flatten\u_controller.$procmux$731_CMP
+  found ctrl output: $flatten\u_controller.$eq$rtl/matmul_controller.sv:174$248_Y
+  found ctrl output: $flatten\u_controller.$eq$rtl/matmul_controller.sv:162$245_Y
+  found ctrl output: $flatten\u_controller.$eq$rtl/matmul_controller.sv:153$243_Y
+  ctrl inputs: { $flatten\u_controller.$eq$rtl/matmul_controller.sv:103$240_Y $flatten\u_controller.$eq$rtl/matmul_controller.sv:164$246_Y \start_accepted \rst_n }
+  ctrl outputs: { $flatten\u_controller.$0\state[2:0] $flatten\u_controller.$eq$rtl/matmul_controller.sv:153$243_Y $flatten\u_controller.$eq$rtl/matmul_controller.sv:162$245_Y $flatten\u_controller.$eq$rtl/matmul_controller.sv:174$248_Y $flatten\u_controller.$procmux$731_CMP $flatten\u_controller.$procmux$759_CMP }
+  transition:      3'000 4'---0 ->      3'000 8'00010000
+  transition:      3'000 4'--01 ->      3'000 8'00010000
+  transition:      3'000 4'--11 ->      3'001 8'00110000
+  transition:      3'100 4'---0 ->      3'000 8'00000001
+  transition:      3'100 4'---1 ->      3'000 8'00000001
+  transition:      3'010 4'---0 ->      3'000 8'00000010
+  transition:      3'010 4'---1 ->      3'011 8'01100010
+  transition:      3'001 4'---0 ->      3'000 8'00001000
+  transition:      3'001 4'-0-1 ->      3'001 8'00101000
+  transition:      3'001 4'-1-1 ->      3'010 8'01001000
+  transition:      3'011 4'---0 ->      3'000 8'00000100
+  transition:      3'011 4'0--1 ->      3'001 8'00100100
+  transition:      3'011 4'1--1 ->      3'100 8'10000100
+
+8.8.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+Optimizing FSM `$fsm$\u_controller.state$851' from module `\int8_matmul_accelerator'.
+  Merging pattern 4'---0 and 4'---1 from group (1 0 8'00000001).
+  Merging pattern 4'---1 and 4'---0 from group (1 0 8'00000001).
+
+8.8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \int8_matmul_accelerator..
+Removed 11 unused cells and 11 unused wires.
+<suppressed ~13 debug messages>
+
+8.8.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+Optimizing FSM `$fsm$\u_controller.state$851' from module `\int8_matmul_accelerator'.
+  Removing unused output signal $flatten\u_controller.$0\state[2:0] [0].
+  Removing unused output signal $flatten\u_controller.$0\state[2:0] [1].
+  Removing unused output signal $flatten\u_controller.$0\state[2:0] [2].
+
+8.8.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+Recoding FSM `$fsm$\u_controller.state$851' from module `\int8_matmul_accelerator' using `auto' encoding:
+  mapping auto encoding to `one-hot` for this FSM.
+  000 -> ----1
+  100 -> ---1-
+  010 -> --1--
+  001 -> -1---
+  011 -> 1----
+
+8.8.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+FSM `$fsm$\u_controller.state$851' from module `int8_matmul_accelerator':
+-------------------------------------
+
+  Information on FSM $fsm$\u_controller.state$851 (\u_controller.state):
+
+  Number of input signals:    4
+  Number of output signals:   5
+  Number of state bits:       5
+
+  Input signals:
+    0: \rst_n
+    1: \start_accepted
+    2: $flatten\u_controller.$eq$rtl/matmul_controller.sv:164$246_Y
+    3: $flatten\u_controller.$eq$rtl/matmul_controller.sv:103$240_Y
+
+  Output signals:
+    0: $flatten\u_controller.$procmux$759_CMP
+    1: $flatten\u_controller.$procmux$731_CMP
+    2: $flatten\u_controller.$eq$rtl/matmul_controller.sv:174$248_Y
+    3: $flatten\u_controller.$eq$rtl/matmul_controller.sv:162$245_Y
+    4: $flatten\u_controller.$eq$rtl/matmul_controller.sv:153$243_Y
+
+  State encoding:
+    0:    5'----1  <RESET STATE>
+    1:    5'---1-
+    2:    5'--1--
+    3:    5'-1---
+    4:    5'1----
+
+  Transition Table (state_in, ctrl_in, state_out, ctrl_out):
+      0:     0 4'---0   ->     0 5'10000
+      1:     0 4'--01   ->     0 5'10000
+      2:     0 4'--11   ->     3 5'10000
+      3:     1 4'----   ->     0 5'00001
+      4:     2 4'---0   ->     0 5'00010
+      5:     2 4'---1   ->     4 5'00010
+      6:     3 4'---0   ->     0 5'01000
+      7:     3 4'-1-1   ->     2 5'01000
+      8:     3 4'-0-1   ->     3 5'01000
+      9:     4 4'---0   ->     0 5'00100
+     10:     4 4'1--1   ->     1 5'00100
+     11:     4 4'0--1   ->     3 5'00100
+
+-------------------------------------
+
+8.8.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+Mapping FSM `$fsm$\u_controller.state$851' from module `\int8_matmul_accelerator'.
+
+8.9. Executing OPT pass (performing simple optimizations).
+
+8.9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module int8_matmul_accelerator.
+<suppressed ~2 debug messages>
+
+8.9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\int8_matmul_accelerator'.
+Removed a total of 0 cells.
+
+8.9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \int8_matmul_accelerator..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~53 debug messages>
+
+8.9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \int8_matmul_accelerator.
+Performed a total of 0 changes.
+
+8.9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\int8_matmul_accelerator'.
+Removed a total of 0 cells.
+
+8.9.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $procdff$811 ($dff) from module int8_matmul_accelerator (D = $2$lookahead\b_written$49[63:0]$82, Q = \b_written, rval = 64'0000000000000000000000000000000000000000000000000000000000000000).
+Adding EN signal on $auto$ff.cc:266:slice$894 ($sdff) from module int8_matmul_accelerator (D = $or$rtl/int8_matmul_accelerator.sv:0$107_Y, Q = \b_written).
+Adding SRST signal on $procdff$810 ($dff) from module int8_matmul_accelerator (D = $2$lookahead\a_written$48[63:0]$81, Q = \a_written, rval = 64'0000000000000000000000000000000000000000000000000000000000000000).
+Adding EN signal on $auto$ff.cc:266:slice$898 ($sdff) from module int8_matmul_accelerator (D = $or$rtl/int8_matmul_accelerator.sv:0$100_Y, Q = \a_written).
+Adding SRST signal on $procdff$784 ($dff) from module int8_matmul_accelerator (D = $procmux$259_Y, Q = \result_valid, rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$904 ($sdff) from module int8_matmul_accelerator (D = 1'1, Q = \result_valid).
+Adding SRST signal on $procdff$783 ($dff) from module int8_matmul_accelerator (D = $logic_and$rtl/int8_matmul_accelerator.sv:242$219_Y, Q = \rd_valid, rval = 1'0).
+Adding SRST signal on $procdff$782 ($dff) from module int8_matmul_accelerator (D = $procmux$254_Y, Q = \rd_data, rval = 19'0000000000000000000).
+Adding EN signal on $auto$ff.cc:266:slice$911 ($sdff) from module int8_matmul_accelerator (D = $memrd$\c_mem$rtl/int8_matmul_accelerator.sv:245$223_DATA, Q = \rd_data).
+Adding SRST signal on $flatten\u_mac_array.\gen_mac_lanes[7].u_mac_lane.$procdff$826 ($dff) from module int8_matmul_accelerator (D = $flatten\u_mac_array.\gen_mac_lanes[7].u_mac_lane.$procmux$769_Y, Q = \u_mac_array.gen_mac_lanes[7].u_mac_lane.product_pipe, rval = 16'0000000000000000).
+Adding EN signal on $auto$ff.cc:266:slice$913 ($sdff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[7].u_mac_lane.product_comb, Q = \u_mac_array.gen_mac_lanes[7].u_mac_lane.product_pipe).
+Adding SRST signal on $flatten\u_mac_array.\gen_mac_lanes[7].u_mac_lane.$procdff$825 ($dff) from module int8_matmul_accelerator (D = $flatten\u_mac_array.\gen_mac_lanes[7].u_mac_lane.$procmux$774_Y, Q = \u_mac_array.gen_mac_lanes[7].u_mac_lane.acc, rval = 19'0000000000000000000).
+Adding EN signal on $auto$ff.cc:266:slice$915 ($sdff) from module int8_matmul_accelerator (D = $flatten\u_mac_array.\gen_mac_lanes[7].u_mac_lane.$add$rtl/mac_lane.sv:77$228_Y, Q = \u_mac_array.gen_mac_lanes[7].u_mac_lane.acc).
+Adding SRST signal on $flatten\u_mac_array.\gen_mac_lanes[6].u_mac_lane.$procdff$826 ($dff) from module int8_matmul_accelerator (D = $flatten\u_mac_array.\gen_mac_lanes[6].u_mac_lane.$procmux$769_Y, Q = \u_mac_array.gen_mac_lanes[6].u_mac_lane.product_pipe, rval = 16'0000000000000000).
+Adding EN signal on $auto$ff.cc:266:slice$921 ($sdff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[6].u_mac_lane.product_comb, Q = \u_mac_array.gen_mac_lanes[6].u_mac_lane.product_pipe).
+Adding SRST signal on $flatten\u_mac_array.\gen_mac_lanes[6].u_mac_lane.$procdff$825 ($dff) from module int8_matmul_accelerator (D = $flatten\u_mac_array.\gen_mac_lanes[6].u_mac_lane.$procmux$774_Y, Q = \u_mac_array.gen_mac_lanes[6].u_mac_lane.acc, rval = 19'0000000000000000000).
+Adding EN signal on $auto$ff.cc:266:slice$923 ($sdff) from module int8_matmul_accelerator (D = $flatten\u_mac_array.\gen_mac_lanes[6].u_mac_lane.$add$rtl/mac_lane.sv:77$228_Y, Q = \u_mac_array.gen_mac_lanes[6].u_mac_lane.acc).
+Adding SRST signal on $flatten\u_mac_array.\gen_mac_lanes[5].u_mac_lane.$procdff$826 ($dff) from module int8_matmul_accelerator (D = $flatten\u_mac_array.\gen_mac_lanes[5].u_mac_lane.$procmux$769_Y, Q = \u_mac_array.gen_mac_lanes[5].u_mac_lane.product_pipe, rval = 16'0000000000000000).
+Adding EN signal on $auto$ff.cc:266:slice$929 ($sdff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[5].u_mac_lane.product_comb, Q = \u_mac_array.gen_mac_lanes[5].u_mac_lane.product_pipe).
+Adding SRST signal on $flatten\u_mac_array.\gen_mac_lanes[5].u_mac_lane.$procdff$825 ($dff) from module int8_matmul_accelerator (D = $flatten\u_mac_array.\gen_mac_lanes[5].u_mac_lane.$procmux$774_Y, Q = \u_mac_array.gen_mac_lanes[5].u_mac_lane.acc, rval = 19'0000000000000000000).
+Adding EN signal on $auto$ff.cc:266:slice$931 ($sdff) from module int8_matmul_accelerator (D = $flatten\u_mac_array.\gen_mac_lanes[5].u_mac_lane.$add$rtl/mac_lane.sv:77$228_Y, Q = \u_mac_array.gen_mac_lanes[5].u_mac_lane.acc).
+Adding SRST signal on $flatten\u_mac_array.\gen_mac_lanes[4].u_mac_lane.$procdff$826 ($dff) from module int8_matmul_accelerator (D = $flatten\u_mac_array.\gen_mac_lanes[4].u_mac_lane.$procmux$769_Y, Q = \u_mac_array.gen_mac_lanes[4].u_mac_lane.product_pipe, rval = 16'0000000000000000).
+Adding EN signal on $auto$ff.cc:266:slice$937 ($sdff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[4].u_mac_lane.product_comb, Q = \u_mac_array.gen_mac_lanes[4].u_mac_lane.product_pipe).
+Adding SRST signal on $flatten\u_mac_array.\gen_mac_lanes[4].u_mac_lane.$procdff$825 ($dff) from module int8_matmul_accelerator (D = $flatten\u_mac_array.\gen_mac_lanes[4].u_mac_lane.$procmux$774_Y, Q = \u_mac_array.gen_mac_lanes[4].u_mac_lane.acc, rval = 19'0000000000000000000).
+Adding EN signal on $auto$ff.cc:266:slice$939 ($sdff) from module int8_matmul_accelerator (D = $flatten\u_mac_array.\gen_mac_lanes[4].u_mac_lane.$add$rtl/mac_lane.sv:77$228_Y, Q = \u_mac_array.gen_mac_lanes[4].u_mac_lane.acc).
+Adding SRST signal on $flatten\u_mac_array.\gen_mac_lanes[3].u_mac_lane.$procdff$826 ($dff) from module int8_matmul_accelerator (D = $flatten\u_mac_array.\gen_mac_lanes[3].u_mac_lane.$procmux$769_Y, Q = \u_mac_array.gen_mac_lanes[3].u_mac_lane.product_pipe, rval = 16'0000000000000000).
+Adding EN signal on $auto$ff.cc:266:slice$945 ($sdff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[3].u_mac_lane.product_comb, Q = \u_mac_array.gen_mac_lanes[3].u_mac_lane.product_pipe).
+Adding SRST signal on $flatten\u_mac_array.\gen_mac_lanes[3].u_mac_lane.$procdff$825 ($dff) from module int8_matmul_accelerator (D = $flatten\u_mac_array.\gen_mac_lanes[3].u_mac_lane.$procmux$774_Y, Q = \u_mac_array.gen_mac_lanes[3].u_mac_lane.acc, rval = 19'0000000000000000000).
+Adding EN signal on $auto$ff.cc:266:slice$947 ($sdff) from module int8_matmul_accelerator (D = $flatten\u_mac_array.\gen_mac_lanes[3].u_mac_lane.$add$rtl/mac_lane.sv:77$228_Y, Q = \u_mac_array.gen_mac_lanes[3].u_mac_lane.acc).
+Adding SRST signal on $flatten\u_mac_array.\gen_mac_lanes[2].u_mac_lane.$procdff$827 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[0].u_mac_lane.input_valid, Q = \u_mac_array.gen_mac_lanes[2].u_mac_lane.product_valid_pipe, rval = 1'0).
+Adding SRST signal on $flatten\u_mac_array.\gen_mac_lanes[2].u_mac_lane.$procdff$826 ($dff) from module int8_matmul_accelerator (D = $flatten\u_mac_array.\gen_mac_lanes[2].u_mac_lane.$procmux$769_Y, Q = \u_mac_array.gen_mac_lanes[2].u_mac_lane.product_pipe, rval = 16'0000000000000000).
+Adding EN signal on $auto$ff.cc:266:slice$954 ($sdff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[2].u_mac_lane.product_comb, Q = \u_mac_array.gen_mac_lanes[2].u_mac_lane.product_pipe).
+Adding SRST signal on $flatten\u_mac_array.\gen_mac_lanes[2].u_mac_lane.$procdff$825 ($dff) from module int8_matmul_accelerator (D = $flatten\u_mac_array.\gen_mac_lanes[2].u_mac_lane.$procmux$774_Y, Q = \u_mac_array.gen_mac_lanes[2].u_mac_lane.acc, rval = 19'0000000000000000000).
+Adding EN signal on $auto$ff.cc:266:slice$956 ($sdff) from module int8_matmul_accelerator (D = $flatten\u_mac_array.\gen_mac_lanes[2].u_mac_lane.$add$rtl/mac_lane.sv:77$228_Y, Q = \u_mac_array.gen_mac_lanes[2].u_mac_lane.acc).
+Adding SRST signal on $flatten\u_mac_array.\gen_mac_lanes[1].u_mac_lane.$procdff$826 ($dff) from module int8_matmul_accelerator (D = $flatten\u_mac_array.\gen_mac_lanes[1].u_mac_lane.$procmux$769_Y, Q = \u_mac_array.gen_mac_lanes[1].u_mac_lane.product_pipe, rval = 16'0000000000000000).
+Adding EN signal on $auto$ff.cc:266:slice$962 ($sdff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[1].u_mac_lane.product_comb, Q = \u_mac_array.gen_mac_lanes[1].u_mac_lane.product_pipe).
+Adding SRST signal on $flatten\u_mac_array.\gen_mac_lanes[1].u_mac_lane.$procdff$825 ($dff) from module int8_matmul_accelerator (D = $flatten\u_mac_array.\gen_mac_lanes[1].u_mac_lane.$procmux$774_Y, Q = \u_mac_array.gen_mac_lanes[1].u_mac_lane.acc, rval = 19'0000000000000000000).
+Adding EN signal on $auto$ff.cc:266:slice$964 ($sdff) from module int8_matmul_accelerator (D = $flatten\u_mac_array.\gen_mac_lanes[1].u_mac_lane.$add$rtl/mac_lane.sv:77$228_Y, Q = \u_mac_array.gen_mac_lanes[1].u_mac_lane.acc).
+Adding SRST signal on $flatten\u_mac_array.\gen_mac_lanes[0].u_mac_lane.$procdff$826 ($dff) from module int8_matmul_accelerator (D = $flatten\u_mac_array.\gen_mac_lanes[0].u_mac_lane.$procmux$769_Y, Q = \u_mac_array.gen_mac_lanes[0].u_mac_lane.product_pipe, rval = 16'0000000000000000).
+Adding EN signal on $auto$ff.cc:266:slice$970 ($sdff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[0].u_mac_lane.product_comb, Q = \u_mac_array.gen_mac_lanes[0].u_mac_lane.product_pipe).
+Adding SRST signal on $flatten\u_mac_array.\gen_mac_lanes[0].u_mac_lane.$procdff$825 ($dff) from module int8_matmul_accelerator (D = $flatten\u_mac_array.\gen_mac_lanes[0].u_mac_lane.$procmux$774_Y, Q = \u_mac_array.gen_mac_lanes[0].u_mac_lane.acc, rval = 19'0000000000000000000).
+Adding EN signal on $auto$ff.cc:266:slice$972 ($sdff) from module int8_matmul_accelerator (D = $flatten\u_mac_array.\gen_mac_lanes[0].u_mac_lane.$add$rtl/mac_lane.sv:77$228_Y, Q = \u_mac_array.gen_mac_lanes[0].u_mac_lane.acc).
+Adding SRST signal on $flatten\u_controller.$procdff$823 ($dff) from module int8_matmul_accelerator (D = $flatten\u_controller.$procmux$679_Y, Q = \u_controller.k_idx, rval = 3'000).
+Adding EN signal on $auto$ff.cc:266:slice$978 ($sdff) from module int8_matmul_accelerator (D = $flatten\u_controller.$procmux$677_Y, Q = \u_controller.k_idx).
+Adding SRST signal on $flatten\u_controller.$procdff$822 ($dff) from module int8_matmul_accelerator (D = $flatten\u_controller.$procmux$693_Y, Q = \u_controller.row_idx, rval = 3'000).
+Adding EN signal on $auto$ff.cc:266:slice$984 ($sdff) from module int8_matmul_accelerator (D = $flatten\u_controller.$procmux$688_Y, Q = \u_controller.row_idx).
+
+8.9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \int8_matmul_accelerator..
+Removed 60 unused cells and 69 unused wires.
+<suppressed ~61 debug messages>
+
+8.9.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module int8_matmul_accelerator.
+
+8.9.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+8.9.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \int8_matmul_accelerator..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~31 debug messages>
+
+8.9.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \int8_matmul_accelerator.
+Performed a total of 0 changes.
+
+8.9.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\int8_matmul_accelerator'.
+<suppressed ~57 debug messages>
+Removed a total of 19 cells.
+
+8.9.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+8.9.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \int8_matmul_accelerator..
+Removed 0 unused cells and 19 unused wires.
+<suppressed ~1 debug messages>
+
+8.9.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module int8_matmul_accelerator.
+
+8.9.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+8.9.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \int8_matmul_accelerator..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~31 debug messages>
+
+8.9.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \int8_matmul_accelerator.
+Performed a total of 0 changes.
+
+8.9.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\int8_matmul_accelerator'.
+Removed a total of 0 cells.
+
+8.9.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+8.9.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \int8_matmul_accelerator..
+
+8.9.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module int8_matmul_accelerator.
+
+8.9.23. Finished OPT passes. (There is nothing left to do.)
+
+8.10. Executing WREDUCE pass (reducing word size of cells).
+Removed top 26 address bits (of 32) from memory init port int8_matmul_accelerator.$auto$proc_memwr.cc:45:proc_memwr$828 (c_mem).
+Removed top 26 address bits (of 32) from memory init port int8_matmul_accelerator.$auto$proc_memwr.cc:45:proc_memwr$829 (c_mem).
+Removed top 26 address bits (of 32) from memory init port int8_matmul_accelerator.$auto$proc_memwr.cc:45:proc_memwr$830 (c_mem).
+Removed top 26 address bits (of 32) from memory init port int8_matmul_accelerator.$auto$proc_memwr.cc:45:proc_memwr$831 (c_mem).
+Removed top 26 address bits (of 32) from memory init port int8_matmul_accelerator.$auto$proc_memwr.cc:45:proc_memwr$832 (c_mem).
+Removed top 26 address bits (of 32) from memory init port int8_matmul_accelerator.$auto$proc_memwr.cc:45:proc_memwr$833 (c_mem).
+Removed top 26 address bits (of 32) from memory init port int8_matmul_accelerator.$auto$proc_memwr.cc:45:proc_memwr$834 (c_mem).
+Removed top 26 address bits (of 32) from memory init port int8_matmul_accelerator.$auto$proc_memwr.cc:45:proc_memwr$835 (c_mem).
+Converting cell int8_matmul_accelerator.$neg$rtl/int8_matmul_accelerator.sv:0$101 ($neg) from signed to unsigned.
+Removed top 1 bits (of 7) from port A of cell int8_matmul_accelerator.$neg$rtl/int8_matmul_accelerator.sv:0$101 ($neg).
+Removed top 1 bits (of 2) from port B of cell int8_matmul_accelerator.$auto$fsm_map.cc:77:implement_pattern_cache$882 ($eq).
+Removed top 26 bits (of 32) from port A of cell int8_matmul_accelerator.$add$rtl/int8_matmul_accelerator.sv:192$199 ($add).
+Removed top 31 bits (of 32) from port B of cell int8_matmul_accelerator.$add$rtl/int8_matmul_accelerator.sv:192$199 ($add).
+Removed top 25 bits (of 32) from port Y of cell int8_matmul_accelerator.$add$rtl/int8_matmul_accelerator.sv:192$199 ($add).
+Removed top 26 bits (of 32) from port A of cell int8_matmul_accelerator.$add$rtl/int8_matmul_accelerator.sv:192$201 ($add).
+Removed top 30 bits (of 32) from port B of cell int8_matmul_accelerator.$add$rtl/int8_matmul_accelerator.sv:192$201 ($add).
+Removed top 25 bits (of 32) from port Y of cell int8_matmul_accelerator.$add$rtl/int8_matmul_accelerator.sv:192$201 ($add).
+Removed top 26 bits (of 32) from port A of cell int8_matmul_accelerator.$add$rtl/int8_matmul_accelerator.sv:192$203 ($add).
+Removed top 30 bits (of 32) from port B of cell int8_matmul_accelerator.$add$rtl/int8_matmul_accelerator.sv:192$203 ($add).
+Removed top 25 bits (of 32) from port Y of cell int8_matmul_accelerator.$add$rtl/int8_matmul_accelerator.sv:192$203 ($add).
+Removed top 26 bits (of 32) from port A of cell int8_matmul_accelerator.$add$rtl/int8_matmul_accelerator.sv:192$205 ($add).
+Removed top 29 bits (of 32) from port B of cell int8_matmul_accelerator.$add$rtl/int8_matmul_accelerator.sv:192$205 ($add).
+Removed top 25 bits (of 32) from port Y of cell int8_matmul_accelerator.$add$rtl/int8_matmul_accelerator.sv:192$205 ($add).
+Removed top 26 bits (of 32) from port A of cell int8_matmul_accelerator.$add$rtl/int8_matmul_accelerator.sv:192$207 ($add).
+Removed top 29 bits (of 32) from port B of cell int8_matmul_accelerator.$add$rtl/int8_matmul_accelerator.sv:192$207 ($add).
+Removed top 25 bits (of 32) from port Y of cell int8_matmul_accelerator.$add$rtl/int8_matmul_accelerator.sv:192$207 ($add).
+Removed top 26 bits (of 32) from port A of cell int8_matmul_accelerator.$add$rtl/int8_matmul_accelerator.sv:192$209 ($add).
+Removed top 29 bits (of 32) from port B of cell int8_matmul_accelerator.$add$rtl/int8_matmul_accelerator.sv:192$209 ($add).
+Removed top 25 bits (of 32) from port Y of cell int8_matmul_accelerator.$add$rtl/int8_matmul_accelerator.sv:192$209 ($add).
+Removed top 26 bits (of 32) from port A of cell int8_matmul_accelerator.$add$rtl/int8_matmul_accelerator.sv:192$211 ($add).
+Removed top 29 bits (of 32) from port B of cell int8_matmul_accelerator.$add$rtl/int8_matmul_accelerator.sv:192$211 ($add).
+Removed top 25 bits (of 32) from port Y of cell int8_matmul_accelerator.$add$rtl/int8_matmul_accelerator.sv:192$211 ($add).
+Removed top 26 bits (of 32) from mux cell int8_matmul_accelerator.$procmux$424 ($mux).
+Removed top 26 bits (of 32) from mux cell int8_matmul_accelerator.$procmux$433 ($mux).
+Removed top 26 bits (of 32) from mux cell int8_matmul_accelerator.$procmux$442 ($mux).
+Removed top 26 bits (of 32) from mux cell int8_matmul_accelerator.$procmux$451 ($mux).
+Removed top 26 bits (of 32) from mux cell int8_matmul_accelerator.$procmux$460 ($mux).
+Removed top 26 bits (of 32) from mux cell int8_matmul_accelerator.$procmux$469 ($mux).
+Removed top 26 bits (of 32) from mux cell int8_matmul_accelerator.$procmux$478 ($mux).
+Removed top 26 bits (of 32) from mux cell int8_matmul_accelerator.$procmux$487 ($mux).
+Removed top 1 bits (of 2) from port B of cell int8_matmul_accelerator.$auto$fsm_map.cc:77:implement_pattern_cache$886 ($eq).
+Removed top 1 bits (of 2) from port B of cell int8_matmul_accelerator.$auto$fsm_map.cc:77:implement_pattern_cache$865 ($eq).
+Removed top 3 bits (of 19) from port B of cell int8_matmul_accelerator.$flatten\u_mac_array.\gen_mac_lanes[7].u_mac_lane.$add$rtl/mac_lane.sv:77$228 ($add).
+Removed top 3 bits (of 19) from port B of cell int8_matmul_accelerator.$flatten\u_mac_array.\gen_mac_lanes[6].u_mac_lane.$add$rtl/mac_lane.sv:77$228 ($add).
+Removed top 3 bits (of 19) from port B of cell int8_matmul_accelerator.$flatten\u_mac_array.\gen_mac_lanes[5].u_mac_lane.$add$rtl/mac_lane.sv:77$228 ($add).
+Removed top 3 bits (of 19) from port B of cell int8_matmul_accelerator.$flatten\u_mac_array.\gen_mac_lanes[4].u_mac_lane.$add$rtl/mac_lane.sv:77$228 ($add).
+Removed top 3 bits (of 19) from port B of cell int8_matmul_accelerator.$flatten\u_mac_array.\gen_mac_lanes[3].u_mac_lane.$add$rtl/mac_lane.sv:77$228 ($add).
+Removed top 3 bits (of 19) from port B of cell int8_matmul_accelerator.$flatten\u_mac_array.\gen_mac_lanes[2].u_mac_lane.$add$rtl/mac_lane.sv:77$228 ($add).
+Removed top 3 bits (of 19) from port B of cell int8_matmul_accelerator.$flatten\u_mac_array.\gen_mac_lanes[1].u_mac_lane.$add$rtl/mac_lane.sv:77$228 ($add).
+Removed top 3 bits (of 19) from port B of cell int8_matmul_accelerator.$flatten\u_mac_array.\gen_mac_lanes[0].u_mac_lane.$add$rtl/mac_lane.sv:77$228 ($add).
+Converting cell int8_matmul_accelerator.$flatten\u_mac_array.\gen_mac_lanes[7].u_mac_lane.\u_multiplier.$mul$rtl/int8_multiplier.sv:12$225 ($mul) from unsigned to signed.
+Removed top 8 bits (of 16) from port A of cell int8_matmul_accelerator.$flatten\u_mac_array.\gen_mac_lanes[7].u_mac_lane.\u_multiplier.$mul$rtl/int8_multiplier.sv:12$225 ($mul).
+Removed top 8 bits (of 16) from port B of cell int8_matmul_accelerator.$flatten\u_mac_array.\gen_mac_lanes[7].u_mac_lane.\u_multiplier.$mul$rtl/int8_multiplier.sv:12$225 ($mul).
+Converting cell int8_matmul_accelerator.$flatten\u_mac_array.\gen_mac_lanes[6].u_mac_lane.\u_multiplier.$mul$rtl/int8_multiplier.sv:12$225 ($mul) from unsigned to signed.
+Removed top 8 bits (of 16) from port A of cell int8_matmul_accelerator.$flatten\u_mac_array.\gen_mac_lanes[6].u_mac_lane.\u_multiplier.$mul$rtl/int8_multiplier.sv:12$225 ($mul).
+Removed top 8 bits (of 16) from port B of cell int8_matmul_accelerator.$flatten\u_mac_array.\gen_mac_lanes[6].u_mac_lane.\u_multiplier.$mul$rtl/int8_multiplier.sv:12$225 ($mul).
+Converting cell int8_matmul_accelerator.$flatten\u_mac_array.\gen_mac_lanes[5].u_mac_lane.\u_multiplier.$mul$rtl/int8_multiplier.sv:12$225 ($mul) from unsigned to signed.
+Removed top 8 bits (of 16) from port A of cell int8_matmul_accelerator.$flatten\u_mac_array.\gen_mac_lanes[5].u_mac_lane.\u_multiplier.$mul$rtl/int8_multiplier.sv:12$225 ($mul).
+Removed top 8 bits (of 16) from port B of cell int8_matmul_accelerator.$flatten\u_mac_array.\gen_mac_lanes[5].u_mac_lane.\u_multiplier.$mul$rtl/int8_multiplier.sv:12$225 ($mul).
+Converting cell int8_matmul_accelerator.$flatten\u_mac_array.\gen_mac_lanes[4].u_mac_lane.\u_multiplier.$mul$rtl/int8_multiplier.sv:12$225 ($mul) from unsigned to signed.
+Removed top 8 bits (of 16) from port A of cell int8_matmul_accelerator.$flatten\u_mac_array.\gen_mac_lanes[4].u_mac_lane.\u_multiplier.$mul$rtl/int8_multiplier.sv:12$225 ($mul).
+Removed top 8 bits (of 16) from port B of cell int8_matmul_accelerator.$flatten\u_mac_array.\gen_mac_lanes[4].u_mac_lane.\u_multiplier.$mul$rtl/int8_multiplier.sv:12$225 ($mul).
+Converting cell int8_matmul_accelerator.$flatten\u_mac_array.\gen_mac_lanes[3].u_mac_lane.\u_multiplier.$mul$rtl/int8_multiplier.sv:12$225 ($mul) from unsigned to signed.
+Removed top 8 bits (of 16) from port A of cell int8_matmul_accelerator.$flatten\u_mac_array.\gen_mac_lanes[3].u_mac_lane.\u_multiplier.$mul$rtl/int8_multiplier.sv:12$225 ($mul).
+Removed top 8 bits (of 16) from port B of cell int8_matmul_accelerator.$flatten\u_mac_array.\gen_mac_lanes[3].u_mac_lane.\u_multiplier.$mul$rtl/int8_multiplier.sv:12$225 ($mul).
+Converting cell int8_matmul_accelerator.$flatten\u_mac_array.\gen_mac_lanes[2].u_mac_lane.\u_multiplier.$mul$rtl/int8_multiplier.sv:12$225 ($mul) from unsigned to signed.
+Removed top 8 bits (of 16) from port A of cell int8_matmul_accelerator.$flatten\u_mac_array.\gen_mac_lanes[2].u_mac_lane.\u_multiplier.$mul$rtl/int8_multiplier.sv:12$225 ($mul).
+Removed top 8 bits (of 16) from port B of cell int8_matmul_accelerator.$flatten\u_mac_array.\gen_mac_lanes[2].u_mac_lane.\u_multiplier.$mul$rtl/int8_multiplier.sv:12$225 ($mul).
+Converting cell int8_matmul_accelerator.$flatten\u_mac_array.\gen_mac_lanes[1].u_mac_lane.\u_multiplier.$mul$rtl/int8_multiplier.sv:12$225 ($mul) from unsigned to signed.
+Removed top 8 bits (of 16) from port A of cell int8_matmul_accelerator.$flatten\u_mac_array.\gen_mac_lanes[1].u_mac_lane.\u_multiplier.$mul$rtl/int8_multiplier.sv:12$225 ($mul).
+Removed top 8 bits (of 16) from port B of cell int8_matmul_accelerator.$flatten\u_mac_array.\gen_mac_lanes[1].u_mac_lane.\u_multiplier.$mul$rtl/int8_multiplier.sv:12$225 ($mul).
+Converting cell int8_matmul_accelerator.$flatten\u_mac_array.\gen_mac_lanes[0].u_mac_lane.\u_multiplier.$mul$rtl/int8_multiplier.sv:12$225 ($mul) from unsigned to signed.
+Removed top 8 bits (of 16) from port A of cell int8_matmul_accelerator.$flatten\u_mac_array.\gen_mac_lanes[0].u_mac_lane.\u_multiplier.$mul$rtl/int8_multiplier.sv:12$225 ($mul).
+Removed top 8 bits (of 16) from port B of cell int8_matmul_accelerator.$flatten\u_mac_array.\gen_mac_lanes[0].u_mac_lane.\u_multiplier.$mul$rtl/int8_multiplier.sv:12$225 ($mul).
+Removed top 26 bits (of 32) from mux cell int8_matmul_accelerator.$procmux$286 ($mux).
+Removed top 26 bits (of 32) from mux cell int8_matmul_accelerator.$procmux$304 ($mux).
+Removed top 26 bits (of 32) from mux cell int8_matmul_accelerator.$procmux$322 ($mux).
+Removed top 26 bits (of 32) from mux cell int8_matmul_accelerator.$procmux$340 ($mux).
+Removed top 26 bits (of 32) from mux cell int8_matmul_accelerator.$procmux$358 ($mux).
+Removed top 26 bits (of 32) from mux cell int8_matmul_accelerator.$procmux$376 ($mux).
+Removed top 26 bits (of 32) from mux cell int8_matmul_accelerator.$procmux$394 ($mux).
+Removed top 26 bits (of 32) from mux cell int8_matmul_accelerator.$procmux$412 ($mux).
+Removed top 1 bits (of 7) from port Y of cell int8_matmul_accelerator.$add$rtl/int8_matmul_accelerator.sv:192$199 ($add).
+Removed top 1 bits (of 7) from port Y of cell int8_matmul_accelerator.$add$rtl/int8_matmul_accelerator.sv:192$201 ($add).
+Removed top 1 bits (of 7) from port Y of cell int8_matmul_accelerator.$add$rtl/int8_matmul_accelerator.sv:192$203 ($add).
+Removed top 1 bits (of 7) from port Y of cell int8_matmul_accelerator.$add$rtl/int8_matmul_accelerator.sv:192$205 ($add).
+Removed top 1 bits (of 7) from port Y of cell int8_matmul_accelerator.$add$rtl/int8_matmul_accelerator.sv:192$207 ($add).
+Removed top 1 bits (of 7) from port Y of cell int8_matmul_accelerator.$add$rtl/int8_matmul_accelerator.sv:192$209 ($add).
+Removed top 1 bits (of 7) from port Y of cell int8_matmul_accelerator.$add$rtl/int8_matmul_accelerator.sv:192$211 ($add).
+Removed top 26 bits (of 32) from wire int8_matmul_accelerator.$0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$36_ADDR[31:0]$121.
+Removed top 26 bits (of 32) from wire int8_matmul_accelerator.$0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$37_ADDR[31:0]$124.
+Removed top 26 bits (of 32) from wire int8_matmul_accelerator.$0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$38_ADDR[31:0]$127.
+Removed top 26 bits (of 32) from wire int8_matmul_accelerator.$0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$39_ADDR[31:0]$130.
+Removed top 26 bits (of 32) from wire int8_matmul_accelerator.$0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$40_ADDR[31:0]$133.
+Removed top 26 bits (of 32) from wire int8_matmul_accelerator.$0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$41_ADDR[31:0]$136.
+Removed top 26 bits (of 32) from wire int8_matmul_accelerator.$0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$42_ADDR[31:0]$139.
+Removed top 26 bits (of 32) from wire int8_matmul_accelerator.$0$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$43_ADDR[31:0]$142.
+Removed top 26 bits (of 32) from wire int8_matmul_accelerator.$2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$36_ADDR[31:0]$172.
+Removed top 26 bits (of 32) from wire int8_matmul_accelerator.$2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$37_ADDR[31:0]$175.
+Removed top 26 bits (of 32) from wire int8_matmul_accelerator.$2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$38_ADDR[31:0]$178.
+Removed top 26 bits (of 32) from wire int8_matmul_accelerator.$2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$39_ADDR[31:0]$181.
+Removed top 26 bits (of 32) from wire int8_matmul_accelerator.$2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$40_ADDR[31:0]$184.
+Removed top 26 bits (of 32) from wire int8_matmul_accelerator.$2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$41_ADDR[31:0]$187.
+Removed top 26 bits (of 32) from wire int8_matmul_accelerator.$2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$42_ADDR[31:0]$190.
+Removed top 26 bits (of 32) from wire int8_matmul_accelerator.$2$memwr$\c_mem$rtl/int8_matmul_accelerator.sv:192$43_ADDR[31:0]$193.
+Removed top 26 bits (of 32) from wire int8_matmul_accelerator.$add$rtl/int8_matmul_accelerator.sv:192$199_Y.
+Removed top 26 bits (of 32) from wire int8_matmul_accelerator.$add$rtl/int8_matmul_accelerator.sv:192$201_Y.
+
+8.11. Executing PEEPOPT pass (run peephole optimizers).
+
+8.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \int8_matmul_accelerator..
+Removed 0 unused cells and 18 unused wires.
+<suppressed ~1 debug messages>
+
+8.13. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module int8_matmul_accelerator:
+  creating $macc model for $add$rtl/int8_matmul_accelerator.sv:192$199 ($add).
+  creating $macc model for $add$rtl/int8_matmul_accelerator.sv:192$201 ($add).
+  creating $macc model for $add$rtl/int8_matmul_accelerator.sv:192$203 ($add).
+  creating $macc model for $add$rtl/int8_matmul_accelerator.sv:192$205 ($add).
+  creating $macc model for $add$rtl/int8_matmul_accelerator.sv:192$207 ($add).
+  creating $macc model for $add$rtl/int8_matmul_accelerator.sv:192$209 ($add).
+  creating $macc model for $add$rtl/int8_matmul_accelerator.sv:192$211 ($add).
+  creating $macc model for $flatten\u_controller.$add$rtl/matmul_controller.sv:168$247 ($add).
+  creating $macc model for $flatten\u_controller.$add$rtl/matmul_controller.sv:180$250 ($add).
+  creating $macc model for $flatten\u_mac_array.\gen_mac_lanes[0].u_mac_lane.$add$rtl/mac_lane.sv:77$228 ($add).
+  creating $macc model for $flatten\u_mac_array.\gen_mac_lanes[0].u_mac_lane.\u_multiplier.$mul$rtl/int8_multiplier.sv:12$225 ($mul).
+  creating $macc model for $flatten\u_mac_array.\gen_mac_lanes[1].u_mac_lane.$add$rtl/mac_lane.sv:77$228 ($add).
+  creating $macc model for $flatten\u_mac_array.\gen_mac_lanes[1].u_mac_lane.\u_multiplier.$mul$rtl/int8_multiplier.sv:12$225 ($mul).
+  creating $macc model for $flatten\u_mac_array.\gen_mac_lanes[2].u_mac_lane.$add$rtl/mac_lane.sv:77$228 ($add).
+  creating $macc model for $flatten\u_mac_array.\gen_mac_lanes[2].u_mac_lane.\u_multiplier.$mul$rtl/int8_multiplier.sv:12$225 ($mul).
+  creating $macc model for $flatten\u_mac_array.\gen_mac_lanes[3].u_mac_lane.$add$rtl/mac_lane.sv:77$228 ($add).
+  creating $macc model for $flatten\u_mac_array.\gen_mac_lanes[3].u_mac_lane.\u_multiplier.$mul$rtl/int8_multiplier.sv:12$225 ($mul).
+  creating $macc model for $flatten\u_mac_array.\gen_mac_lanes[4].u_mac_lane.$add$rtl/mac_lane.sv:77$228 ($add).
+  creating $macc model for $flatten\u_mac_array.\gen_mac_lanes[4].u_mac_lane.\u_multiplier.$mul$rtl/int8_multiplier.sv:12$225 ($mul).
+  creating $macc model for $flatten\u_mac_array.\gen_mac_lanes[5].u_mac_lane.$add$rtl/mac_lane.sv:77$228 ($add).
+  creating $macc model for $flatten\u_mac_array.\gen_mac_lanes[5].u_mac_lane.\u_multiplier.$mul$rtl/int8_multiplier.sv:12$225 ($mul).
+  creating $macc model for $flatten\u_mac_array.\gen_mac_lanes[6].u_mac_lane.$add$rtl/mac_lane.sv:77$228 ($add).
+  creating $macc model for $flatten\u_mac_array.\gen_mac_lanes[6].u_mac_lane.\u_multiplier.$mul$rtl/int8_multiplier.sv:12$225 ($mul).
+  creating $macc model for $flatten\u_mac_array.\gen_mac_lanes[7].u_mac_lane.$add$rtl/mac_lane.sv:77$228 ($add).
+  creating $macc model for $flatten\u_mac_array.\gen_mac_lanes[7].u_mac_lane.\u_multiplier.$mul$rtl/int8_multiplier.sv:12$225 ($mul).
+  creating $macc model for $neg$rtl/int8_matmul_accelerator.sv:0$101 ($neg).
+  creating $alu model for $macc $neg$rtl/int8_matmul_accelerator.sv:0$101.
+  creating $alu model for $macc $flatten\u_mac_array.\gen_mac_lanes[7].u_mac_lane.$add$rtl/mac_lane.sv:77$228.
+  creating $alu model for $macc $flatten\u_mac_array.\gen_mac_lanes[6].u_mac_lane.$add$rtl/mac_lane.sv:77$228.
+  creating $alu model for $macc $flatten\u_mac_array.\gen_mac_lanes[5].u_mac_lane.$add$rtl/mac_lane.sv:77$228.
+  creating $alu model for $macc $flatten\u_mac_array.\gen_mac_lanes[4].u_mac_lane.$add$rtl/mac_lane.sv:77$228.
+  creating $alu model for $macc $flatten\u_mac_array.\gen_mac_lanes[3].u_mac_lane.$add$rtl/mac_lane.sv:77$228.
+  creating $alu model for $macc $flatten\u_mac_array.\gen_mac_lanes[2].u_mac_lane.$add$rtl/mac_lane.sv:77$228.
+  creating $alu model for $macc $flatten\u_mac_array.\gen_mac_lanes[1].u_mac_lane.$add$rtl/mac_lane.sv:77$228.
+  creating $alu model for $macc $flatten\u_mac_array.\gen_mac_lanes[0].u_mac_lane.$add$rtl/mac_lane.sv:77$228.
+  creating $alu model for $macc $flatten\u_controller.$add$rtl/matmul_controller.sv:180$250.
+  creating $alu model for $macc $flatten\u_controller.$add$rtl/matmul_controller.sv:168$247.
+  creating $alu model for $macc $add$rtl/int8_matmul_accelerator.sv:192$211.
+  creating $alu model for $macc $add$rtl/int8_matmul_accelerator.sv:192$209.
+  creating $alu model for $macc $add$rtl/int8_matmul_accelerator.sv:192$207.
+  creating $alu model for $macc $add$rtl/int8_matmul_accelerator.sv:192$205.
+  creating $alu model for $macc $add$rtl/int8_matmul_accelerator.sv:192$203.
+  creating $alu model for $macc $add$rtl/int8_matmul_accelerator.sv:192$201.
+  creating $alu model for $macc $add$rtl/int8_matmul_accelerator.sv:192$199.
+  creating $macc cell for $flatten\u_mac_array.\gen_mac_lanes[4].u_mac_lane.\u_multiplier.$mul$rtl/int8_multiplier.sv:12$225: $auto$alumacc.cc:365:replace_macc$1012
+  creating $macc cell for $flatten\u_mac_array.\gen_mac_lanes[2].u_mac_lane.\u_multiplier.$mul$rtl/int8_multiplier.sv:12$225: $auto$alumacc.cc:365:replace_macc$1013
+  creating $macc cell for $flatten\u_mac_array.\gen_mac_lanes[5].u_mac_lane.\u_multiplier.$mul$rtl/int8_multiplier.sv:12$225: $auto$alumacc.cc:365:replace_macc$1014
+  creating $macc cell for $flatten\u_mac_array.\gen_mac_lanes[0].u_mac_lane.\u_multiplier.$mul$rtl/int8_multiplier.sv:12$225: $auto$alumacc.cc:365:replace_macc$1015
+  creating $macc cell for $flatten\u_mac_array.\gen_mac_lanes[6].u_mac_lane.\u_multiplier.$mul$rtl/int8_multiplier.sv:12$225: $auto$alumacc.cc:365:replace_macc$1016
+  creating $macc cell for $flatten\u_mac_array.\gen_mac_lanes[3].u_mac_lane.\u_multiplier.$mul$rtl/int8_multiplier.sv:12$225: $auto$alumacc.cc:365:replace_macc$1017
+  creating $macc cell for $flatten\u_mac_array.\gen_mac_lanes[7].u_mac_lane.\u_multiplier.$mul$rtl/int8_multiplier.sv:12$225: $auto$alumacc.cc:365:replace_macc$1018
+  creating $macc cell for $flatten\u_mac_array.\gen_mac_lanes[1].u_mac_lane.\u_multiplier.$mul$rtl/int8_multiplier.sv:12$225: $auto$alumacc.cc:365:replace_macc$1019
+  creating $alu cell for $add$rtl/int8_matmul_accelerator.sv:192$199: $auto$alumacc.cc:495:replace_alu$1020
+  creating $alu cell for $add$rtl/int8_matmul_accelerator.sv:192$201: $auto$alumacc.cc:495:replace_alu$1023
+  creating $alu cell for $add$rtl/int8_matmul_accelerator.sv:192$203: $auto$alumacc.cc:495:replace_alu$1026
+  creating $alu cell for $add$rtl/int8_matmul_accelerator.sv:192$205: $auto$alumacc.cc:495:replace_alu$1029
+  creating $alu cell for $add$rtl/int8_matmul_accelerator.sv:192$207: $auto$alumacc.cc:495:replace_alu$1032
+  creating $alu cell for $add$rtl/int8_matmul_accelerator.sv:192$209: $auto$alumacc.cc:495:replace_alu$1035
+  creating $alu cell for $add$rtl/int8_matmul_accelerator.sv:192$211: $auto$alumacc.cc:495:replace_alu$1038
+  creating $alu cell for $flatten\u_controller.$add$rtl/matmul_controller.sv:168$247: $auto$alumacc.cc:495:replace_alu$1041
+  creating $alu cell for $flatten\u_controller.$add$rtl/matmul_controller.sv:180$250: $auto$alumacc.cc:495:replace_alu$1044
+  creating $alu cell for $flatten\u_mac_array.\gen_mac_lanes[0].u_mac_lane.$add$rtl/mac_lane.sv:77$228: $auto$alumacc.cc:495:replace_alu$1047
+  creating $alu cell for $flatten\u_mac_array.\gen_mac_lanes[1].u_mac_lane.$add$rtl/mac_lane.sv:77$228: $auto$alumacc.cc:495:replace_alu$1050
+  creating $alu cell for $flatten\u_mac_array.\gen_mac_lanes[2].u_mac_lane.$add$rtl/mac_lane.sv:77$228: $auto$alumacc.cc:495:replace_alu$1053
+  creating $alu cell for $flatten\u_mac_array.\gen_mac_lanes[3].u_mac_lane.$add$rtl/mac_lane.sv:77$228: $auto$alumacc.cc:495:replace_alu$1056
+  creating $alu cell for $flatten\u_mac_array.\gen_mac_lanes[4].u_mac_lane.$add$rtl/mac_lane.sv:77$228: $auto$alumacc.cc:495:replace_alu$1059
+  creating $alu cell for $flatten\u_mac_array.\gen_mac_lanes[5].u_mac_lane.$add$rtl/mac_lane.sv:77$228: $auto$alumacc.cc:495:replace_alu$1062
+  creating $alu cell for $flatten\u_mac_array.\gen_mac_lanes[6].u_mac_lane.$add$rtl/mac_lane.sv:77$228: $auto$alumacc.cc:495:replace_alu$1065
+  creating $alu cell for $flatten\u_mac_array.\gen_mac_lanes[7].u_mac_lane.$add$rtl/mac_lane.sv:77$228: $auto$alumacc.cc:495:replace_alu$1068
+  creating $alu cell for $neg$rtl/int8_matmul_accelerator.sv:0$101: $auto$alumacc.cc:495:replace_alu$1071
+  created 18 $alu and 8 $macc cells.
+
+8.14. Executing SHARE pass (SAT-based resource sharing).
+
+8.15. Executing OPT pass (performing simple optimizations).
+
+8.15.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module int8_matmul_accelerator.
+
+8.15.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\int8_matmul_accelerator'.
+Removed a total of 0 cells.
+
+8.15.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \int8_matmul_accelerator..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~31 debug messages>
+
+8.15.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \int8_matmul_accelerator.
+Performed a total of 0 changes.
+
+8.15.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\int8_matmul_accelerator'.
+Removed a total of 0 cells.
+
+8.15.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+8.15.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \int8_matmul_accelerator..
+
+8.15.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module int8_matmul_accelerator.
+
+8.15.9. Finished OPT passes. (There is nothing left to do.)
+
+8.16. Executing MEMORY pass.
+
+8.16.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+8.16.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 28 transformations.
+
+8.16.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+  Analyzing int8_matmul_accelerator.a_mem write port 0.
+  Analyzing int8_matmul_accelerator.b_mem write port 0.
+  Analyzing int8_matmul_accelerator.c_mem write port 0.
+  Analyzing int8_matmul_accelerator.c_mem write port 1.
+  Analyzing int8_matmul_accelerator.c_mem write port 2.
+  Analyzing int8_matmul_accelerator.c_mem write port 3.
+  Analyzing int8_matmul_accelerator.c_mem write port 4.
+  Analyzing int8_matmul_accelerator.c_mem write port 5.
+  Analyzing int8_matmul_accelerator.c_mem write port 6.
+  Analyzing int8_matmul_accelerator.c_mem write port 7.
+
+8.16.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+8.16.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+Checking read port `\a_mem'[0] in module `\int8_matmul_accelerator': no output FF found.
+Checking read port `\b_mem'[0] in module `\int8_matmul_accelerator': no output FF found.
+Checking read port `\b_mem'[1] in module `\int8_matmul_accelerator': no output FF found.
+Checking read port `\b_mem'[2] in module `\int8_matmul_accelerator': no output FF found.
+Checking read port `\b_mem'[3] in module `\int8_matmul_accelerator': no output FF found.
+Checking read port `\b_mem'[4] in module `\int8_matmul_accelerator': no output FF found.
+Checking read port `\b_mem'[5] in module `\int8_matmul_accelerator': no output FF found.
+Checking read port `\b_mem'[6] in module `\int8_matmul_accelerator': no output FF found.
+Checking read port `\b_mem'[7] in module `\int8_matmul_accelerator': no output FF found.
+Checking read port `\c_mem'[0] in module `\int8_matmul_accelerator': merging output FF to cell.
+    Write port 0: don't care on collision.
+    Write port 1: don't care on collision.
+    Write port 2: don't care on collision.
+    Write port 3: don't care on collision.
+    Write port 4: don't care on collision.
+    Write port 5: don't care on collision.
+    Write port 6: don't care on collision.
+    Write port 7: don't care on collision.
+Checking read port address `\a_mem'[0] in module `\int8_matmul_accelerator': no address FF found.
+Checking read port address `\b_mem'[0] in module `\int8_matmul_accelerator': merged address FF to cell.
+Checking read port address `\b_mem'[1] in module `\int8_matmul_accelerator': merged address FF to cell.
+Checking read port address `\b_mem'[2] in module `\int8_matmul_accelerator': merged address FF to cell.
+Checking read port address `\b_mem'[3] in module `\int8_matmul_accelerator': merged address FF to cell.
+Checking read port address `\b_mem'[4] in module `\int8_matmul_accelerator': merged address FF to cell.
+Checking read port address `\b_mem'[5] in module `\int8_matmul_accelerator': merged address FF to cell.
+Checking read port address `\b_mem'[6] in module `\int8_matmul_accelerator': merged address FF to cell.
+Checking read port address `\b_mem'[7] in module `\int8_matmul_accelerator': merged address FF to cell.
+
+8.16.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \int8_matmul_accelerator..
+Removed 1 unused cells and 20 unused wires.
+<suppressed ~2 debug messages>
+
+8.16.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+Consolidating read ports of memory int8_matmul_accelerator.b_mem by address:
+Consolidating write ports of memory int8_matmul_accelerator.c_mem by address:
+Consolidating write ports of memory int8_matmul_accelerator.c_mem using sat-based resource sharing:
+  Checking group clocked with posedge \clk, width 19: ports 0, 1, 2, 3, 4, 5, 6, 7.
+  Common input cone for all EN signals: 3 cells.
+  Size of unconstrained SAT problem: 27 variables, 73 clauses
+  According to SAT solver sharing of port 0 with port 1 is not possible.
+  According to SAT solver sharing of port 0 with port 2 is not possible.
+  According to SAT solver sharing of port 0 with port 3 is not possible.
+  According to SAT solver sharing of port 0 with port 4 is not possible.
+  According to SAT solver sharing of port 0 with port 5 is not possible.
+  According to SAT solver sharing of port 0 with port 6 is not possible.
+  According to SAT solver sharing of port 0 with port 7 is not possible.
+  According to SAT solver sharing of port 1 with port 2 is not possible.
+  According to SAT solver sharing of port 1 with port 3 is not possible.
+  According to SAT solver sharing of port 1 with port 4 is not possible.
+  According to SAT solver sharing of port 1 with port 5 is not possible.
+  According to SAT solver sharing of port 1 with port 6 is not possible.
+  According to SAT solver sharing of port 1 with port 7 is not possible.
+  According to SAT solver sharing of port 2 with port 3 is not possible.
+  According to SAT solver sharing of port 2 with port 4 is not possible.
+  According to SAT solver sharing of port 2 with port 5 is not possible.
+  According to SAT solver sharing of port 2 with port 6 is not possible.
+  According to SAT solver sharing of port 2 with port 7 is not possible.
+  According to SAT solver sharing of port 3 with port 4 is not possible.
+  According to SAT solver sharing of port 3 with port 5 is not possible.
+  According to SAT solver sharing of port 3 with port 6 is not possible.
+  According to SAT solver sharing of port 3 with port 7 is not possible.
+  According to SAT solver sharing of port 4 with port 5 is not possible.
+  According to SAT solver sharing of port 4 with port 6 is not possible.
+  According to SAT solver sharing of port 4 with port 7 is not possible.
+  According to SAT solver sharing of port 5 with port 6 is not possible.
+  According to SAT solver sharing of port 5 with port 7 is not possible.
+  According to SAT solver sharing of port 6 with port 7 is not possible.
+
+8.16.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+8.16.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \int8_matmul_accelerator..
+
+8.16.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+8.17. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \int8_matmul_accelerator..
+
+8.18. Executing OPT pass (performing simple optimizations).
+
+8.18.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module int8_matmul_accelerator.
+<suppressed ~94 debug messages>
+
+8.18.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\int8_matmul_accelerator'.
+<suppressed ~18 debug messages>
+Removed a total of 6 cells.
+
+8.18.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+8.18.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \int8_matmul_accelerator..
+Removed 0 unused cells and 75 unused wires.
+<suppressed ~2 debug messages>
+
+8.18.5. Finished fast OPT passes.
+
+8.19. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+Mapping memory \a_mem in module \int8_matmul_accelerator:
+  created 64 $dff cells and 0 static cells of width 8.
+  read interface: 0 $dff and 63 $mux cells.
+  write interface: 64 write mux blocks.
+Mapping memory \b_mem in module \int8_matmul_accelerator:
+  created 64 $dff cells and 0 static cells of width 8.
+Extracted addr FF from read port 0 of int8_matmul_accelerator.b_mem: $\b_mem$rdreg[0]
+Extracted addr FF from read port 1 of int8_matmul_accelerator.b_mem: $\b_mem$rdreg[1]
+Extracted addr FF from read port 2 of int8_matmul_accelerator.b_mem: $\b_mem$rdreg[2]
+Extracted addr FF from read port 3 of int8_matmul_accelerator.b_mem: $\b_mem$rdreg[3]
+Extracted addr FF from read port 4 of int8_matmul_accelerator.b_mem: $\b_mem$rdreg[4]
+Extracted addr FF from read port 5 of int8_matmul_accelerator.b_mem: $\b_mem$rdreg[5]
+Extracted addr FF from read port 6 of int8_matmul_accelerator.b_mem: $\b_mem$rdreg[6]
+Extracted addr FF from read port 7 of int8_matmul_accelerator.b_mem: $\b_mem$rdreg[7]
+  read interface: 8 $dff and 504 $mux cells.
+  write interface: 64 write mux blocks.
+Mapping memory \c_mem in module \int8_matmul_accelerator:
+  created 64 $dff cells and 0 static cells of width 19.
+Extracted data FF from read port 0 of int8_matmul_accelerator.c_mem: $\c_mem$rdreg[0]
+  read interface: 1 $dff and 63 $mux cells.
+  write interface: 512 write mux blocks.
+
+8.20. Executing OPT pass (performing simple optimizations).
+
+8.20.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module int8_matmul_accelerator.
+<suppressed ~1519 debug messages>
+
+8.20.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\int8_matmul_accelerator'.
+<suppressed ~168 debug messages>
+Removed a total of 56 cells.
+
+8.20.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \int8_matmul_accelerator..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~212 debug messages>
+
+8.20.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \int8_matmul_accelerator.
+    Consolidated identical input bits for $mux cell $auto$ff.cc:504:unmap_ce$1107:
+      Old ports: A={ \u_controller.k_idx 3'111 }, B={ $flatten\u_controller.$procmux$677_Y 3'111 }, Y=$auto$rtlil.cc:2914:Mux$1108
+      New ports: A=\u_controller.k_idx, B=$flatten\u_controller.$procmux$677_Y, Y=$auto$rtlil.cc:2914:Mux$1108 [5:3]
+      New connections: $auto$rtlil.cc:2914:Mux$1108 [2:0] = 3'111
+    Consolidated identical input bits for $mux cell $auto$ff.cc:504:unmap_ce$1112:
+      Old ports: A={ \u_controller.k_idx 3'110 }, B={ $flatten\u_controller.$procmux$677_Y 3'110 }, Y=$auto$rtlil.cc:2914:Mux$1113
+      New ports: A=\u_controller.k_idx, B=$flatten\u_controller.$procmux$677_Y, Y=$auto$rtlil.cc:2914:Mux$1113 [5:3]
+      New connections: $auto$rtlil.cc:2914:Mux$1113 [2:0] = 3'110
+    Consolidated identical input bits for $mux cell $auto$ff.cc:504:unmap_ce$1117:
+      Old ports: A={ \u_controller.k_idx 3'101 }, B={ $flatten\u_controller.$procmux$677_Y 3'101 }, Y=$auto$rtlil.cc:2914:Mux$1118
+      New ports: A=\u_controller.k_idx, B=$flatten\u_controller.$procmux$677_Y, Y=$auto$rtlil.cc:2914:Mux$1118 [5:3]
+      New connections: $auto$rtlil.cc:2914:Mux$1118 [2:0] = 3'101
+    Consolidated identical input bits for $mux cell $auto$ff.cc:504:unmap_ce$1122:
+      Old ports: A={ \u_controller.k_idx 3'100 }, B={ $flatten\u_controller.$procmux$677_Y 3'100 }, Y=$auto$rtlil.cc:2914:Mux$1123
+      New ports: A=\u_controller.k_idx, B=$flatten\u_controller.$procmux$677_Y, Y=$auto$rtlil.cc:2914:Mux$1123 [5:3]
+      New connections: $auto$rtlil.cc:2914:Mux$1123 [2:0] = 3'100
+    Consolidated identical input bits for $mux cell $auto$ff.cc:504:unmap_ce$1127:
+      Old ports: A={ \u_controller.k_idx 3'011 }, B={ $flatten\u_controller.$procmux$677_Y 3'011 }, Y=$auto$rtlil.cc:2914:Mux$1128
+      New ports: A=\u_controller.k_idx, B=$flatten\u_controller.$procmux$677_Y, Y=$auto$rtlil.cc:2914:Mux$1128 [5:3]
+      New connections: $auto$rtlil.cc:2914:Mux$1128 [2:0] = 3'011
+    Consolidated identical input bits for $mux cell $auto$ff.cc:504:unmap_ce$1132:
+      Old ports: A={ \u_controller.k_idx 3'010 }, B={ $flatten\u_controller.$procmux$677_Y 3'010 }, Y=$auto$rtlil.cc:2914:Mux$1133
+      New ports: A=\u_controller.k_idx, B=$flatten\u_controller.$procmux$677_Y, Y=$auto$rtlil.cc:2914:Mux$1133 [5:3]
+      New connections: $auto$rtlil.cc:2914:Mux$1133 [2:0] = 3'010
+    Consolidated identical input bits for $mux cell $auto$ff.cc:504:unmap_ce$1137:
+      Old ports: A={ \u_controller.k_idx 3'001 }, B={ $flatten\u_controller.$procmux$677_Y 3'001 }, Y=$auto$rtlil.cc:2914:Mux$1138
+      New ports: A=\u_controller.k_idx, B=$flatten\u_controller.$procmux$677_Y, Y=$auto$rtlil.cc:2914:Mux$1138 [5:3]
+      New connections: $auto$rtlil.cc:2914:Mux$1138 [2:0] = 3'001
+    Consolidated identical input bits for $mux cell $auto$ff.cc:504:unmap_ce$1142:
+      Old ports: A={ \u_controller.k_idx 3'000 }, B={ $flatten\u_controller.$procmux$677_Y 3'000 }, Y=$auto$rtlil.cc:2914:Mux$1143
+      New ports: A=\u_controller.k_idx, B=$flatten\u_controller.$procmux$677_Y, Y=$auto$rtlil.cc:2914:Mux$1143 [5:3]
+      New connections: $auto$rtlil.cc:2914:Mux$1143 [2:0] = 3'000
+  Optimizing cells in module \int8_matmul_accelerator.
+    Consolidated identical input bits for $mux cell $auto$ff.cc:524:unmap_srst$1109:
+      Old ports: A=$auto$rtlil.cc:2914:Mux$1108, B=6'000111, Y=$auto$rtlil.cc:2914:Mux$1110
+      New ports: A=$auto$rtlil.cc:2914:Mux$1108 [5:3], B=3'000, Y=$auto$rtlil.cc:2914:Mux$1110 [5:3]
+      New connections: $auto$rtlil.cc:2914:Mux$1110 [2:0] = 3'111
+    Consolidated identical input bits for $mux cell $auto$ff.cc:524:unmap_srst$1114:
+      Old ports: A=$auto$rtlil.cc:2914:Mux$1113, B=6'000110, Y=$auto$rtlil.cc:2914:Mux$1115
+      New ports: A=$auto$rtlil.cc:2914:Mux$1113 [5:3], B=3'000, Y=$auto$rtlil.cc:2914:Mux$1115 [5:3]
+      New connections: $auto$rtlil.cc:2914:Mux$1115 [2:0] = 3'110
+    Consolidated identical input bits for $mux cell $auto$ff.cc:524:unmap_srst$1119:
+      Old ports: A=$auto$rtlil.cc:2914:Mux$1118, B=6'000101, Y=$auto$rtlil.cc:2914:Mux$1120
+      New ports: A=$auto$rtlil.cc:2914:Mux$1118 [5:3], B=3'000, Y=$auto$rtlil.cc:2914:Mux$1120 [5:3]
+      New connections: $auto$rtlil.cc:2914:Mux$1120 [2:0] = 3'101
+    Consolidated identical input bits for $mux cell $auto$ff.cc:524:unmap_srst$1124:
+      Old ports: A=$auto$rtlil.cc:2914:Mux$1123, B=6'000100, Y=$auto$rtlil.cc:2914:Mux$1125
+      New ports: A=$auto$rtlil.cc:2914:Mux$1123 [5:3], B=3'000, Y=$auto$rtlil.cc:2914:Mux$1125 [5:3]
+      New connections: $auto$rtlil.cc:2914:Mux$1125 [2:0] = 3'100
+    Consolidated identical input bits for $mux cell $auto$ff.cc:524:unmap_srst$1129:
+      Old ports: A=$auto$rtlil.cc:2914:Mux$1128, B=6'000011, Y=$auto$rtlil.cc:2914:Mux$1130
+      New ports: A=$auto$rtlil.cc:2914:Mux$1128 [5:3], B=3'000, Y=$auto$rtlil.cc:2914:Mux$1130 [5:3]
+      New connections: $auto$rtlil.cc:2914:Mux$1130 [2:0] = 3'011
+    Consolidated identical input bits for $mux cell $auto$ff.cc:524:unmap_srst$1134:
+      Old ports: A=$auto$rtlil.cc:2914:Mux$1133, B=6'000010, Y=$auto$rtlil.cc:2914:Mux$1135
+      New ports: A=$auto$rtlil.cc:2914:Mux$1133 [5:3], B=3'000, Y=$auto$rtlil.cc:2914:Mux$1135 [5:3]
+      New connections: $auto$rtlil.cc:2914:Mux$1135 [2:0] = 3'010
+    Consolidated identical input bits for $mux cell $auto$ff.cc:524:unmap_srst$1139:
+      Old ports: A=$auto$rtlil.cc:2914:Mux$1138, B=6'000001, Y=$auto$rtlil.cc:2914:Mux$1140
+      New ports: A=$auto$rtlil.cc:2914:Mux$1138 [5:3], B=3'000, Y=$auto$rtlil.cc:2914:Mux$1140 [5:3]
+      New connections: $auto$rtlil.cc:2914:Mux$1140 [2:0] = 3'001
+    Consolidated identical input bits for $mux cell $auto$ff.cc:524:unmap_srst$1144:
+      Old ports: A=$auto$rtlil.cc:2914:Mux$1143, B=6'000000, Y=$auto$rtlil.cc:2914:Mux$1145
+      New ports: A=$auto$rtlil.cc:2914:Mux$1143 [5:3], B=3'000, Y=$auto$rtlil.cc:2914:Mux$1145 [5:3]
+      New connections: $auto$rtlil.cc:2914:Mux$1145 [2:0] = 3'000
+  Optimizing cells in module \int8_matmul_accelerator.
+Performed a total of 16 changes.
+
+8.20.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\int8_matmul_accelerator'.
+<suppressed ~42 debug messages>
+Removed a total of 14 cells.
+
+8.20.6. Executing OPT_SHARE pass.
+
+8.20.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+8.20.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \int8_matmul_accelerator..
+Removed 17 unused cells and 2428 unused wires.
+<suppressed ~18 debug messages>
+
+8.20.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module int8_matmul_accelerator.
+
+8.20.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+8.20.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \int8_matmul_accelerator..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~205 debug messages>
+
+8.20.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \int8_matmul_accelerator.
+Performed a total of 0 changes.
+
+8.20.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\int8_matmul_accelerator'.
+Removed a total of 0 cells.
+
+8.20.14. Executing OPT_SHARE pass.
+
+8.20.15. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $memory\c_mem[9]$3844 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[1].u_mac_lane.acc, Q = \c_mem[9]).
+Adding EN signal on $memory\c_mem[8]$3842 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[0].u_mac_lane.acc, Q = \c_mem[8]).
+Adding EN signal on $memory\c_mem[7]$3840 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[7].u_mac_lane.acc, Q = \c_mem[7]).
+Adding EN signal on $memory\c_mem[6]$3838 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[6].u_mac_lane.acc, Q = \c_mem[6]).
+Adding EN signal on $memory\c_mem[63]$3952 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[7].u_mac_lane.acc, Q = \c_mem[63]).
+Adding EN signal on $memory\c_mem[62]$3950 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[6].u_mac_lane.acc, Q = \c_mem[62]).
+Adding EN signal on $memory\c_mem[61]$3948 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[5].u_mac_lane.acc, Q = \c_mem[61]).
+Adding EN signal on $memory\c_mem[60]$3946 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[4].u_mac_lane.acc, Q = \c_mem[60]).
+Adding EN signal on $memory\c_mem[5]$3836 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[5].u_mac_lane.acc, Q = \c_mem[5]).
+Adding EN signal on $memory\c_mem[59]$3944 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[3].u_mac_lane.acc, Q = \c_mem[59]).
+Adding EN signal on $memory\c_mem[58]$3942 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[2].u_mac_lane.acc, Q = \c_mem[58]).
+Adding EN signal on $memory\c_mem[57]$3940 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[1].u_mac_lane.acc, Q = \c_mem[57]).
+Adding EN signal on $memory\c_mem[56]$3938 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[0].u_mac_lane.acc, Q = \c_mem[56]).
+Adding EN signal on $memory\c_mem[55]$3936 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[7].u_mac_lane.acc, Q = \c_mem[55]).
+Adding EN signal on $memory\c_mem[54]$3934 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[6].u_mac_lane.acc, Q = \c_mem[54]).
+Adding EN signal on $memory\c_mem[53]$3932 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[5].u_mac_lane.acc, Q = \c_mem[53]).
+Adding EN signal on $memory\c_mem[52]$3930 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[4].u_mac_lane.acc, Q = \c_mem[52]).
+Adding EN signal on $memory\c_mem[51]$3928 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[3].u_mac_lane.acc, Q = \c_mem[51]).
+Adding EN signal on $memory\c_mem[50]$3926 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[2].u_mac_lane.acc, Q = \c_mem[50]).
+Adding EN signal on $memory\c_mem[4]$3834 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[4].u_mac_lane.acc, Q = \c_mem[4]).
+Adding EN signal on $memory\c_mem[49]$3924 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[1].u_mac_lane.acc, Q = \c_mem[49]).
+Adding EN signal on $memory\c_mem[48]$3922 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[0].u_mac_lane.acc, Q = \c_mem[48]).
+Adding EN signal on $memory\c_mem[47]$3920 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[7].u_mac_lane.acc, Q = \c_mem[47]).
+Adding EN signal on $memory\c_mem[46]$3918 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[6].u_mac_lane.acc, Q = \c_mem[46]).
+Adding EN signal on $memory\c_mem[45]$3916 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[5].u_mac_lane.acc, Q = \c_mem[45]).
+Adding EN signal on $memory\c_mem[44]$3914 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[4].u_mac_lane.acc, Q = \c_mem[44]).
+Adding EN signal on $memory\c_mem[43]$3912 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[3].u_mac_lane.acc, Q = \c_mem[43]).
+Adding EN signal on $memory\c_mem[42]$3910 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[2].u_mac_lane.acc, Q = \c_mem[42]).
+Adding EN signal on $memory\c_mem[41]$3908 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[1].u_mac_lane.acc, Q = \c_mem[41]).
+Adding EN signal on $memory\c_mem[40]$3906 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[0].u_mac_lane.acc, Q = \c_mem[40]).
+Adding EN signal on $memory\c_mem[3]$3832 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[3].u_mac_lane.acc, Q = \c_mem[3]).
+Adding EN signal on $memory\c_mem[39]$3904 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[7].u_mac_lane.acc, Q = \c_mem[39]).
+Adding EN signal on $memory\c_mem[38]$3902 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[6].u_mac_lane.acc, Q = \c_mem[38]).
+Adding EN signal on $memory\c_mem[37]$3900 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[5].u_mac_lane.acc, Q = \c_mem[37]).
+Adding EN signal on $memory\c_mem[36]$3898 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[4].u_mac_lane.acc, Q = \c_mem[36]).
+Adding EN signal on $memory\c_mem[35]$3896 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[3].u_mac_lane.acc, Q = \c_mem[35]).
+Adding EN signal on $memory\c_mem[34]$3894 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[2].u_mac_lane.acc, Q = \c_mem[34]).
+Adding EN signal on $memory\c_mem[33]$3892 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[1].u_mac_lane.acc, Q = \c_mem[33]).
+Adding EN signal on $memory\c_mem[32]$3890 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[0].u_mac_lane.acc, Q = \c_mem[32]).
+Adding EN signal on $memory\c_mem[31]$3888 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[7].u_mac_lane.acc, Q = \c_mem[31]).
+Adding EN signal on $memory\c_mem[30]$3886 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[6].u_mac_lane.acc, Q = \c_mem[30]).
+Adding EN signal on $memory\c_mem[2]$3830 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[2].u_mac_lane.acc, Q = \c_mem[2]).
+Adding EN signal on $memory\c_mem[29]$3884 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[5].u_mac_lane.acc, Q = \c_mem[29]).
+Adding EN signal on $memory\c_mem[28]$3882 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[4].u_mac_lane.acc, Q = \c_mem[28]).
+Adding EN signal on $memory\c_mem[27]$3880 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[3].u_mac_lane.acc, Q = \c_mem[27]).
+Adding EN signal on $memory\c_mem[26]$3878 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[2].u_mac_lane.acc, Q = \c_mem[26]).
+Adding EN signal on $memory\c_mem[25]$3876 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[1].u_mac_lane.acc, Q = \c_mem[25]).
+Adding EN signal on $memory\c_mem[24]$3874 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[0].u_mac_lane.acc, Q = \c_mem[24]).
+Adding EN signal on $memory\c_mem[23]$3872 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[7].u_mac_lane.acc, Q = \c_mem[23]).
+Adding EN signal on $memory\c_mem[22]$3870 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[6].u_mac_lane.acc, Q = \c_mem[22]).
+Adding EN signal on $memory\c_mem[21]$3868 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[5].u_mac_lane.acc, Q = \c_mem[21]).
+Adding EN signal on $memory\c_mem[20]$3866 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[4].u_mac_lane.acc, Q = \c_mem[20]).
+Adding EN signal on $memory\c_mem[1]$3828 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[1].u_mac_lane.acc, Q = \c_mem[1]).
+Adding EN signal on $memory\c_mem[19]$3864 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[3].u_mac_lane.acc, Q = \c_mem[19]).
+Adding EN signal on $memory\c_mem[18]$3862 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[2].u_mac_lane.acc, Q = \c_mem[18]).
+Adding EN signal on $memory\c_mem[17]$3860 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[1].u_mac_lane.acc, Q = \c_mem[17]).
+Adding EN signal on $memory\c_mem[16]$3858 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[0].u_mac_lane.acc, Q = \c_mem[16]).
+Adding EN signal on $memory\c_mem[15]$3856 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[7].u_mac_lane.acc, Q = \c_mem[15]).
+Adding EN signal on $memory\c_mem[14]$3854 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[6].u_mac_lane.acc, Q = \c_mem[14]).
+Adding EN signal on $memory\c_mem[13]$3852 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[5].u_mac_lane.acc, Q = \c_mem[13]).
+Adding EN signal on $memory\c_mem[12]$3850 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[4].u_mac_lane.acc, Q = \c_mem[12]).
+Adding EN signal on $memory\c_mem[11]$3848 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[3].u_mac_lane.acc, Q = \c_mem[11]).
+Adding EN signal on $memory\c_mem[10]$3846 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[2].u_mac_lane.acc, Q = \c_mem[10]).
+Adding EN signal on $memory\c_mem[0]$3826 ($dff) from module int8_matmul_accelerator (D = \u_mac_array.gen_mac_lanes[0].u_mac_lane.acc, Q = \c_mem[0]).
+Adding EN signal on $memory\b_mem[9]$1948 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[9]).
+Adding EN signal on $memory\b_mem[8]$1946 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[8]).
+Adding EN signal on $memory\b_mem[7]$1944 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[7]).
+Adding EN signal on $memory\b_mem[6]$1942 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[6]).
+Adding EN signal on $memory\b_mem[63]$2056 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[63]).
+Adding EN signal on $memory\b_mem[62]$2054 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[62]).
+Adding EN signal on $memory\b_mem[61]$2052 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[61]).
+Adding EN signal on $memory\b_mem[60]$2050 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[60]).
+Adding EN signal on $memory\b_mem[5]$1940 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[5]).
+Adding EN signal on $memory\b_mem[59]$2048 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[59]).
+Adding EN signal on $memory\b_mem[58]$2046 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[58]).
+Adding EN signal on $memory\b_mem[57]$2044 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[57]).
+Adding EN signal on $memory\b_mem[56]$2042 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[56]).
+Adding EN signal on $memory\b_mem[55]$2040 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[55]).
+Adding EN signal on $memory\b_mem[54]$2038 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[54]).
+Adding EN signal on $memory\b_mem[53]$2036 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[53]).
+Adding EN signal on $memory\b_mem[52]$2034 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[52]).
+Adding EN signal on $memory\b_mem[51]$2032 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[51]).
+Adding EN signal on $memory\b_mem[50]$2030 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[50]).
+Adding EN signal on $memory\b_mem[4]$1938 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[4]).
+Adding EN signal on $memory\b_mem[49]$2028 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[49]).
+Adding EN signal on $memory\b_mem[48]$2026 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[48]).
+Adding EN signal on $memory\b_mem[47]$2024 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[47]).
+Adding EN signal on $memory\b_mem[46]$2022 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[46]).
+Adding EN signal on $memory\b_mem[45]$2020 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[45]).
+Adding EN signal on $memory\b_mem[44]$2018 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[44]).
+Adding EN signal on $memory\b_mem[43]$2016 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[43]).
+Adding EN signal on $memory\b_mem[42]$2014 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[42]).
+Adding EN signal on $memory\b_mem[41]$2012 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[41]).
+Adding EN signal on $memory\b_mem[40]$2010 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[40]).
+Adding EN signal on $memory\b_mem[3]$1936 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[3]).
+Adding EN signal on $memory\b_mem[39]$2008 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[39]).
+Adding EN signal on $memory\b_mem[38]$2006 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[38]).
+Adding EN signal on $memory\b_mem[37]$2004 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[37]).
+Adding EN signal on $memory\b_mem[36]$2002 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[36]).
+Adding EN signal on $memory\b_mem[35]$2000 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[35]).
+Adding EN signal on $memory\b_mem[34]$1998 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[34]).
+Adding EN signal on $memory\b_mem[33]$1996 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[33]).
+Adding EN signal on $memory\b_mem[32]$1994 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[32]).
+Adding EN signal on $memory\b_mem[31]$1992 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[31]).
+Adding EN signal on $memory\b_mem[30]$1990 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[30]).
+Adding EN signal on $memory\b_mem[2]$1934 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[2]).
+Adding EN signal on $memory\b_mem[29]$1988 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[29]).
+Adding EN signal on $memory\b_mem[28]$1986 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[28]).
+Adding EN signal on $memory\b_mem[27]$1984 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[27]).
+Adding EN signal on $memory\b_mem[26]$1982 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[26]).
+Adding EN signal on $memory\b_mem[25]$1980 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[25]).
+Adding EN signal on $memory\b_mem[24]$1978 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[24]).
+Adding EN signal on $memory\b_mem[23]$1976 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[23]).
+Adding EN signal on $memory\b_mem[22]$1974 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[22]).
+Adding EN signal on $memory\b_mem[21]$1972 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[21]).
+Adding EN signal on $memory\b_mem[20]$1970 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[20]).
+Adding EN signal on $memory\b_mem[1]$1932 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[1]).
+Adding EN signal on $memory\b_mem[19]$1968 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[19]).
+Adding EN signal on $memory\b_mem[18]$1966 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[18]).
+Adding EN signal on $memory\b_mem[17]$1964 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[17]).
+Adding EN signal on $memory\b_mem[16]$1962 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[16]).
+Adding EN signal on $memory\b_mem[15]$1960 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[15]).
+Adding EN signal on $memory\b_mem[14]$1958 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[14]).
+Adding EN signal on $memory\b_mem[13]$1956 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[13]).
+Adding EN signal on $memory\b_mem[12]$1954 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[12]).
+Adding EN signal on $memory\b_mem[11]$1952 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[11]).
+Adding EN signal on $memory\b_mem[10]$1950 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[10]).
+Adding EN signal on $memory\b_mem[0]$1930 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \b_mem[0]).
+Adding EN signal on $memory\a_mem[9]$1175 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[9]).
+Adding EN signal on $memory\a_mem[8]$1173 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[8]).
+Adding EN signal on $memory\a_mem[7]$1171 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[7]).
+Adding EN signal on $memory\a_mem[6]$1169 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[6]).
+Adding EN signal on $memory\a_mem[63]$1283 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[63]).
+Adding EN signal on $memory\a_mem[62]$1281 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[62]).
+Adding EN signal on $memory\a_mem[61]$1279 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[61]).
+Adding EN signal on $memory\a_mem[60]$1277 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[60]).
+Adding EN signal on $memory\a_mem[5]$1167 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[5]).
+Adding EN signal on $memory\a_mem[59]$1275 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[59]).
+Adding EN signal on $memory\a_mem[58]$1273 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[58]).
+Adding EN signal on $memory\a_mem[57]$1271 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[57]).
+Adding EN signal on $memory\a_mem[56]$1269 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[56]).
+Adding EN signal on $memory\a_mem[55]$1267 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[55]).
+Adding EN signal on $memory\a_mem[54]$1265 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[54]).
+Adding EN signal on $memory\a_mem[53]$1263 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[53]).
+Adding EN signal on $memory\a_mem[52]$1261 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[52]).
+Adding EN signal on $memory\a_mem[51]$1259 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[51]).
+Adding EN signal on $memory\a_mem[50]$1257 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[50]).
+Adding EN signal on $memory\a_mem[4]$1165 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[4]).
+Adding EN signal on $memory\a_mem[49]$1255 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[49]).
+Adding EN signal on $memory\a_mem[48]$1253 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[48]).
+Adding EN signal on $memory\a_mem[47]$1251 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[47]).
+Adding EN signal on $memory\a_mem[46]$1249 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[46]).
+Adding EN signal on $memory\a_mem[45]$1247 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[45]).
+Adding EN signal on $memory\a_mem[44]$1245 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[44]).
+Adding EN signal on $memory\a_mem[43]$1243 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[43]).
+Adding EN signal on $memory\a_mem[42]$1241 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[42]).
+Adding EN signal on $memory\a_mem[41]$1239 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[41]).
+Adding EN signal on $memory\a_mem[40]$1237 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[40]).
+Adding EN signal on $memory\a_mem[3]$1163 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[3]).
+Adding EN signal on $memory\a_mem[39]$1235 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[39]).
+Adding EN signal on $memory\a_mem[38]$1233 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[38]).
+Adding EN signal on $memory\a_mem[37]$1231 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[37]).
+Adding EN signal on $memory\a_mem[36]$1229 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[36]).
+Adding EN signal on $memory\a_mem[35]$1227 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[35]).
+Adding EN signal on $memory\a_mem[34]$1225 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[34]).
+Adding EN signal on $memory\a_mem[33]$1223 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[33]).
+Adding EN signal on $memory\a_mem[32]$1221 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[32]).
+Adding EN signal on $memory\a_mem[31]$1219 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[31]).
+Adding EN signal on $memory\a_mem[30]$1217 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[30]).
+Adding EN signal on $memory\a_mem[2]$1161 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[2]).
+Adding EN signal on $memory\a_mem[29]$1215 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[29]).
+Adding EN signal on $memory\a_mem[28]$1213 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[28]).
+Adding EN signal on $memory\a_mem[27]$1211 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[27]).
+Adding EN signal on $memory\a_mem[26]$1209 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[26]).
+Adding EN signal on $memory\a_mem[25]$1207 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[25]).
+Adding EN signal on $memory\a_mem[24]$1205 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[24]).
+Adding EN signal on $memory\a_mem[23]$1203 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[23]).
+Adding EN signal on $memory\a_mem[22]$1201 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[22]).
+Adding EN signal on $memory\a_mem[21]$1199 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[21]).
+Adding EN signal on $memory\a_mem[20]$1197 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[20]).
+Adding EN signal on $memory\a_mem[1]$1159 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[1]).
+Adding EN signal on $memory\a_mem[19]$1195 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[19]).
+Adding EN signal on $memory\a_mem[18]$1193 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[18]).
+Adding EN signal on $memory\a_mem[17]$1191 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[17]).
+Adding EN signal on $memory\a_mem[16]$1189 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[16]).
+Adding EN signal on $memory\a_mem[15]$1187 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[15]).
+Adding EN signal on $memory\a_mem[14]$1185 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[14]).
+Adding EN signal on $memory\a_mem[13]$1183 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[13]).
+Adding EN signal on $memory\a_mem[12]$1181 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[12]).
+Adding EN signal on $memory\a_mem[11]$1179 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[11]).
+Adding EN signal on $memory\a_mem[10]$1177 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[10]).
+Adding EN signal on $memory\a_mem[0]$1157 ($dff) from module int8_matmul_accelerator (D = \wr_data, Q = \a_mem[0]).
+Setting constant 1-bit at position 0 on $\b_mem$rdreg[0] ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 1 on $\b_mem$rdreg[0] ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 2 on $\b_mem$rdreg[0] ($dff) from module int8_matmul_accelerator.
+Setting constant 0-bit at position 0 on $\b_mem$rdreg[1] ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 1 on $\b_mem$rdreg[1] ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 2 on $\b_mem$rdreg[1] ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 0 on $\b_mem$rdreg[2] ($dff) from module int8_matmul_accelerator.
+Setting constant 0-bit at position 1 on $\b_mem$rdreg[2] ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 2 on $\b_mem$rdreg[2] ($dff) from module int8_matmul_accelerator.
+Setting constant 0-bit at position 0 on $\b_mem$rdreg[3] ($dff) from module int8_matmul_accelerator.
+Setting constant 0-bit at position 1 on $\b_mem$rdreg[3] ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 2 on $\b_mem$rdreg[3] ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 0 on $\b_mem$rdreg[4] ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 1 on $\b_mem$rdreg[4] ($dff) from module int8_matmul_accelerator.
+Setting constant 0-bit at position 2 on $\b_mem$rdreg[4] ($dff) from module int8_matmul_accelerator.
+Setting constant 0-bit at position 0 on $\b_mem$rdreg[5] ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 1 on $\b_mem$rdreg[5] ($dff) from module int8_matmul_accelerator.
+Setting constant 0-bit at position 2 on $\b_mem$rdreg[5] ($dff) from module int8_matmul_accelerator.
+Setting constant 1-bit at position 0 on $\b_mem$rdreg[6] ($dff) from module int8_matmul_accelerator.
+Setting constant 0-bit at position 1 on $\b_mem$rdreg[6] ($dff) from module int8_matmul_accelerator.
+Setting constant 0-bit at position 2 on $\b_mem$rdreg[6] ($dff) from module int8_matmul_accelerator.
+Setting constant 0-bit at position 0 on $\b_mem$rdreg[7] ($dff) from module int8_matmul_accelerator.
+Setting constant 0-bit at position 1 on $\b_mem$rdreg[7] ($dff) from module int8_matmul_accelerator.
+Setting constant 0-bit at position 2 on $\b_mem$rdreg[7] ($dff) from module int8_matmul_accelerator.
+
+8.20.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \int8_matmul_accelerator..
+Removed 192 unused cells and 192 unused wires.
+<suppressed ~193 debug messages>
+
+8.20.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module int8_matmul_accelerator.
+<suppressed ~448 debug messages>
+
+8.20.18. Rerunning OPT passes. (Maybe there is more to do..)
+
+8.20.19. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \int8_matmul_accelerator..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~13 debug messages>
+
+8.20.20. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \int8_matmul_accelerator.
+Performed a total of 0 changes.
+
+8.20.21. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\int8_matmul_accelerator'.
+<suppressed ~21 debug messages>
+Removed a total of 7 cells.
+
+8.20.22. Executing OPT_SHARE pass.
+
+8.20.23. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $auto$ff.cc:266:slice$7642 ($dff) from module int8_matmul_accelerator (D = $auto$rtlil.cc:2914:Mux$1108 [5:3], Q = $\b_mem$rdreg[7]$q [5:3], rval = 3'000).
+
+8.20.24. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \int8_matmul_accelerator..
+Removed 1 unused cells and 456 unused wires.
+<suppressed ~2 debug messages>
+
+8.20.25. Executing OPT_EXPR pass (perform const folding).
+Optimizing module int8_matmul_accelerator.
+
+8.20.26. Rerunning OPT passes. (Maybe there is more to do..)
+
+8.20.27. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \int8_matmul_accelerator..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~13 debug messages>
+
+8.20.28. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \int8_matmul_accelerator.
+Performed a total of 0 changes.
+
+8.20.29. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\int8_matmul_accelerator'.
+Removed a total of 0 cells.
+
+8.20.30. Executing OPT_SHARE pass.
+
+8.20.31. Executing OPT_DFF pass (perform DFF optimizations).
+
+8.20.32. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \int8_matmul_accelerator..
+
+8.20.33. Executing OPT_EXPR pass (perform const folding).
+Optimizing module int8_matmul_accelerator.
+
+8.20.34. Finished OPT passes. (There is nothing left to do.)
+
+8.21. Executing TECHMAP pass (map to technology primitives).
+
+8.21.1. Executing Verilog-2005 frontend: /usr/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/usr/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `\$__div_mod_u'.
+Generating RTLIL representation for module `\$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `\$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Successfully finished Verilog frontend.
+
+8.21.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $dffe.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $reduce_and.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $logic_and.
+Using extmapper simplemap for cells of type $or.
+Using template $paramod$25417eb1ceb444220a2cc387484bf7cf31b9177f\_90_alu for cells of type $alu.
+Using template $paramod$constmap:fa393226669661cd420a2bdcb0a3956f911d7ac3$paramod$26de505cffdea93ae4a65cab40d30691657b5725\_90_shift_shiftx for cells of type $shift.
+Using extmapper simplemap for cells of type $dff.
+Using extmapper simplemap for cells of type $eq.
+Using template $paramod$3ef7d3dd227da7627a99c5e5a6a4deb817573e39\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper maccmap for cells of type $macc_v2.
+  add \u_mac_array.gen_mac_lanes[0].u_mac_lane.u_multiplier.a * \u_mac_array.gen_mac_lanes[4].u_mac_lane.u_multiplier.b (8x8 bits, signed)
+Using extmapper simplemap for cells of type $sdff.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $sdffe.
+Using template $paramod$511ba398506c420fc296922350e8f8767bfe5b6c\_90_alu for cells of type $alu.
+  add \u_mac_array.gen_mac_lanes[0].u_mac_lane.u_multiplier.a * \u_mac_array.gen_mac_lanes[1].u_mac_lane.u_multiplier.b (8x8 bits, signed)
+  add \u_mac_array.gen_mac_lanes[0].u_mac_lane.u_multiplier.a * \u_mac_array.gen_mac_lanes[3].u_mac_lane.u_multiplier.b (8x8 bits, signed)
+  add \u_mac_array.gen_mac_lanes[0].u_mac_lane.u_multiplier.a * \u_mac_array.gen_mac_lanes[0].u_mac_lane.u_multiplier.b (8x8 bits, signed)
+  add \u_mac_array.gen_mac_lanes[0].u_mac_lane.u_multiplier.a * \u_mac_array.gen_mac_lanes[2].u_mac_lane.u_multiplier.b (8x8 bits, signed)
+  add \u_mac_array.gen_mac_lanes[0].u_mac_lane.u_multiplier.a * \u_mac_array.gen_mac_lanes[7].u_mac_lane.u_multiplier.b (8x8 bits, signed)
+  add \u_mac_array.gen_mac_lanes[0].u_mac_lane.u_multiplier.a * \u_mac_array.gen_mac_lanes[5].u_mac_lane.u_multiplier.b (8x8 bits, signed)
+  add \u_mac_array.gen_mac_lanes[0].u_mac_lane.u_multiplier.a * \u_mac_array.gen_mac_lanes[6].u_mac_lane.u_multiplier.b (8x8 bits, signed)
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000111 for cells of type $lcu.
+Using extmapper simplemap for cells of type $xor.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000010000 for cells of type $fa.
+Using template $paramod$6df0329addda9228fcc2546de2aaf14ad26c98e1\_90_alu for cells of type $alu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000011 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000010011 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000010000 for cells of type $lcu.
+No more expansions possible.
+<suppressed ~3213 debug messages>
+
+8.22. Executing OPT pass (performing simple optimizations).
+
+8.22.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module int8_matmul_accelerator.
+<suppressed ~3123 debug messages>
+
+8.22.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\int8_matmul_accelerator'.
+<suppressed ~2430 debug messages>
+Removed a total of 810 cells.
+
+8.22.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+8.22.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \int8_matmul_accelerator..
+Removed 467 unused cells and 1318 unused wires.
+<suppressed ~468 debug messages>
+
+8.22.5. Finished fast OPT passes.
+
+8.23. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `int8_matmul_accelerator'. Setting top module to int8_matmul_accelerator.
+
+8.23.1. Analyzing design hierarchy..
+Top module:  \int8_matmul_accelerator
+
+8.23.2. Analyzing design hierarchy..
+Top module:  \int8_matmul_accelerator
+Removed 0 unused modules.
+
+8.24. Printing statistics.
+
+=== int8_matmul_accelerator ===
+
+   Number of wires:               1876
+   Number of wire bits:          14776
+   Number of public wires:         351
+   Number of public wire bits:    3886
+   Number of ports:                 16
+   Number of port bits:             51
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:              10349
+     $_AND_                       2766
+     $_DFFE_PP_                   2240
+     $_DFF_P_                        5
+     $_MUX_                       2289
+     $_NOT_                         99
+     $_OR_                         940
+     $_SDFFE_PN0P_                 275
+     $_SDFFE_PP0P_                 159
+     $_SDFF_PN0_                     2
+     $_SDFF_PP0_                     3
+     $_XOR_                       1553
+     $scopeinfo                     18
+
+8.25. Executing CHECK pass (checking for obvious problems).
+Checking module int8_matmul_accelerator...
+Found and reported 0 problems.
+
+9. Printing statistics.
+
+=== int8_matmul_accelerator ===
+
+   Number of wires:               1876
+   Number of wire bits:          14776
+   Number of public wires:         351
+   Number of public wire bits:    3886
+   Number of ports:                 16
+   Number of port bits:             51
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:              10349
+     $_AND_                       2766
+     $_DFFE_PP_                   2240
+     $_DFF_P_                        5
+     $_MUX_                       2289
+     $_NOT_                         99
+     $_OR_                         940
+     $_SDFFE_PN0P_                 275
+     $_SDFFE_PP0P_                 159
+     $_SDFF_PN0_                     2
+     $_SDFF_PP0_                     3
+     $_XOR_                       1553
+     $scopeinfo                     18
+
+10. Executing Verilog backend.
+Dumping module `\int8_matmul_accelerator'.
+
+11. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell sky130_fd_sc_hd__dfxtp_1 (noninv, pins=3, area=20.02) is a direct match for cell type $_DFF_P_.
+  cell sky130_fd_sc_hd__dfrtn_1 (noninv, pins=4, area=25.02) is a direct match for cell type $_DFF_NN0_.
+  cell sky130_fd_sc_hd__dfrtp_1 (noninv, pins=4, area=25.02) is a direct match for cell type $_DFF_PN0_.
+  cell sky130_fd_sc_hd__dfstp_2 (noninv, pins=4, area=26.28) is a direct match for cell type $_DFF_PN1_.
+  cell sky130_fd_sc_hd__edfxtp_1 (noninv, pins=4, area=30.03) is a direct match for cell type $_DFFE_PP_.
+  cell sky130_fd_sc_hd__dfbbn_1 (noninv, pins=6, area=32.53) is a direct match for cell type $_DFFSR_NNN_.
+  cell sky130_fd_sc_hd__dfbbp_1 (noninv, pins=6, area=32.53) is a direct match for cell type $_DFFSR_PNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \sky130_fd_sc_hd__dfxtp_1 _DFF_P_ (.CLK( C), .D( D), .Q( Q));
+    \sky130_fd_sc_hd__dfrtn_1 _DFF_NN0_ (.CLK_N( C), .D( D), .Q( Q), .RESET_B( R));
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \sky130_fd_sc_hd__dfrtp_1 _DFF_PN0_ (.CLK( C), .D( D), .Q( Q), .RESET_B( R));
+    \sky130_fd_sc_hd__dfstp_2 _DFF_PN1_ (.CLK( C), .D( D), .Q( Q), .SET_B( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    \sky130_fd_sc_hd__edfxtp_1 _DFFE_PP_ (.CLK( C), .D( D), .DE( E), .Q( Q));
+    \sky130_fd_sc_hd__dfbbn_1 _DFFSR_NNN_ (.CLK_N( C), .D( D), .Q( Q), .Q_N(~Q), .RESET_B( R), .SET_B( S));
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    \sky130_fd_sc_hd__dfbbp_1 _DFFSR_PNN_ (.CLK( C), .D( D), .Q( Q), .Q_N(~Q), .RESET_B( R), .SET_B( S));
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+11.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+<suppressed ~24 debug messages>
+Mapping DFF cells in module `\int8_matmul_accelerator':
+  mapped 2240 $_DFFE_PP_ cells to \sky130_fd_sc_hd__edfxtp_1 cells.
+  mapped 444 $_DFF_P_ cells to \sky130_fd_sc_hd__dfxtp_1 cells.
+
+12. Executing ABC pass (technology mapping using ABC).
+
+12.1. Extracting gate netlist of module `\int8_matmul_accelerator' to `<abc-temp-dir>/input.blif'..
+Extracted 8520 gates and 11222 wires to a netlist network with 2700 inputs and 582 outputs.
+
+12.1.1. Executing ABC.
+Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1
+ABC: ABC command line: "source <abc-temp-dir>/abc.script".
+ABC: 
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_lib -w /home/priya/eda/OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.13 sec
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_12" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_3" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_6" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfbbn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfbbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfbbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfsbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfsbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_4".
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__diode_2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__dlclkp_1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__dlclkp_2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__dlclkp_4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrbn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtn_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxbn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_8".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__edfxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__edfxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_0".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_8".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvp_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvp_2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvp_4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvp_8".
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_bleeder_1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_12" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_3" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_6" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__lpflow_inputisolatch_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfbbn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfbbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfbbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfsbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfsbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfstp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfstp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfstp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxtp_4".
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__sdlclkp_1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__sdlclkp_2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__sdlclkp_4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_4".
+ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "/home/priya/eda/OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use).  Time =     0.20 sec
+ABC: Memory =   19.81 MB. Time =     0.20 sec
+ABC: Warning: Detected 9 multi-output gates (for example, "sky130_fd_sc_hd__fa_1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+12.1.2. Re-integrating ABC results.
+ABC RESULTS:   sky130_fd_sc_hd__a211o_1 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__a211oi_1 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__a21bo_1 cells:       15
+ABC RESULTS:   sky130_fd_sc_hd__a21boi_0 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a21o_1 cells:      132
+ABC RESULTS:   sky130_fd_sc_hd__a21oi_1 cells:      486
+ABC RESULTS:   sky130_fd_sc_hd__a221o_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a221oi_1 cells:        9
+ABC RESULTS:   sky130_fd_sc_hd__a22o_1 cells:       10
+ABC RESULTS:   sky130_fd_sc_hd__a22oi_1 cells:       32
+ABC RESULTS:   sky130_fd_sc_hd__a311o_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a311oi_1 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__a31oi_1 cells:       27
+ABC RESULTS:   sky130_fd_sc_hd__a32o_1 cells:        9
+ABC RESULTS:   sky130_fd_sc_hd__a32oi_1 cells:       33
+ABC RESULTS:   sky130_fd_sc_hd__a41o_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__and2_0 cells:       51
+ABC RESULTS:   sky130_fd_sc_hd__and3_1 cells:       23
+ABC RESULTS:   sky130_fd_sc_hd__and3b_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__and4b_1 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__clkinv_1 cells:       69
+ABC RESULTS:   sky130_fd_sc_hd__lpflow_inputiso1p_1 cells:       29
+ABC RESULTS:   sky130_fd_sc_hd__lpflow_isobufsrc_1 cells:      106
+ABC RESULTS:   sky130_fd_sc_hd__maj3_1 cells:      157
+ABC RESULTS:   sky130_fd_sc_hd__mux2_1 cells:       11
+ABC RESULTS:   sky130_fd_sc_hd__mux2i_1 cells:      117
+ABC RESULTS:   sky130_fd_sc_hd__mux4_2 cells:      536
+ABC RESULTS:   sky130_fd_sc_hd__nand2_1 cells:      401
+ABC RESULTS:   sky130_fd_sc_hd__nand2b_1 cells:       65
+ABC RESULTS:   sky130_fd_sc_hd__nand3_1 cells:       82
+ABC RESULTS:   sky130_fd_sc_hd__nand3b_1 cells:        5
+ABC RESULTS:   sky130_fd_sc_hd__nand4_1 cells:       41
+ABC RESULTS:   sky130_fd_sc_hd__nand4b_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__nand4bb_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__nor2_1 cells:      830
+ABC RESULTS:   sky130_fd_sc_hd__nor2b_1 cells:       14
+ABC RESULTS:   sky130_fd_sc_hd__nor3_1 cells:      113
+ABC RESULTS:   sky130_fd_sc_hd__nor3b_1 cells:        6
+ABC RESULTS:   sky130_fd_sc_hd__nor4_1 cells:       48
+ABC RESULTS:   sky130_fd_sc_hd__nor4b_1 cells:        5
+ABC RESULTS:   sky130_fd_sc_hd__nor4bb_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o211a_1 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__o211ai_1 cells:       19
+ABC RESULTS:   sky130_fd_sc_hd__o21a_1 cells:       35
+ABC RESULTS:   sky130_fd_sc_hd__o21ai_0 cells:      607
+ABC RESULTS:   sky130_fd_sc_hd__o21ba_1 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__o21bai_1 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__o221ai_1 cells:       56
+ABC RESULTS:   sky130_fd_sc_hd__o22a_1 cells:        6
+ABC RESULTS:   sky130_fd_sc_hd__o22ai_1 cells:       67
+ABC RESULTS:   sky130_fd_sc_hd__o2bb2ai_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o311ai_0 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o31a_1 cells:        9
+ABC RESULTS:   sky130_fd_sc_hd__o31ai_1 cells:       27
+ABC RESULTS:   sky130_fd_sc_hd__o32a_1 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__o32ai_1 cells:       14
+ABC RESULTS:   sky130_fd_sc_hd__o41ai_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__or3_1 cells:       17
+ABC RESULTS:   sky130_fd_sc_hd__or3b_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__or4_1 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__or4b_1 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__xnor2_1 cells:      745
+ABC RESULTS:   sky130_fd_sc_hd__xnor3_1 cells:       14
+ABC RESULTS:   sky130_fd_sc_hd__xor2_1 cells:      473
+ABC RESULTS:   sky130_fd_sc_hd__xor3_1 cells:        9
+ABC RESULTS:        internal signals:     7940
+ABC RESULTS:           input signals:     2700
+ABC RESULTS:          output signals:      582
+Removing temp directory.
+Removed 0 unused cells and 5164 unused wires.
+
+13. Executing CHECK pass (checking for obvious problems).
+Checking module int8_matmul_accelerator...
+Found and reported 0 problems.
+
+14. Printing statistics.
+
+=== int8_matmul_accelerator ===
+
+   Number of wires:               5884
+   Number of wire bits:           8820
+   Number of public wires:         286
+   Number of public wire bits:    3217
+   Number of ports:                 16
+   Number of port bits:             51
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               8301
+     $scopeinfo                     18
+     sky130_fd_sc_hd__a211o_1        2
+     sky130_fd_sc_hd__a211oi_1       2
+     sky130_fd_sc_hd__a21bo_1       15
+     sky130_fd_sc_hd__a21boi_0       1
+     sky130_fd_sc_hd__a21o_1       132
+     sky130_fd_sc_hd__a21oi_1      486
+     sky130_fd_sc_hd__a221o_1        1
+     sky130_fd_sc_hd__a221oi_1       9
+     sky130_fd_sc_hd__a22o_1        10
+     sky130_fd_sc_hd__a22oi_1       32
+     sky130_fd_sc_hd__a311o_1        1
+     sky130_fd_sc_hd__a311oi_1       2
+     sky130_fd_sc_hd__a31oi_1       27
+     sky130_fd_sc_hd__a32o_1         9
+     sky130_fd_sc_hd__a32oi_1       33
+     sky130_fd_sc_hd__a41o_1         1
+     sky130_fd_sc_hd__and2_0        51
+     sky130_fd_sc_hd__and3_1        23
+     sky130_fd_sc_hd__and3b_1        1
+     sky130_fd_sc_hd__and4b_1        2
+     sky130_fd_sc_hd__clkinv_1      69
+     sky130_fd_sc_hd__dfxtp_1      444
+     sky130_fd_sc_hd__edfxtp_1    2240
+     sky130_fd_sc_hd__lpflow_inputiso1p_1     29
+     sky130_fd_sc_hd__lpflow_isobufsrc_1    106
+     sky130_fd_sc_hd__maj3_1       157
+     sky130_fd_sc_hd__mux2_1        11
+     sky130_fd_sc_hd__mux2i_1      117
+     sky130_fd_sc_hd__mux4_2       536
+     sky130_fd_sc_hd__nand2_1      401
+     sky130_fd_sc_hd__nand2b_1      65
+     sky130_fd_sc_hd__nand3_1       82
+     sky130_fd_sc_hd__nand3b_1       5
+     sky130_fd_sc_hd__nand4_1       41
+     sky130_fd_sc_hd__nand4b_1       1
+     sky130_fd_sc_hd__nand4bb_1      1
+     sky130_fd_sc_hd__nor2_1       830
+     sky130_fd_sc_hd__nor2b_1       14
+     sky130_fd_sc_hd__nor3_1       113
+     sky130_fd_sc_hd__nor3b_1        6
+     sky130_fd_sc_hd__nor4_1        48
+     sky130_fd_sc_hd__nor4b_1        5
+     sky130_fd_sc_hd__nor4bb_1       1
+     sky130_fd_sc_hd__o211a_1        4
+     sky130_fd_sc_hd__o211ai_1      19
+     sky130_fd_sc_hd__o21a_1        35
+     sky130_fd_sc_hd__o21ai_0      607
+     sky130_fd_sc_hd__o21ba_1        3
+     sky130_fd_sc_hd__o21bai_1       3
+     sky130_fd_sc_hd__o221ai_1      56
+     sky130_fd_sc_hd__o22a_1         6
+     sky130_fd_sc_hd__o22ai_1       67
+     sky130_fd_sc_hd__o2bb2ai_1      1
+     sky130_fd_sc_hd__o311ai_0       1
+     sky130_fd_sc_hd__o31a_1         9
+     sky130_fd_sc_hd__o31ai_1       27
+     sky130_fd_sc_hd__o32a_1         2
+     sky130_fd_sc_hd__o32ai_1       14
+     sky130_fd_sc_hd__o41ai_1        1
+     sky130_fd_sc_hd__or3_1         17
+     sky130_fd_sc_hd__or3b_1         1
+     sky130_fd_sc_hd__or4_1          4
+     sky130_fd_sc_hd__or4b_1         3
+     sky130_fd_sc_hd__xnor2_1      745
+     sky130_fd_sc_hd__xnor3_1       14
+     sky130_fd_sc_hd__xor2_1       473
+     sky130_fd_sc_hd__xor3_1         9
+
+   Area for cell type $scopeinfo is unknown!
+
+   Chip area for module '\int8_matmul_accelerator': 120426.748800
+     of which used for sequential elements: 76153.036800 (63.24%)
+
+15. Executing Verilog backend.
+Dumping module `\int8_matmul_accelerator'.
+
+End of script. Logfile hash: acadbf0270, CPU: user 4.42s system 0.27s, MEM: 63.16 MB peak
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+Time spent: 43% 1x abc (3 sec), 11% 28x opt_expr (0 sec), ...

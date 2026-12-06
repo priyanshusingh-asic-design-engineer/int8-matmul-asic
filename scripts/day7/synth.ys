@@ -1,0 +1,72 @@
+
+# ==========================================================
+# DAY 7: RTL-to-SKY130HD SYNTHESIS
+# Design: INT8 Matrix Multiplication Accelerator
+# Tool: Yosys
+# ==========================================================
+
+# SKY130HD Liberty library
+read_liberty -lib /home/priya/eda/OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+
+# ----------------------------------------------------------
+# 1. Read RTL source files
+# ----------------------------------------------------------
+
+read_verilog -sv rtl/int8_multiplier.sv
+read_verilog -sv rtl/mac_lane.sv
+read_verilog -sv rtl/mac_array_8lane.sv
+read_verilog -sv rtl/matmul_controller.sv
+read_verilog -sv rtl/int8_matmul_accelerator.sv
+
+# ----------------------------------------------------------
+# 2. Check hierarchy
+# ----------------------------------------------------------
+
+hierarchy -check -top int8_matmul_accelerator
+
+# ----------------------------------------------------------
+# 3. Generic synthesis
+# ----------------------------------------------------------
+
+synth -top int8_matmul_accelerator -flatten -noabc
+
+# Save generic synthesis statistics
+stat
+
+# Save generic gate-level netlist
+write_verilog -noattr -noexpr results/day7/int8_matmul_accelerator_generic.v
+
+# ----------------------------------------------------------
+# 4. Sequential cell technology mapping
+# ----------------------------------------------------------
+
+dfflibmap -liberty /home/priya/eda/OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+
+# ----------------------------------------------------------
+# 5. Combinational logic technology mapping
+# ----------------------------------------------------------
+
+abc -liberty /home/priya/eda/OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+
+# ----------------------------------------------------------
+# 6. Cleanup and design checks
+# ----------------------------------------------------------
+
+clean
+check -assert
+
+# ----------------------------------------------------------
+# 7. Final mapped cell statistics
+# ----------------------------------------------------------
+
+stat -liberty /home/priya/eda/OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+
+# ----------------------------------------------------------
+# 8. Write final mapped netlist
+# ----------------------------------------------------------
+
+write_verilog -noattr -noexpr results/day7/int8_matmul_accelerator_mapped.v
+
+# ==========================================================
+# END OF SYNTHESIS
+# ==========================================================
