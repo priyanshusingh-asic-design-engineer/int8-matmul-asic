@@ -1,0 +1,27 @@
+
+===== READING SKY130HD LIBERTY =====
+
+===== READING MAPPED NETLIST =====
+
+===== LINKING DESIGN =====
+
+===== READING SDC =====
+
+===== CLOCK PROPERTIES =====
+Clock                   Period          Waveform
+----------------------------------------------------
+core_clk                 10.00        0.00      5.00
+
+===== SETUP PATHS =====
+
+===== HOLD PATHS =====
+
+===== WORST SLACK =====
+
+===== WNS =====
+
+===== TNS =====
+
+===== MAXIMUM TRANSITION VIOLATIONS =====
+
+===== DAY 8 STA COMPLETED =====
