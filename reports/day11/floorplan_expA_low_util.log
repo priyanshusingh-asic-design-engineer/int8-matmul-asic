@@ -1,0 +1,44 @@
+OpenROAD 26Q4-2853-g93e80ffb10 
+Features included (+) or not (-): -GPU +GUI
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ODB-0227] LEF file: /OpenROAD-flow-scripts/flow/platforms/sky130hd/lef/sky130_fd_sc_hd.tlef, created 13 layers, 25 vias
+[INFO ODB-0227] LEF file: /OpenROAD-flow-scripts/flow/platforms/sky130hd/lef/sky130_fd_sc_hd_merged.lef, created 441 library cells
+DESIGN LINKED SUCCESSFULLY
+Design area 120427 um^2 100% utilization.
+[INFO IFP-0107] Defining die area using utilization: 30.00% and aspect ratio: 1.
+[WARNING IFP-0028] Core area lower left (20.000, 20.000) snapped to (20.240, 21.760).
+[INFO IFP-0001] Added 232 rows of 1376 site unithd.
+[INFO IFP-0100] Die BBox:  (  0.000  0.000 ) ( 673.580 673.580 ) um
+[INFO IFP-0101] Core BBox: ( 20.240 21.760 ) ( 653.200 652.800 ) um
+[INFO IFP-0102] Core area:                       399423.078 um^2
+[INFO IFP-0103] Total instances area:            120426.749 um^2
+[INFO IFP-0104] Effective utilization:                0.302
+[INFO IFP-0105] Number of instances:                   8283
+FLOORPLAN INITIALIZED
+Found 0 macro blocks.
+[INFO PPL-0044] Pin group: [ clk rst_n start ]
+[INFO PPL-0044] Pin group: [ wr_en wr_sel wr_addr[0] wr_addr[1] wr_addr[2] ... ]
+[INFO PPL-0044] Pin group: [ rd_en rd_addr[0] rd_addr[1] rd_addr[2] rd_addr[3] ... ]
+[INFO PPL-0044] Pin group: [ input_ready matrices_loaded busy done rd_data[0] ... ]
+[INFO PPL-0067] Restrict pins [ clk rst_n start ] to region 0.00u-673.58u at the TOP edge.
+[INFO PPL-0067] Restrict pins [ busy done input_ready matrices_loaded rd_data[0] ... ] to region 0.00u-673.58u at the BOTTOM edge.
+[INFO PPL-0067] Restrict pins [ wr_addr[0] wr_addr[1] wr_addr[2] wr_addr[3] wr_addr[4] ... ] to region 0.00u-673.58u at the LEFT edge.
+[INFO PPL-0067] Restrict pins [ rd_addr[0] rd_addr[1] rd_addr[2] rd_addr[3] rd_addr[4] ... ] to region 0.00u-673.58u at the RIGHT edge.
+[INFO PPL-0001] Number of available slots 1208
+[INFO PPL-0002] Number of I/O             51
+[INFO PPL-0003] Number of I/O w/sink      51
+[INFO PPL-0004] Number of I/O w/o sink    0
+[INFO PPL-0006] Number of I/O Groups    4
+[INFO PPL-0005] Slots per section         200
+[INFO PPL-0008] Successfully assigned pins to sections.
+[INFO PPL-0012] I/O nets HPWL: 18670.24 um.
+[INFO TAP-0005] Inserted 5265 tapcells.
+[WARNING PDN-1051] No instances found for grid (CORE_macro_grid_1).
+[WARNING PDN-1051] No instances found for grid (CORE_macro_grid_2).
+[INFO PDN-0001] Inserting grid: grid
+[INFO PDN-0500] Runtime: 0.30s
+Design area 127014 um^2 32% utilization.
+==========================================
+DAY 11 EXPERIMENT A COMPLETED
+==========================================
