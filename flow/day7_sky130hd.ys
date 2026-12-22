@@ -1,0 +1,46 @@
+
+# ==========================================================
+# Day 7: SKY130HD Technology-Mapped Synthesis
+# Design: INT8 Matrix Multiplication Accelerator
+# Top: int8_matmul_accel
+# ==========================================================
+
+# 1. Read SystemVerilog RTL
+read_verilog -sv rtl/mac_pe.sv
+read_verilog -sv rtl/mac_array.sv
+read_verilog -sv rtl/int8_matmul_accel.sv
+
+# 2. Check hierarchy
+hierarchy -check -top int8_matmul_accel
+
+# 3. Generic synthesis
+# Do not invoke ABC yet; technology mapping happens below.
+synth -top int8_matmul_accel -flatten -noabc
+
+# 4. Save generic synthesis statistics
+tee -o reports/synthesis/day7_generic_stat.rpt stat
+
+# 5. Unmap sequential enable/reset structures
+# so they can be implemented using available library cells
+# and combinational logic.
+dffunmap
+
+# 6. Map flip-flops to SKY130HD library cells
+dfflibmap -liberty /OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+
+# 7. Technology mapping using ABC.
+# Exclude restricted SKY130HD platform cells.
+
+abc -liberty /OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib \
+    -dont_use sky130_fd_sc_hd__lpflow_* \
+    -dont_use sky130_fd_sc_hd__probe*
+
+# 8. Clean and check the mapped design
+clean
+check
+
+# 9. Generate technology-mapped statistics
+tee -o reports/synthesis/day7_sky130hd_stat.rpt stat -liberty /OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+
+# 10. Write mapped Verilog netlist
+write_verilog -noattr -noexpr results/synthesis/int8_matmul_accel_sky130hd.v

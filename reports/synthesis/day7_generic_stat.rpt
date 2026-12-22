@@ -1,0 +1,25 @@
+
+6. Printing statistics.
+
+=== int8_matmul_accel ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     7165 wires
+    78240 wire bits
+      735 public wires
+     8667 public wire bits
+       14 ports
+       62 port bits
+    45332 cells
+    19310   $_AND_
+     1024   $_DFFE_PP_
+     2268   $_MUX_
+      149   $_NOT_
+     7013   $_OR_
+      132   $_SDFFE_PN0P_
+     1216   $_SDFFE_PP0P_
+        4   $_SDFF_PN0_
+    14151   $_XOR_
+       65   $scopeinfo
+
