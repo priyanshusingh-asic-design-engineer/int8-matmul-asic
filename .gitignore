@@ -1,1 +1,7 @@
 /build/
+
+# Intermediate Day 7 synthesis experiments
+/reports/synthesis/day7_sky130hd_restricted_partial.rpt
+/reports/synthesis/day7_sky130hd_unfiltered.log
+/reports/synthesis/day7_sky130hd_unfiltered_stat.rpt
+/results/synthesis/int8_matmul_accel_sky130hd_unfiltered.v
