@@ -1,0 +1,55 @@
+OpenROAD 26Q4-3723-ge545fa7c8a 
+Features included (+) or not (-): -GPU +GUI
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ODB-0227] LEF file: /OpenROAD-flow-scripts/flow/platforms/sky130hd/lef/sky130_fd_sc_hd.tlef, created 13 layers, 25 vias
+[INFO ODB-0227] LEF file: /OpenROAD-flow-scripts/flow/platforms/sky130hd/lef/sky130_fd_sc_hd_merged.lef, created 441 library cells
+
+========== DAY16D ELECTRICAL BASELINE ==========
+MAX_SLEW_VIOLATIONS=31
+MAX_FANOUT_VIOLATIONS=0
+MAX_CAP_VIOLATIONS=0
+
+========== DAY16D TIMING ==========
+worst slack max 0.03
+tns max 0.00
+worst slack min 0.36
+tns min 0.00
+
+========== DAY16D WORST SLEW CHECKS ==========
+max slew
+
+Pin                                    Limit    Slew   Slack
+------------------------------------------------------------
+_59809_/A                               0.50    0.54   -0.04 (VIOLATED)
+_59752_/A1                              0.50    0.54   -0.04 (VIOLATED)
+_59750_/Y                               0.50    0.54   -0.04 (VIOLATED)
+wire17876/A                             0.50    0.53   -0.03 (VIOLATED)
+_66478_/Y                               0.50    0.53   -0.03 (VIOLATED)
+wire17521/A                             0.50    0.52   -0.02 (VIOLATED)
+_66740_/Y                               0.50    0.52   -0.02 (VIOLATED)
+_54862_/A1                              0.50    0.51   -0.01 (VIOLATED)
+_35000_/A1                              0.50    0.51   -0.01 (VIOLATED)
+_47731_/A1                              0.50    0.51   -0.01 (VIOLATED)
+_54890_/A1                              0.50    0.51   -0.01 (VIOLATED)
+_34999_/A1                              0.50    0.51   -0.01 (VIOLATED)
+_54797_/A1                              0.50    0.51   -0.01 (VIOLATED)
+_54833_/A1                              0.50    0.51   -0.01 (VIOLATED)
+_34997_/X                               0.50    0.51   -0.01 (VIOLATED)
+_66508_/A                               0.50    0.51   -0.01 (VIOLATED)
+_66493_/Y                               0.50    0.51   -0.01 (VIOLATED)
+_62604_/A1                              0.50    0.51   -0.01 (VIOLATED)
+_62603_/A1                              0.50    0.51   -0.01 (VIOLATED)
+_62572_/A2                              0.50    0.51   -0.01 (VIOLATED)
+_62571_/Y                               0.50    0.51   -0.01 (VIOLATED)
+_66655_/Y                               0.50    0.50   -0.00 (VIOLATED)
+wire17605/A                             0.50    0.50   -0.00 (VIOLATED)
+_41017_/A                               0.50    0.50   -0.00 (VIOLATED)
+_41018_/A                               0.50    0.50   -0.00 (VIOLATED)
+_44492_/B                               0.50    0.50   -0.00 (VIOLATED)
+_44419_/B                               0.50    0.50   -0.00 (VIOLATED)
+_43466_/B                               0.50    0.50   -0.00 (VIOLATED)
+_44295_/A1                              0.50    0.50   -0.00 (VIOLATED)
+_44491_/B                               0.50    0.50   -0.00 (VIOLATED)
+_41014_/Y                               0.50    0.50   -0.00 (VIOLATED)
+
