@@ -1,0 +1,1224 @@
+violation type: Horizontal congestion
+	srcs: net:_21589_ net:_21590_ net:_21697_ net:_21701_ net:_21702_ net:_21706_ net:_21742_ net:_21743_ net:_21745_ net:_21746_ net:_21748_ net:_21749_ net:_21750_ net:_21752_ net:_21755_ net:_21756_ net:_21757_ net:_21758_ net:net17413 net:net17778 net:net19372 net:net19384 net:net19676 net:net19742 net:net20766 net:net20770 net:net20774 net:net21696 net:net21697 net:net21817 net:net21964 net:net22321 net:net22982 net:net23065 net:net23123
+	comment: capacity:14 usage:14 congestion:1 (vias)
+	bbox = (400.2000, 489.9000) - (407.1000, 496.8000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_24047_ net:_24048_ net:_24053_ net:_24259_ net:clk net:u_mac_array.gen_row\[2\].gen_col\[2\].u_mac_pe.acc_out[15] net:u_mac_array.gen_row\[2\].gen_col\[2\].u_mac_pe.acc_out[6] net:u_mac_array.gen_row\[2\].gen_col\[3\].u_mac_pe.acc_out[7] net:net16569 net:net17915 net:net18355 net:net18356 net:net18364 net:net19383 net:net19853 net:net20522 net:net21226 net:net21276 net:net21525 net:net21567 net:net21817
+	comment: capacity:12 usage:12 congestion:1 (vias)
+	bbox = (448.5000, 365.7000) - (455.4000, 372.6000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_01144_ net:_24945_ net:_24971_ net:_24972_ net:_24976_ net:_24981_ net:_24982_ net:_24984_ net:_24985_ net:_24986_ net:_24987_ net:_24988_ net:_24989_ net:_25016_ net:clk net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[7] net:u_mac_array.gen_row\[5\].gen_col\[3\].u_mac_pe.acc_out[1] net:net16600 net:net17230 net:net18217 net:net18354 net:net18355 net:net19653 net:net20409 net:net20756 net:net21237 net:net21363 net:net21675 net:net21677 net:net22098 net:net22889
+	comment: capacity:14 usage:14 congestion:1 (vias)
+	bbox = (476.1000, 441.6000) - (483.0000, 448.5000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_21578_ net:_23845_ net:_23948_ net:_23949_ net:_23950_ net:_23951_ net:_23953_ net:_23956_ net:_23957_ net:_23984_ net:_23986_ net:_23987_ net:_23989_ net:_23990_ net:_23997_ net:_29974_ net:_29978_ net:_29993_ net:net17444 net:net17452 net:net18358 net:net18364 net:net18375 net:net18656 net:net19376 net:net20277 net:net20490 net:net20641 net:net20745 net:net22038
+	comment: capacity:13 usage:13 congestion:1 (vias)
+	bbox = (489.9000, 379.5000) - (496.8000, 386.4000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_01166_ net:_25523_ net:_25560_ net:_25614_ net:_25615_ net:_29975_ net:_29981_ net:_29988_ net:_29994_ net:_29999_ net:_30000_ net:clk net:u_mac_array.gen_row\[2\].gen_col\[0\].u_mac_pe.acc_out[6] net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[5] net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[6] net:u_mac_array.gen_row\[2\].gen_col\[7\].u_mac_pe.acc_out[6] net:u_mac_array.gen_row\[5\].gen_col\[3\].u_mac_pe.acc_out[0] net:net16568 net:net17443 net:net17670 net:net17690 net:net18338 net:net18891 net:net18892 net:net19250 net:net19309 net:net19311 net:net19336 net:net19347 net:net19703 net:net19855 net:net19887 net:net21370 net:net22057 net:net22135 net:net22219 net:net22517 net:net22740 net:net22799 net:net22822 net:net22858
+	comment: capacity:13 usage:13 congestion:1 (vias)
+	bbox = (496.8000, 414.0000) - (503.7000, 420.9000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_23842_ net:_23845_ net:_23921_ net:_23922_ net:_23924_ net:_23951_ net:_23952_ net:_23953_ net:_23954_ net:_23955_ net:_23956_ net:_23957_ net:_23958_ net:net18355 net:net18365 net:net18375 net:net18378 net:net18637 net:net18656 net:net18670 net:net19376 net:net19383 net:net19907 net:net20277 net:net20490 net:net20641 net:net20745 net:net20799 net:net20806 net:net22041 net:net22886
+	comment: capacity:13 usage:14 congestion:1 (vias)
+	bbox = (503.7000, 379.5000) - (510.6000, 386.4000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_01167_ net:_25535_ net:_25536_ net:_25559_ net:_25560_ net:_25614_ net:_25616_ net:_29352_ net:_29380_ net:_29886_ net:_29958_ net:_29966_ net:_29967_ net:clk net:u_mac_array.gen_row\[2\].gen_col\[0\].u_mac_pe.acc_out[5] net:net17443 net:net17532 net:net17690 net:net18672 net:net18981 net:net19318 net:net20806 net:net20920 net:net21369 net:net21866 net:net22186 net:net22337 net:net22978
+	comment: capacity:12 usage:12 congestion:1 (vias)
+	bbox = (503.7000, 407.1000) - (510.6000, 414.0000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_01166_ net:_25460_ net:_25523_ net:_25560_ net:_25614_ net:_25615_ net:_29337_ net:_29351_ net:_29389_ net:_29975_ net:_29981_ net:_29988_ net:_29994_ net:_29999_ net:_30000_ net:u_mac_array.gen_row\[2\].gen_col\[0\].u_mac_pe.acc_out[6] net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[5] net:u_mac_array.gen_row\[5\].gen_col\[3\].u_mac_pe.acc_out[0] net:net17443 net:net18334 net:net18338 net:net18340 net:net18891 net:net18892 net:net19250 net:net19336 net:net19347 net:net19581 net:net19703 net:net19887 net:net21370 net:net21701 net:net22057 net:net22135 net:net22219 net:net22321 net:net22517 net:net22822 net:net22858 net:net23322
+	comment: capacity:14 usage:15 congestion:1 (vias)
+	bbox = (503.7000, 414.0000) - (510.6000, 420.9000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_24848_ net:_24885_ net:_24886_ net:_24887_ net:_24890_ net:_24891_ net:_24892_ net:_24893_ net:_24895_ net:_24921_ net:_24923_ net:_24924_ net:_24925_ net:_24926_ net:_24927_ net:_24928_ net:_24929_ net:_29374_ net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[9] net:net16743 net:net18971 net:net19382 net:net20661 net:net20973 net:net21451 net:net21771 net:net21823 net:net22135 net:net22407 net:net22408 net:net22521 net:net22523 net:net22858
+	comment: capacity:14 usage:14 congestion:1 (vias)
+	bbox = (503.7000, 455.4000) - (510.6000, 462.3000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_23842_ net:_23844_ net:_23845_ net:_23921_ net:_23922_ net:_23924_ net:_23926_ net:_23952_ net:_23953_ net:_23954_ net:_23956_ net:net18355 net:net18358 net:net18365 net:net18375 net:net18637 net:net18647 net:net18656 net:net18670 net:net19383 net:net19907 net:net20258 net:net20277 net:net20490 net:net20510 net:net20620 net:net20641 net:net20745 net:net20806 net:net20810 net:net21530 net:net22041 net:net22217 net:net22886
+	comment: capacity:13 usage:14 congestion:1 (vias)
+	bbox = (510.6000, 379.5000) - (517.5000, 386.4000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_25391_ net:_25392_ net:_25406_ net:_25441_ net:_25442_ net:_25443_ net:_25459_ net:_25460_ net:_25471_ net:_25523_ net:_29337_ net:_29351_ net:_29389_ net:_29822_ net:u_mac_array.gen_row\[2\].gen_col\[0\].u_mac_pe.acc_out[6] net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[5] net:net18334 net:net18338 net:net18340 net:net19250 net:net19318 net:net19319 net:net19336 net:net19347 net:net19383 net:net19573 net:net19581 net:net19703 net:net20887 net:net21370 net:net21701 net:net22131 net:net22135 net:net22219 net:net22294 net:net22321 net:net22517 net:net22858 net:net23322
+	comment: capacity:14 usage:15 congestion:1 (vias)
+	bbox = (510.6000, 414.0000) - (517.5000, 420.9000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_23833_ net:_23921_ net:_25550_ net:_29320_ net:_29501_ net:_29847_ net:u_mac_array.gen_row\[2\].gen_col\[0\].u_mac_pe.acc_out[0] net:u_mac_array.gen_row\[2\].gen_col\[0\].u_mac_pe.acc_out[4] net:u_mac_array.gen_row\[3\].gen_col\[4\].u_mac_pe.acc_out[4] net:net17153 net:net17573 net:net17640 net:net17817 net:net17818 net:net18112 net:net18365 net:net18375 net:net18378 net:net18652 net:net19290 net:net19327 net:net19351 net:net19551 net:net20744 net:net20745 net:net20799 net:net20810 net:net20887 net:net21516 net:net21652 net:net21700 net:net22217 net:net22353 net:net22682 net:net22749 net:net23127 net:net23329
+	comment: capacity:14 usage:15 congestion:1 (vias)
+	bbox = (517.5000, 386.4000) - (524.4000, 393.3000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_25431_ net:_25432_ net:_25433_ net:_25434_ net:_25435_ net:_25436_ net:_25444_ net:_25458_ net:_25459_ net:_25460_ net:_25461_ net:_25462_ net:_25464_ net:_25465_ net:_25469_ net:_25470_ net:_25471_ net:_25472_ net:_25473_ net:_25478_ net:_30001_ net:net17628 net:net17730 net:net18345 net:net19270 net:net19300 net:net19309 net:net19573 net:net20986 net:net21257 net:net21258 net:net21961 net:net22124 net:net22312
+	comment: capacity:13 usage:13 congestion:1 (vias)
+	bbox = (517.5000, 420.9000) - (524.4000, 427.8000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_25440_ net:_25459_ net:_25466_ net:_25487_ net:_25488_ net:_25491_ net:_25492_ net:_25493_ net:_25494_ net:_25496_ net:_25497_ net:_25500_ net:_25515_ net:_25516_ net:_25517_ net:_25518_ net:_25519_ net:_29797_ net:u_mac_array.gen_row\[4\].gen_col\[0\].u_mac_pe.acc_out[1] net:net17457 net:net17791 net:net17844 net:net18375 net:net18378 net:net18896 net:net19302 net:net19309 net:net19311 net:net19383 net:net19538 net:net19551 net:net19886 net:net21334 net:net21933 net:net22029 net:net23185 net:net23324
+	comment: capacity:14 usage:15 congestion:1 (vias)
+	bbox = (524.4000, 400.2000) - (531.3000, 407.1000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_24761_ net:_24828_ net:_24863_ net:_24864_ net:_24901_ net:_24902_ net:_24904_ net:_25141_ net:_25143_ net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[11] net:net16743 net:net16980 net:net17582 net:net18151 net:net18373 net:net19639 net:net19887 net:net20409 net:net20727 net:net21237 net:net21363 net:net21607 net:net21845 net:net21926 net:net22166 net:net22427 net:net22822
+	comment: capacity:14 usage:14 congestion:1 (vias)
+	bbox = (524.4000, 441.6000) - (531.3000, 448.5000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_01142_ net:_24731_ net:_24732_ net:_24733_ net:_24734_ net:_24735_ net:_24822_ net:_25112_ net:_25145_ net:_25146_ net:_25434_ net:_25436_ net:_25437_ net:_25438_ net:_25447_ net:_25448_ net:_25465_ net:_29580_ net:net16526 net:net16542 net:net17579 net:net17990 net:net18150 net:net18369 net:net18373 net:net19274 net:net19382 net:net19505 net:net19886 net:net19887 net:net20243 net:net20461 net:net20727 net:net20733 net:net21052 net:net21170 net:net21607 net:net21696 net:net22722 net:net22821
+	comment: capacity:13 usage:13 congestion:1 (vias)
+	bbox = (531.3000, 434.7000) - (538.2000, 441.6000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_02108_ net:_23836_ net:_23837_ net:_23838_ net:_23839_ net:_23840_ net:_23848_ net:_23853_ net:_23854_ net:_23855_ net:_23857_ net:_23858_ net:_23859_ net:_23860_ net:_23861_ net:_23879_ net:_23880_ net:matrix_a\[54\][5] net:net17934 net:net18355 net:net18364 net:net18637 net:net18646 net:net18656 net:net18896 net:net19383 net:net20142 net:net20490 net:net20498 net:net20799 net:net20810 net:net22217
+	comment: capacity:13 usage:14 congestion:1 (vias)
+	bbox = (538.2000, 379.5000) - (545.1000, 386.4000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_25496_ net:_25498_ net:_25499_ net:_25500_ net:_25501_ net:_29361_ net:_29363_ net:_29561_ net:_29564_ net:_29664_ net:_29674_ net:_29678_ net:_29679_ net:_29693_ net:_29694_ net:_29797_ net:u_mac_array.gen_row\[2\].gen_col\[7\].u_mac_pe.acc_out[12] net:u_mac_array.gen_row\[3\].gen_col\[0\].u_mac_pe.acc_out[12] net:net16642 net:net17457 net:net17790 net:net17844 net:net17849 net:net18011 net:net18084 net:net18895 net:net18896 net:net19297 net:net19302 net:net19309 net:net19311 net:net19701 net:net22029 net:net22200 net:net22473 net:net22740 net:net22800 net:net22896 net:net23185
+	comment: capacity:14 usage:15 congestion:1 (vias)
+	bbox = (538.2000, 400.2000) - (545.1000, 407.1000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_25476_ net:_25477_ net:_25501_ net:_25502_ net:_25503_ net:_25504_ net:_25505_ net:_25518_ net:_25519_ net:_25521_ net:_29309_ net:_29323_ net:_29328_ net:_29351_ net:_29356_ net:_29359_ net:_29368_ net:_29692_ net:_29822_ net:net17549 net:net17817 net:net17823 net:net18981 net:net19250 net:net19310 net:net19347 net:net19600 net:net19605 net:net19703 net:net20111 net:net21563 net:net22219 net:net22283 net:net22403 net:net22739 net:net22740 net:net22822
+	comment: capacity:14 usage:15 congestion:1 (vias)
+	bbox = (538.2000, 414.0000) - (545.1000, 420.9000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_24731_ net:_24732_ net:_24733_ net:_24734_ net:_24761_ net:_24764_ net:_24815_ net:_24828_ net:_24829_ net:_24831_ net:_24834_ net:_24835_ net:_24836_ net:_24837_ net:_24866_ net:_24867_ net:_24901_ net:clk net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[12] net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[13] net:net16613 net:net16743 net:net17582 net:net17761 net:net19295 net:net19639 net:net19887 net:net20409 net:net21237 net:net21363 net:net21845 net:net22166 net:net22427 net:net23187 net:net23188
+	comment: capacity:14 usage:14 congestion:1 (vias)
+	bbox = (538.2000, 441.6000) - (545.1000, 448.5000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_02072_ net:_02108_ net:_23836_ net:_23838_ net:_23853_ net:_23854_ net:_23855_ net:_23857_ net:_23858_ net:_23859_ net:_23860_ net:_23861_ net:_23879_ net:_23880_ net:matrix_a\[54\][5] net:net16529 net:net17527 net:net17528 net:net17934 net:net18355 net:net18365 net:net18637 net:net18646 net:net18896 net:net20142 net:net20258 net:net20490 net:net20498 net:net20799 net:net20806 net:net20810 net:net22217
+	comment: capacity:13 usage:14 congestion:1 (vias)
+	bbox = (545.1000, 379.5000) - (552.0000, 386.4000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_02181_ net:_02183_ net:_29361_ net:_29449_ net:_29678_ net:_29969_ net:clk net:matrix_a\[54\][7] net:u_mac_array.gen_row\[2\].gen_col\[0\].u_mac_pe.acc_out[0] net:u_mac_array.gen_row\[2\].gen_col\[0\].u_mac_pe.acc_out[16] net:u_mac_array.gen_row\[2\].gen_col\[2\].u_mac_pe.acc_out[16] net:u_mac_array.gen_row\[2\].gen_col\[3\].u_mac_pe.acc_out[16] net:net17639 net:net17933 net:net18896 net:net18974 net:net19245 net:net19270 net:net19288 net:net19289 net:net19301 net:net19305 net:net20121 net:net20143 net:net22809 net:net23013 net:net23041 net:net23062 net:net23342
+	comment: capacity:11 usage:11 congestion:1 (vias)
+	bbox = (545.1000, 393.3000) - (552.0000, 400.2000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_01140_ net:_01141_ net:_24769_ net:_25143_ net:_25144_ net:_29309_ net:_29333_ net:_29338_ net:_29339_ net:_29368_ net:_29369_ net:_29373_ net:_29388_ net:_29449_ net:_29668_ net:_29688_ net:_29692_ net:_29904_ net:_29908_ net:_29913_ net:_29920_ net:_29930_ net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[12] net:u_mac_array.gen_row\[4\].gen_col\[0\].u_mac_pe.acc_out[2] net:net16593 net:net17492 net:net17579 net:net17580 net:net17862 net:net17962 net:net18161 net:net18173 net:net19248 net:net19255 net:net19267 net:net19295 net:net19296 net:net19340 net:net21231 net:net21237 net:net21524 net:net22595 net:net22646 net:net22664 net:net22995 net:net23066 net:net23073 net:net23081 net:net23280 net:net23284 net:net23317
+	comment: capacity:15 usage:15 congestion:1 (vias)
+	bbox = (545.1000, 427.8000) - (552.0000, 434.7000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_01140_ net:_01141_ net:_24735_ net:_24761_ net:_24839_ net:_24867_ net:_24868_ net:_24872_ net:_25112_ net:_25144_ net:_25146_ net:_29373_ net:_29929_ net:clk net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[12] net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[13] net:u_mac_array.gen_row\[5\].gen_col\[2\].u_mac_pe.acc_out[3] net:net16526 net:net16542 net:net16543 net:net17492 net:net17552 net:net17553 net:net17579 net:net17888 net:net17889 net:net19274 net:net19279 net:net19382 net:net19505 net:net19886 net:net20297 net:net20409 net:net22218 net:net22645 net:net23292
+	comment: capacity:11 usage:12 congestion:1 (vias)
+	bbox = (545.1000, 434.7000) - (552.0000, 441.6000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_02065_ net:_02100_ net:_02101_ net:_05993_ net:_05996_ net:_05997_ net:_06008_ net:_29347_ net:_29361_ net:_29566_ net:clk net:matrix_a\[48\][6] net:matrix_a\[52\][6] net:matrix_a\[52\][7] net:matrix_a\[53\][6] net:matrix_a\[53\][7] net:u_mac_array.gen_row\[4\].gen_col\[0\].u_mac_pe.acc_out[8] net:net17165 net:net17807 net:net17808 net:net18051 net:net18052 net:net19322 net:net19327 net:net19720 net:net20021 net:net20051 net:net20112 net:net20121 net:net20122 net:net20142 net:net20744 net:net23127 net:net23323
+	comment: capacity:11 usage:11 congestion:1 (vias)
+	bbox = (558.9000, 386.4000) - (565.8000, 393.3000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_02183_ net:_29358_ net:_29368_ net:_29678_ net:_29755_ net:_29759_ net:_29867_ net:clk net:matrix_a\[52\][6] net:matrix_a\[52\][7] net:net17639 net:net17705 net:net17710 net:net17716 net:net18974 net:net19245 net:net19305 net:net20131 net:net21865 net:net22877 net:net22878 net:net23013 net:net23041
+	comment: capacity:11 usage:11 congestion:1 (vias)
+	bbox = (558.9000, 393.3000) - (565.8000, 400.2000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_29303_ net:_29315_ net:_29326_ net:_29328_ net:_29347_ net:_29352_ net:_29355_ net:_29372_ net:_29380_ net:_29383_ net:_29385_ net:_29760_ net:_29868_ net:_29871_ net:_29872_ net:net17603 net:net17638 net:net17691 net:net17806 net:net17807 net:net19257 net:net19258 net:net19266 net:net20112 net:net20113 net:net20918 net:net20920 net:net22186 net:net22813
+	comment: capacity:13 usage:14 congestion:1 (vias)
+	bbox = (558.9000, 407.1000) - (565.8000, 414.0000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_25296_ net:_25298_ net:_25302_ net:_25303_ net:_25304_ net:_25337_ net:_25338_ net:_25339_ net:_25340_ net:_25341_ net:_25343_ net:_25344_ net:_25345_ net:_25346_ net:_25349_ net:_25380_ net:_25381_ net:_25384_ net:u_mac_array.gen_row\[2\].gen_col\[0\].u_mac_pe.acc_out[10] net:net17797 net:net17798 net:net19329 net:net19449 net:net20085 net:net20711 net:net21708 net:net22098 net:net22115 net:net22309 net:net22743 net:net22925 net:net23181 net:net23182
+	comment: capacity:14 usage:14 congestion:1 (vias)
+	bbox = (558.9000, 489.9000) - (565.8000, 496.8000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_29310_ net:_29311_ net:_29312_ net:_29313_ net:_29319_ net:_29323_ net:_29327_ net:_29331_ net:_29333_ net:_29335_ net:_29337_ net:_29350_ net:_29360_ net:_29362_ net:_29365_ net:_29372_ net:_29733_ net:_29822_ net:_29864_ net:_29867_ net:_29869_ net:net16944 net:net17549 net:net17738 net:net19250 net:net19282 net:net20111 net:net20112 net:net20113 net:net20629 net:net20679 net:net21560 net:net21563 net:net22219 net:net22848 net:net22898 net:net23381
+	comment: capacity:14 usage:15 congestion:1 (vias)
+	bbox = (565.8000, 414.0000) - (572.7000, 420.9000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_24788_ net:_29309_ net:_29317_ net:_29318_ net:_29319_ net:_29321_ net:_29331_ net:_29345_ net:_29365_ net:_29367_ net:_29373_ net:_29376_ net:_29377_ net:_29383_ net:_29386_ net:_29390_ net:_29668_ net:_29745_ net:_29872_ net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[18] net:net16593 net:net17503 net:net17962 net:net19248 net:net19255 net:net19261 net:net19294 net:net19887 net:net20111 net:net20113 net:net21231 net:net22646 net:net22848 net:net22851 net:net22908 net:net23279 net:net23296
+	comment: capacity:15 usage:16 congestion:1 (vias)
+	bbox = (565.8000, 427.8000) - (572.7000, 434.7000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_02073_ net:_02094_ net:_05984_ net:_05985_ net:_05986_ net:_05987_ net:_05988_ net:_05989_ net:_05990_ net:_05993_ net:_05994_ net:_05995_ net:_05997_ net:_05998_ net:_29004_ net:_29348_ net:_29558_ net:_29566_ net:clk net:matrix_a\[49\][5] net:matrix_a\[52\][5] net:matrix_a\[53\][5] net:net17165 net:net17738 net:net17739 net:net18193 net:net18297 net:net19322 net:net19327 net:net19720 net:net20021 net:net20051 net:net20142 net:net20744 net:net21865 net:net22473 net:net22779 net:net23127
+	comment: capacity:13 usage:13 congestion:1 (vias)
+	bbox = (572.7000, 386.4000) - (579.6000, 393.3000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_02073_ net:_02114_ net:_05984_ net:_29368_ net:_29382_ net:_29558_ net:_29560_ net:_29562_ net:_29678_ net:_29867_ net:clk net:matrix_a\[48\][5] net:matrix_a\[49\][5] net:u_mac_array.gen_row\[6\].gen_col\[1\].u_mac_pe.acc_out[3] net:u_mac_array.gen_row\[6\].gen_col\[3\].u_mac_pe.acc_out[3] net:net18011 net:net18012 net:net18880 net:net18974 net:net19245 net:net19305 net:net20050 net:net20051 net:net20141 net:net21865 net:net22037 net:net22779 net:net22960 net:net23013 net:net23041
+	comment: capacity:12 usage:12 congestion:1 (vias)
+	bbox = (572.7000, 393.3000) - (579.6000, 400.2000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_29004_ net:_29302_ net:_29311_ net:_29312_ net:_29313_ net:_29314_ net:_29315_ net:_29321_ net:_29326_ net:_29327_ net:_29328_ net:_29331_ net:_29337_ net:_29338_ net:_29347_ net:_29348_ net:_29382_ net:_29389_ net:_29562_ net:_29592_ net:_29887_ net:_29890_ net:_29892_ net:_29895_ net:u_mac_array.gen_row\[2\].gen_col\[0\].u_mac_pe.acc_out[18] net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[18] net:u_mac_array.gen_row\[2\].gen_col\[3\].u_mac_pe.acc_out[18] net:net17662 net:net18083 net:net18878 net:net18880 net:net18891 net:net19264 net:net19289 net:net19301 net:net19338 net:net19355 net:net20113 net:net20677 net:net21865 net:net22029 net:net22144 net:net22199 net:net22740 net:net23185
+	comment: capacity:14 usage:15 congestion:1 (vias)
+	bbox = (572.7000, 400.2000) - (579.6000, 407.1000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_29302_ net:_29303_ net:_29305_ net:_29310_ net:_29311_ net:_29313_ net:_29314_ net:_29315_ net:_29321_ net:_29326_ net:_29328_ net:_29331_ net:_29336_ net:_29338_ net:_29345_ net:_29347_ net:_29352_ net:_29360_ net:_29367_ net:_29385_ net:_29866_ net:_29868_ net:_29871_ net:_29887_ net:net17552 net:net17603 net:net17638 net:net17691 net:net17983 net:net17984 net:net19338 net:net19356 net:net20112 net:net20113 net:net20918 net:net22186 net:net22813 net:net23382 net:net23383
+	comment: capacity:13 usage:14 congestion:1 (vias)
+	bbox = (572.7000, 407.1000) - (579.6000, 414.0000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_29302_ net:_29305_ net:_29306_ net:_29310_ net:_29311_ net:_29312_ net:_29313_ net:_29314_ net:_29319_ net:_29321_ net:_29322_ net:_29323_ net:_29327_ net:_29331_ net:_29333_ net:_29337_ net:_29338_ net:_29343_ net:_29350_ net:_29360_ net:_29864_ net:_29867_ net:_29869_ net:net16944 net:net17738 net:net19250 net:net20111 net:net20112 net:net20629 net:net20679 net:net21560 net:net22219 net:net22812 net:net22813 net:net22898 net:net23380 net:net23381
+	comment: capacity:14 usage:15 congestion:1 (vias)
+	bbox = (572.7000, 414.0000) - (579.6000, 420.9000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_06010_ net:_29305_ net:_29309_ net:_29310_ net:_29314_ net:_29317_ net:_29327_ net:_29331_ net:_29333_ net:_29338_ net:_29357_ net:_29360_ net:_29367_ net:_29376_ net:_29383_ net:_29892_ net:_29893_ net:net17448 net:net17449 net:net18050 net:net18173 net:net19262 net:net19274 net:net19300 net:net19304 net:net20986 net:net21231 net:net21961 net:net21986 net:net23380 net:net23381 net:net23382 net:net23383
+	comment: capacity:13 usage:13 congestion:1 (vias)
+	bbox = (572.7000, 420.9000) - (579.6000, 427.8000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_29317_ net:_29318_ net:_29321_ net:_29323_ net:_29331_ net:_29345_ net:_29365_ net:_29367_ net:_29370_ net:_29376_ net:_29377_ net:_29386_ net:_29390_ net:_29391_ net:_29745_ net:_29872_ net:net20244 net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[18] net:u_mac_array.gen_row\[6\].gen_col\[5\].u_mac_pe.acc_out[3] net:net16593 net:net17503 net:net17962 net:net18878 net:net19246 net:net19248 net:net19256 net:net19261 net:net19294 net:net19320 net:net20051 net:net20111 net:net20113 net:net21231 net:net22646 net:net22730 net:net22851 net:net23279
+	comment: capacity:15 usage:16 congestion:1 (vias)
+	bbox = (572.7000, 427.8000) - (579.6000, 434.7000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_01138_ net:_01139_ net:_24762_ net:_24775_ net:_24777_ net:_24791_ net:_24792_ net:_25132_ net:_25133_ net:_25134_ net:_25136_ net:_25137_ net:_28843_ net:_28844_ net:_28845_ net:_29391_ net:_29721_ net:_29726_ net:clk net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[15] net:net16742 net:net16744 net:net17539 net:net17982 net:net19013 net:net19247 net:net19729 net:net19730 net:net19944 net:net21424 net:net21770
+	comment: capacity:12 usage:12 congestion:1 (vias)
+	bbox = (572.7000, 462.3000) - (579.6000, 469.2000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_01968_ net:_01974_ net:_01975_ net:_13288_ net:_13289_ net:_28345_ net:_29017_ net:_29292_ net:_29988_ net:clk net:matrix_a\[32\][0] net:matrix_a\[34\][5] net:matrix_a\[35\][5] net:u_mac_array.gen_row\[2\].gen_col\[4\].u_mac_pe.acc_out[17] net:net17739 net:net17740 net:net17958 net:net17959 net:net18275 net:net18861 net:net18867 net:net19283 net:net20020 net:net20049 net:net20050 net:net20141 net:net22144 net:net22649 net:net22800 net:net23079
+	comment: capacity:14 usage:14 congestion:1 (vias)
+	bbox = (579.6000, 351.9000) - (586.5000, 358.8000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_24791_ net:_24802_ net:_24803_ net:_24805_ net:_24807_ net:_24808_ net:_25116_ net:_25117_ net:_25118_ net:_25119_ net:_25120_ net:_25121_ net:_25122_ net:_25123_ net:_25125_ net:_29332_ net:_29357_ net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[15] net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[16] net:u_mac_array.gen_row\[6\].gen_col\[0\].u_mac_pe.acc_out[6] net:net16742 net:net16744 net:net16979 net:net19344 net:net20089 net:net20973 net:net21450 net:net21777 net:net21778 net:net22135 net:net22406 net:net22521 net:net23043
+	comment: capacity:14 usage:14 congestion:1 (vias)
+	bbox = (579.6000, 455.4000) - (586.5000, 462.3000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_02107_ net:_02114_ net:_29301_ net:_29306_ net:_29307_ net:_29354_ net:_29368_ net:_29560_ net:_29677_ net:_29678_ net:clk net:matrix_a\[54\][6] net:matrix_a\[55\][6] net:u_mac_array.gen_row\[6\].gen_col\[2\].u_mac_pe.acc_out[9] net:u_mac_array.gen_row\[6\].gen_col\[3\].u_mac_pe.acc_out[3] net:net18012 net:net18237 net:net18315 net:net18316 net:net18895 net:net18974 net:net19245 net:net19260 net:net19305 net:net19324 net:net20131 net:net20141 net:net20761 net:net23157
+	comment: capacity:10 usage:10 congestion:1 (vias)
+	bbox = (586.5000, 393.3000) - (593.4000, 400.2000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_29302_ net:_29303_ net:_29304_ net:_29306_ net:_29314_ net:_29326_ net:_29331_ net:_29340_ net:_29342_ net:_29345_ net:_29352_ net:_29366_ net:_29384_ net:_29412_ net:_29770_ net:_29887_ net:net17603 net:net17638 net:net17691 net:net17823 net:net17824 net:net19260 net:net19360 net:net19753 net:net20918 net:net22186 net:net23003 net:net23082 net:net23380 net:net23381
+	comment: capacity:13 usage:14 congestion:1 (vias)
+	bbox = (586.5000, 407.1000) - (593.4000, 414.0000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_29302_ net:_29307_ net:_29313_ net:_29315_ net:_29323_ net:_29331_ net:_29337_ net:_29338_ net:_29340_ net:_29341_ net:_29350_ net:_29368_ net:_29379_ net:_29387_ net:_29394_ net:_29745_ net:_29818_ net:_29820_ net:_29904_ net:u_mac_array.gen_row\[3\].gen_col\[0\].u_mac_pe.acc_out[11] net:net16944 net:net17519 net:net17610 net:net19250 net:net19327 net:net19331 net:net19333 net:net19337 net:net19358 net:net19505 net:net19704 net:net20111 net:net20629 net:net20679 net:net21476 net:net21560 net:net22773 net:net23179 net:net23380 net:net23381 net:net23382 net:net23383
+	comment: capacity:14 usage:15 congestion:1 (vias)
+	bbox = (586.5000, 414.0000) - (593.4000, 420.9000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_02078_ net:_06010_ net:_29309_ net:_29318_ net:_29331_ net:_29333_ net:_29334_ net:_29345_ net:_29346_ net:_29350_ net:_29393_ net:net17449 net:net18050 net:net18173 net:net18206 net:net18207 net:net19250 net:net19320 net:net19352 net:net20986 net:net21230 net:net21961 net:net21986 net:net22856 net:net23382
+	comment: capacity:13 usage:13 congestion:1 (vias)
+	bbox = (586.5000, 420.9000) - (593.4000, 427.8000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_02071_ net:_02085_ net:_25130_ net:_25131_ net:_28848_ net:_29301_ net:_29316_ net:_29349_ net:_29390_ net:_29917_ net:clk net:matrix_a\[48\][0] net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[17] net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[18] net:net16525 net:net16526 net:net16542 net:net17505 net:net17963 net:net18090 net:net19248 net:net19320 net:net19324 net:net19505 net:net19886 net:net20113 net:net20288
+	comment: capacity:11 usage:11 congestion:1 (vias)
+	bbox = (586.5000, 434.7000) - (593.4000, 441.6000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_02088_ net:_02110_ net:_02117_ net:_02184_ net:_05990_ net:_05991_ net:_06007_ net:_29306_ net:_29325_ net:_29346_ net:_29558_ net:_29566_ net:clk net:matrix_a\[51\][4] net:matrix_a\[51\][7] net:matrix_a\[54\][6] net:u_mac_array.gen_row\[2\].gen_col\[0\].u_mac_pe.acc_out[12] net:net17693 net:net17694 net:net18193 net:net18597 net:net19288 net:net19324 net:net19434 net:net20112 net:net20744 net:net21865 net:net22050 net:net22873 net:net22881
+	comment: capacity:12 usage:12 congestion:1 (vias)
+	bbox = (593.4000, 386.4000) - (600.3000, 393.3000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_29302_ net:_29303_ net:_29304_ net:_29322_ net:_29326_ net:_29331_ net:_29334_ net:_29340_ net:_29342_ net:_29366_ net:_29384_ net:_29412_ net:_29622_ net:_29770_ net:_29825_ net:_29861_ net:_29885_ net:_29887_ net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[17] net:net17531 net:net17533 net:net17603 net:net17638 net:net17691 net:net17823 net:net17824 net:net19260 net:net19290 net:net19341 net:net19355 net:net19360 net:net19753 net:net20918 net:net22186 net:net23003 net:net23082 net:net23177 net:net23178
+	comment: capacity:13 usage:14 congestion:1 (vias)
+	bbox = (593.4000, 407.1000) - (600.3000, 414.0000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_29326_ net:_29343_ net:_29368_ net:_29379_ net:_29394_ net:_29593_ net:_29800_ net:_29804_ net:_29809_ net:_29812_ net:_29817_ net:_29820_ net:_29824_ net:_29825_ net:_29861_ net:u_mac_array.gen_row\[6\].gen_col\[0\].u_mac_pe.acc_out[3] net:net16944 net:net17599 net:net17603 net:net17604 net:net17610 net:net17627 net:net17661 net:net17748 net:net17749 net:net19290 net:net19341 net:net19352 net:net19704 net:net20111 net:net20629 net:net20679 net:net21560 net:net22730 net:net22752 net:net22933 net:net22939 net:net23075 net:net23155 net:net23378 net:net23379 net:net23382
+	comment: capacity:14 usage:15 congestion:1 (vias)
+	bbox = (600.3000, 414.0000) - (607.2000, 420.9000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_02078_ net:_02092_ net:_06010_ net:_29309_ net:_29334_ net:clk net:matrix_a\[51\][0] net:net16593 net:net17449 net:net17661 net:net17662 net:net17869 net:net18173 net:net18201 net:net18202 net:net19320 net:net19342 net:net19352 net:net20112 net:net20985 net:net20986 net:net21230 net:net21986 net:net22050 net:net22856 net:net23083
+	comment: capacity:11 usage:11 congestion:1 (vias)
+	bbox = (600.3000, 420.9000) - (607.2000, 427.8000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_02078_ net:_02113_ net:_06215_ net:_06217_ net:_29331_ net:_29332_ net:_29342_ net:_29836_ net:_29855_ net:_29858_ net:clk net:matrix_a\[48\][0] net:matrix_a\[49\][0] net:matrix_a\[51\][0] net:net20244 net:net16593 net:net16932 net:net17503 net:net17504 net:net17555 net:net17557 net:net18878 net:net19261 net:net19325 net:net19330 net:net19348 net:net19707 net:net20051 net:net20288 net:net22646 net:net22723 net:net22753 net:net22901 net:net23378 net:net23379
+	comment: capacity:13 usage:14 congestion:1 (vias)
+	bbox = (600.3000, 427.8000) - (607.2000, 434.7000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_02085_ net:_02091_ net:_02112_ net:_06170_ net:_06171_ net:_06173_ net:matrix_a\[50\][0] net:matrix_a\[50\][1] net:matrix_a\[51\][1] net:matrix_a\[51\][2] net:matrix_a\[54\][1] net:net17191 net:net17604 net:net18226 net:net18227 net:net18883 net:net18894 net:net19324 net:net20173 net:net20184 net:net21707 net:net21789 net:net22050 net:net22723 net:net22917 net:net23126
+	comment: capacity:12 usage:12 congestion:1 (vias)
+	bbox = (600.3000, 448.5000) - (607.2000, 455.4000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_29326_ net:_29379_ net:_29384_ net:_29394_ net:_29593_ net:_29800_ net:_29804_ net:_29809_ net:_29824_ net:_29825_ net:net20245 net:net16944 net:net17458 net:net17459 net:net17599 net:net17603 net:net17604 net:net17610 net:net17627 net:net17633 net:net17638 net:net17643 net:net17661 net:net18044 net:net19259 net:net19267 net:net19268 net:net20629 net:net20679 net:net21560 net:net22730 net:net22752 net:net22845 net:net22939 net:net23378 net:net23379 net:net23382
+	comment: capacity:14 usage:14 congestion:1 (vias)
+	bbox = (607.2000, 414.0000) - (614.1000, 420.9000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_02113_ net:_06217_ net:_29316_ net:_29332_ net:_29511_ net:_29836_ net:_29855_ net:_29858_ net:clk net:matrix_a\[49\][0] net:matrix_a\[51\][0] net:matrix_a\[54\][0] net:net20244 net:net16593 net:net16932 net:net16948 net:net17503 net:net17555 net:net17557 net:net17580 net:net18083 net:net18090 net:net18091 net:net18315 net:net18878 net:net18894 net:net19261 net:net19325 net:net19330 net:net19353 net:net20051 net:net20288 net:net22646 net:net22723 net:net22881 net:net23083 net:net23378 net:net23379
+	comment: capacity:13 usage:14 congestion:1 (vias)
+	bbox = (607.2000, 427.8000) - (614.1000, 434.7000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_02095_ net:_06929_ net:_29384_ net:_29404_ net:_29414_ net:_29423_ net:_29424_ net:_29622_ net:_29770_ net:clk net:matrix_a\[52\][4] net:net20248 net:u_mac_array.gen_row\[6\].gen_col\[6\].u_mac_pe.acc_out[4] net:u_mac_array.gen_row\[6\].gen_col\[6\].u_mac_pe.acc_out[6] net:u_mac_array.gen_row\[6\].gen_col\[7\].u_mac_pe.acc_out[6] net:net16584 net:net16721 net:net17638 net:net17716 net:net17717 net:net17801 net:net17802 net:net17824 net:net17957 net:net18226 net:net19291 net:net19350 net:net19889 net:net20266 net:net20918 net:net21003 net:net21865 net:net22247 net:net22248 net:net22800 net:net22845 net:net22873 net:net23003 net:net23187
+	comment: capacity:13 usage:14 congestion:1 (vias)
+	bbox = (614.1000, 407.1000) - (621.0000, 414.0000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_06930_ net:_06931_ net:_29379_ net:_29384_ net:_29394_ net:_29424_ net:_29800_ net:_29809_ net:clk net:net20245 net:net16944 net:net17458 net:net17459 net:net17599 net:net17610 net:net17633 net:net17638 net:net17643 net:net18043 net:net18044 net:net19248 net:net19259 net:net19267 net:net19268 net:net19889 net:net20629 net:net20679 net:net21560 net:net22730 net:net22838 net:net22845 net:net22848 net:net22939 net:net23020 net:net23036 net:net23316 net:net23382
+	comment: capacity:14 usage:14 congestion:1 (vias)
+	bbox = (614.1000, 414.0000) - (621.0000, 420.9000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_02106_ net:_02180_ net:_06010_ net:_29309_ net:clk net:matrix_a\[54\][0] net:matrix_a\[55\][7] net:net16584 net:net17449 net:net17868 net:net17869 net:net18173 net:net18174 net:net19305 net:net19320 net:net20397 net:net20985 net:net21230 net:net21986 net:net22240 net:net22241 net:net22781 net:net22805 net:net22856
+	comment: capacity:11 usage:11 congestion:1 (vias)
+	bbox = (614.1000, 420.9000) - (621.0000, 427.8000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_02099_ net:_02113_ net:_02120_ net:_29316_ net:_29332_ net:_29511_ net:clk net:matrix_a\[54\][0] net:matrix_a\[55\][0] net:net20244 net:net16932 net:net16948 net:net17165 net:net17555 net:net17580 net:net18083 net:net18090 net:net18091 net:net18314 net:net18315 net:net18894 net:net19261 net:net19325 net:net19353 net:net20051 net:net20288 net:net22646 net:net22881 net:net23083 net:net23378 net:net23379
+	comment: capacity:15 usage:15 congestion:1 (vias)
+	bbox = (614.1000, 427.8000) - (621.0000, 434.7000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_02097_ net:_06174_ net:clk net:matrix_a\[49\][2] net:matrix_a\[50\][2] net:matrix_a\[51\][1] net:matrix_a\[51\][2] net:matrix_a\[52\][1] net:matrix_a\[53\][1] net:net17191 net:net17604 net:net17643 net:net17644 net:net18226 net:net20023 net:net20051 net:net20184 net:net21707 net:net21789 net:net21865 net:net22037 net:net22723 net:net22881 net:net22917 net:net23126
+	comment: capacity:10 usage:10 congestion:1 (vias)
+	bbox = (614.1000, 448.5000) - (621.0000, 455.4000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:_06818_ net:_06822_ net:_06823_ net:_06824_ net:_06825_ net:_06831_ net:_06841_ net:_06842_ net:_06846_ net:_06859_ net:_06864_ net:_06866_ net:_06867_ net:_06868_ net:_06869_ net:_06926_ net:_29336_ net:u_mac_array.gen_row\[6\].gen_col\[7\].u_mac_pe.acc_out[4] net:net17361 net:net17371 net:net17438 net:net18551 net:net18558 net:net19323 net:net19436 net:net19890 net:net21560 net:net22199 net:net22912
+	comment: capacity:14 usage:14 congestion:1 (vias)
+	bbox = (641.7000, 400.2000) - (648.6000, 407.1000) on Layer met1
+violation type: Horizontal congestion
+	srcs: net:u_mac_array.gen_row\[2\].gen_col\[4\].u_mac_pe.acc_out[7] net:u_mac_array.gen_row\[2\].gen_col\[5\].u_mac_pe.acc_out[14] net:net17288 net:net17835 net:net18362 net:net19153 net:net19375 net:net19922 net:net20430 net:net21068 net:net21698 net:net21888 net:net22899 net:net23188
+	comment: capacity:8 usage:9 congestion:1 (vias)
+	bbox = (476.1000, 476.1000) - (483.0000, 483.0000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_23619_ net:u_mac_array.gen_row\[2\].gen_col\[5\].u_mac_pe.acc_out[16] net:u_mac_array.gen_row\[2\].gen_col\[7\].u_mac_pe.acc_out[12] net:u_mac_array.gen_row\[2\].gen_col\[7\].u_mac_pe.acc_out[16] net:net16600 net:net19153 net:net20938 net:net21053 net:net21702 net:net21814 net:net22538
+	comment: capacity:8 usage:8 congestion:1 (vias)
+	bbox = (476.1000, 483.0000) - (483.0000, 489.9000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_25079_ net:_29353_ net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[11] net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[5] net:net18037 net:net18345 net:net18917 net:net19519 net:net19855 net:net21002 net:net21563 net:net21987 net:net22312 net:net22722
+	comment: capacity:9 usage:9 congestion:1 (wires + vias)
+	bbox = (483.0000, 420.9000) - (489.9000, 427.8000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_24989_ net:_25019_ net:_25151_ net:_25156_ net:_29320_ net:_29848_ net:_29860_ net:clk net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[9] net:net17670 net:net19195 net:net20605 net:net21052 net:net22722
+	comment: capacity:8 usage:9 congestion:1 (vias)
+	bbox = (489.9000, 434.7000) - (496.8000, 441.6000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_23952_ net:_23956_ net:_23957_ net:_29890_ net:net17110 net:net18355 net:net18358 net:net18364 net:net19383 net:net20620 net:net20799 net:net22041
+	comment: capacity:8 usage:9 congestion:1 (wires + vias)
+	bbox = (503.7000, 379.5000) - (510.6000, 386.4000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_23952_ net:u_mac_array.gen_row\[2\].gen_col\[2\].u_mac_pe.acc_out[16] net:net17153 net:net17598 net:net17890 net:net17891 net:net18891 net:net19288 net:net20799 net:net20806 net:net21035 net:net21054 net:net21267 net:net21893 net:net22992 net:net22993
+	comment: capacity:8 usage:9 congestion:1 (wires + vias)
+	bbox = (503.7000, 386.4000) - (510.6000, 393.3000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_25459_ net:_25510_ net:_25532_ net:u_mac_array.gen_row\[5\].gen_col\[1\].u_mac_pe.acc_out[2] net:net17406 net:net18334 net:net19263 net:net19376 net:net19886 net:net20164 net:net21701 net:net21702 net:net22166 net:net22200 net:net22353 net:net22517
+	comment: capacity:9 usage:10 congestion:1 (vias)
+	bbox = (503.7000, 393.3000) - (510.6000, 400.2000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_25614_ net:_29380_ net:_29733_ net:_29752_ net:_29866_ net:_29958_ net:_29966_ net:u_mac_array.gen_row\[2\].gen_col\[0\].u_mac_pe.acc_out[5] net:u_mac_array.gen_row\[2\].gen_col\[4\].u_mac_pe.acc_out[13] net:net17532 net:net17845 net:net18928 net:net20806 net:net21003
+	comment: capacity:8 usage:9 congestion:1 (wires + vias)
+	bbox = (503.7000, 407.1000) - (510.6000, 414.0000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_29389_ net:_29999_ net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[11] net:net17762 net:net18345 net:net18645 net:net18917 net:net19251 net:net19573 net:net19856 net:net21305 net:net21563 net:net21987 net:net22321
+	comment: capacity:8 usage:9 congestion:1 (vias)
+	bbox = (503.7000, 420.9000) - (510.6000, 427.8000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_25155_ net:_29858_ net:_29908_ net:net16585 net:net16593 net:net17493 net:net18334 net:net18628 net:net18920 net:net19279 net:net20821 net:net22220 net:net23066 net:net23081
+	comment: capacity:8 usage:8 congestion:1 (vias)
+	bbox = (503.7000, 427.8000) - (510.6000, 434.7000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_25439_ net:_25614_ net:_29380_ net:_29733_ net:_29752_ net:_29822_ net:_29866_ net:_29966_ net:u_mac_array.gen_row\[2\].gen_col\[0\].u_mac_pe.acc_out[5] net:net17532 net:net18928 net:net19295 net:net19318 net:net20806 net:net21003
+	comment: capacity:8 usage:9 congestion:1 (vias)
+	bbox = (510.6000, 407.1000) - (517.5000, 414.0000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_23928_ net:_29788_ net:net17110 net:net18004 net:net18880 net:net18885 net:net20510 net:net20806 net:net21516 net:net21675 net:net22050
+	comment: capacity:8 usage:8 congestion:1 (wires + vias)
+	bbox = (517.5000, 372.6000) - (524.4000, 379.5000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_25441_ net:_25459_ net:_25489_ net:_25491_ net:_25514_ net:_29967_ net:net16714 net:net17453 net:net18974 net:net19255 net:net19302 net:net19701 net:net22601 net:net23074
+	comment: capacity:8 usage:8 congestion:1 (vias)
+	bbox = (517.5000, 400.2000) - (524.4000, 407.1000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_25439_ net:_29733_ net:_29752_ net:_29822_ net:_29866_ net:_29966_ net:u_mac_array.gen_row\[2\].gen_col\[0\].u_mac_pe.acc_out[5] net:net17532 net:net17889 net:net18928 net:net19295 net:net19318 net:net21003 net:net21334
+	comment: capacity:8 usage:8 congestion:1 (vias)
+	bbox = (517.5000, 407.1000) - (524.4000, 414.0000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_25406_ net:_25469_ net:_29337_ net:_29353_ net:_29372_ net:_29389_ net:_29822_ net:net17550 net:net19311 net:net19318 net:net19319 net:net20887 net:net22294 net:net22740 net:net22898
+	comment: capacity:8 usage:8 congestion:1 (vias)
+	bbox = (517.5000, 414.0000) - (524.4000, 420.9000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_25392_ net:_25406_ net:_25434_ net:_25435_ net:_29858_ net:_29908_ net:net16585 net:net16593 net:net18920 net:net19255 net:net19279 net:net19541 net:net22202 net:net23066 net:net23081
+	comment: capacity:8 usage:8 congestion:1 (vias)
+	bbox = (517.5000, 427.8000) - (524.4000, 434.7000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_25434_ net:_25438_ net:_25450_ net:_29858_ net:_29908_ net:net16585 net:net17862 net:net18920 net:net19279 net:net19538 net:net20288 net:net23066 net:net23081
+	comment: capacity:8 usage:8 congestion:1 (vias)
+	bbox = (531.3000, 427.8000) - (538.2000, 434.7000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_24733_ net:_24822_ net:_25448_ net:_29320_ net:clk net:net16543 net:net18150 net:net19295 net:net19886 net:net19887 net:net21052 net:net21607 net:net21696 net:net21997 net:net22326 net:net22722
+	comment: capacity:7 usage:8 congestion:1 (vias)
+	bbox = (531.3000, 434.7000) - (538.2000, 441.6000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_25476_ net:_25504_ net:_29337_ net:_29353_ net:_29356_ net:_29369_ net:_29372_ net:_29692_ net:_29818_ net:net17823 net:net18981 net:net19600 net:net22283 net:net22740 net:net22898
+	comment: capacity:9 usage:10 congestion:1 (wires + vias)
+	bbox = (538.2000, 414.0000) - (545.1000, 420.9000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_25504_ net:_29315_ net:_29337_ net:_29353_ net:_29356_ net:_29369_ net:_29372_ net:_29692_ net:_29818_ net:net17744 net:net17823 net:net18981 net:net19600 net:net22283 net:net22898
+	comment: capacity:8 usage:9 congestion:1 (vias)
+	bbox = (545.1000, 414.0000) - (552.0000, 420.9000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_01141_ net:_29320_ net:_29508_ net:clk net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[12] net:net16543 net:net18150 net:net19295 net:net20297 net:net21997 net:net22218 net:net22326
+	comment: capacity:8 usage:8 congestion:1 (vias)
+	bbox = (545.1000, 434.7000) - (552.0000, 441.6000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_29389_ net:_29664_ net:_29869_ net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[18] net:net16524 net:net17457 net:net17527 net:net18011 net:net20051 net:net20131 net:net22241 net:net22601 net:net22800 net:net23074 net:net23080 net:net23144
+	comment: capacity:7 usage:7 congestion:1 (vias)
+	bbox = (558.9000, 400.2000) - (565.8000, 407.1000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_29328_ net:_29360_ net:_29385_ net:_29733_ net:_29752_ net:_29866_ net:_29868_ net:net17531 net:net17806 net:net17807 net:net18928 net:net19257 net:net19258 net:net21003
+	comment: capacity:5 usage:6 congestion:1 (vias)
+	bbox = (558.9000, 407.1000) - (565.8000, 414.0000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_29320_ net:_29508_ net:net18150 net:net18969 net:net19887 net:net20288 net:net20297 net:net21997 net:net22326 net:net22427 net:net22451 net:net22521
+	comment: capacity:5 usage:6 congestion:2 (wires + vias)
+	bbox = (558.9000, 434.7000) - (565.8000, 441.6000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_24747_ net:_24754_ net:_24762_ net:_24782_ net:net17191 net:net17888 net:net20089 net:net21778 net:net21847 net:net22098 net:net22124 net:net22521
+	comment: capacity:6 usage:6 congestion:1 (vias)
+	bbox = (558.9000, 455.4000) - (565.8000, 462.3000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_29318_ net:_29768_ net:clk net:net19322 net:net19352 net:net20141 net:net20509 net:net21516 net:net22473 net:net23189
+	comment: capacity:6 usage:6 congestion:1 (vias)
+	bbox = (572.7000, 365.7000) - (579.6000, 372.6000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_05989_ net:_05998_ net:_29348_ net:clk net:u_mac_array.gen_row\[6\].gen_col\[1\].u_mac_pe.acc_out[3] net:net18297 net:net19288 net:net19322 net:net20021 net:net20112 net:net20122 net:net21054 net:net22037 net:net22248 net:net23013
+	comment: capacity:7 usage:8 congestion:1 (vias)
+	bbox = (572.7000, 386.4000) - (579.6000, 393.3000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_02114_ net:_29312_ net:_29358_ net:net17705 net:net17716 net:net18880 net:net18895 net:net19264 net:net19289 net:net19301 net:net20131 net:net22037 net:net22779 net:net23041
+	comment: capacity:6 usage:7 congestion:1 (vias)
+	bbox = (572.7000, 393.3000) - (579.6000, 400.2000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_29302_ net:_29315_ net:_29331_ net:_29336_ net:_29337_ net:_29389_ net:_29592_ net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[18] net:net16524 net:net17527 net:net18011 net:net18878 net:net19301 net:net19338 net:net22601 net:net22800 net:net23074
+	comment: capacity:7 usage:8 congestion:1 (vias)
+	bbox = (572.7000, 400.2000) - (579.6000, 407.1000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_29302_ net:_29315_ net:_29322_ net:_29328_ net:_29338_ net:_29360_ net:_29385_ net:_29864_ net:_29866_ net:_29868_ net:net17531 net:net19258 net:net19356 net:net20112 net:net21003 net:net22813 net:net23382
+	comment: capacity:7 usage:8 congestion:1 (vias)
+	bbox = (572.7000, 407.1000) - (579.6000, 414.0000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_29318_ net:_29357_ net:_29383_ net:_29893_ net:_29999_ net:net16642 net:net17627 net:net19261 net:net20112 net:net20113 net:net23380 net:net23381 net:net23383
+	comment: capacity:5 usage:6 congestion:1 (vias)
+	bbox = (572.7000, 420.9000) - (579.6000, 427.8000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_29309_ net:_29323_ net:_29377_ net:_29858_ net:_29904_ net:u_mac_array.gen_row\[6\].gen_col\[5\].u_mac_pe.acc_out[3] net:net17505 net:net17580 net:net18878 net:net19246 net:net19256 net:net19267 net:net19320 net:net20113 net:net22730 net:net23279
+	comment: capacity:7 usage:8 congestion:1 (vias)
+	bbox = (572.7000, 427.8000) - (579.6000, 434.7000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_02348_ net:_29331_ net:_29332_ net:_29391_ net:_29508_ net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[18] net:net18969 net:net19320 net:net19354 net:net20288 net:net20297 net:net21997 net:net22326 net:net22730
+	comment: capacity:7 usage:8 congestion:1 (vias)
+	bbox = (572.7000, 434.7000) - (579.6000, 441.6000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_29370_ net:_29926_ net:_29931_ net:net20218 net:net19287 net:net19907 net:net20113 net:net20981 net:net22730 net:net23121 net:net23187
+	comment: capacity:7 usage:7 congestion:1 (vias)
+	bbox = (572.7000, 441.6000) - (579.6000, 448.5000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_24798_ net:_25125_ net:_28839_ net:_29006_ net:net16979 net:net19296 net:net20246 net:net20996 net:net22106 net:net22198 net:net22337 net:net22516
+	comment: capacity:6 usage:6 congestion:1 (vias)
+	bbox = (572.7000, 448.5000) - (579.6000, 455.4000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_01961_ net:_29411_ net:clk net:net17109 net:net19244 net:net19348 net:net19997 net:net20021 net:net20343 net:net22143 net:net22752
+	comment: capacity:6 usage:6 congestion:1 (vias)
+	bbox = (586.5000, 358.8000) - (593.4000, 365.7000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_05986_ net:_05991_ net:clk net:matrix_a\[50\][7] net:u_mac_array.gen_row\[2\].gen_col\[0\].u_mac_pe.acc_out[16] net:net18238 net:net18884 net:net18890 net:net20122 net:net21039 net:net22050 net:net22248 net:net22902
+	comment: capacity:6 usage:6 congestion:1 (vias)
+	bbox = (586.5000, 379.5000) - (593.4000, 386.4000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_05991_ net:_05998_ net:_06000_ net:_29346_ net:clk net:matrix_a\[51\][7] net:u_mac_array.gen_row\[6\].gen_col\[1\].u_mac_pe.acc_out[3] net:net17165 net:net19288 net:net20112 net:net20122 net:net21054 net:net23013
+	comment: capacity:6 usage:7 congestion:1 (vias)
+	bbox = (586.5000, 386.4000) - (593.4000, 393.3000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_29302_ net:_29306_ net:_29325_ net:_29331_ net:_29336_ net:_29358_ net:_29655_ net:_29883_ net:_29893_ net:_29896_ net:u_mac_array.gen_row\[6\].gen_col\[6\].u_mac_pe.acc_out[10] net:net16524 net:net17527 net:net17662 net:net19313 net:net22601 net:net22800 net:net23074
+	comment: capacity:7 usage:8 congestion:1 (vias)
+	bbox = (586.5000, 400.2000) - (593.4000, 407.1000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_29306_ net:_29343_ net:_29344_ net:_29387_ net:_29818_ net:u_mac_array.gen_row\[3\].gen_col\[0\].u_mac_pe.acc_out[11] net:net17519 net:net17748 net:net17823 net:net19331 net:net19333 net:net22848 net:net23381 net:net23383
+	comment: capacity:7 usage:8 congestion:1 (vias)
+	bbox = (586.5000, 414.0000) - (593.4000, 420.9000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_29318_ net:_29334_ net:_29346_ net:_29893_ net:_29999_ net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[17] net:net16642 net:net17627 net:net17662 net:net18206 net:net18207 net:net19320 net:net20112 net:net23380
+	comment: capacity:7 usage:8 congestion:1 (vias)
+	bbox = (586.5000, 420.9000) - (593.4000, 427.8000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:clk net:u_mac_array.gen_row\[6\].gen_col\[7\].u_mac_pe.acc_out[10] net:net17165 net:net19290 net:net20498 net:net20806 net:net21675 net:net22037 net:net22818
+	comment: capacity:6 usage:6 congestion:1 (vias)
+	bbox = (600.3000, 372.6000) - (607.2000, 379.5000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_29340_ net:_29677_ net:u_mac_array.gen_row\[3\].gen_col\[0\].u_mac_pe.acc_out[18] net:net17557 net:net17716 net:net19324 net:net21476 net:net21960 net:net22029 net:net22779 net:net23041
+	comment: capacity:6 usage:6 congestion:1 (vias)
+	bbox = (600.3000, 393.3000) - (607.2000, 400.2000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_29334_ net:_29999_ net:matrix_a\[51\][0] net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[17] net:net16642 net:net17414 net:net17627 net:net17662 net:net17749 net:net19342 net:net20112 net:net22050 net:net23380
+	comment: capacity:5 usage:6 congestion:1 (vias)
+	bbox = (600.3000, 420.9000) - (607.2000, 427.8000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_29370_ net:_29926_ net:clk net:matrix_a\[50\][0] net:net20218 net:net18878 net:net20051 net:net20184 net:net20981 net:net22037 net:net23121 net:net23187
+	comment: capacity:7 usage:7 congestion:1 (vias)
+	bbox = (600.3000, 441.6000) - (607.2000, 448.5000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_02116_ net:_06930_ net:_29358_ net:clk net:matrix_a\[55\][4] net:u_mac_array.gen_row\[6\].gen_col\[6\].u_mac_pe.acc_out[10] net:net16524 net:net17165 net:net18135 net:net19291 net:net22600 net:net22873
+	comment: capacity:7 usage:8 congestion:1 (vias)
+	bbox = (614.1000, 400.2000) - (621.0000, 407.1000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_29999_ net:clk net:net16642 net:net17414 net:net17458 net:net17749 net:net20266 net:net20397 net:net22240 net:net22241 net:net23379 net:net23380
+	comment: capacity:7 usage:7 congestion:1 (vias)
+	bbox = (614.1000, 420.9000) - (621.0000, 427.8000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_02106_ net:_06218_ net:_29316_ net:_29917_ net:clk net:matrix_a\[49\][1] net:matrix_a\[53\][0] net:u_mac_array.gen_row\[6\].gen_col\[2\].u_mac_pe.acc_out[4] net:net20297 net:net21997 net:net22326 net:net22730 net:net23083
+	comment: capacity:5 usage:5 congestion:1 (vias)
+	bbox = (614.1000, 434.7000) - (621.0000, 441.6000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_02099_ net:_29370_ net:_29926_ net:clk net:matrix_a\[49\][1] net:net20218 net:net16614 net:net17801 net:net20051 net:net20981 net:net20995 net:net20996 net:net22037 net:net23083 net:net23121 net:net23187
+	comment: capacity:7 usage:8 congestion:1 (vias)
+	bbox = (614.1000, 441.6000) - (621.0000, 448.5000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_06826_ net:_06869_ net:_29677_ net:net17695 net:net19324 net:net19890 net:net21230 net:net21960 net:net22779 net:net23041
+	comment: capacity:8 usage:8 congestion:1 (vias)
+	bbox = (641.7000, 393.3000) - (648.6000, 400.2000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_06866_ net:_29358_ net:u_mac_array.gen_row\[6\].gen_col\[6\].u_mac_pe.acc_out[10] net:net16524 net:net18135 net:net19291 net:net19439 net:net19890 net:net21932 net:net22582
+	comment: capacity:7 usage:7 congestion:1 (vias)
+	bbox = (641.7000, 400.2000) - (648.6000, 407.1000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_06814_ net:_06867_ net:_29864_ net:u_mac_array.gen_row\[4\].gen_col\[5\].u_mac_pe.acc_out[1] net:u_mac_array.gen_row\[6\].gen_col\[6\].u_mac_pe.acc_out[4] net:net18220 net:net19258 net:net19292 net:net19435 net:net21321 net:net22301 net:net22302
+	comment: capacity:5 usage:5 congestion:1 (vias)
+	bbox = (641.7000, 407.1000) - (648.6000, 414.0000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_06855_ net:net16641 net:net16642 net:net17749 net:net18191 net:net18565 net:net20397 net:net20904 net:net21230 net:net22761 net:net23247 net:net23302 net:net23380
+	comment: capacity:7 usage:8 congestion:1 (vias)
+	bbox = (641.7000, 420.9000) - (648.6000, 427.8000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_06219_ net:_06932_ net:net20245 net:u_mac_array.gen_row\[6\].gen_col\[5\].u_mac_pe.acc_out[3] net:u_mac_array.gen_row\[6\].gen_col\[7\].u_mac_pe.acc_out[3] net:net17504 net:net17518 net:net17750 net:net18220 net:net18221 net:net18550 net:net18559 net:net19325 net:net19890 net:net20980
+	comment: capacity:7 usage:8 congestion:1 (vias)
+	bbox = (641.7000, 427.8000) - (648.6000, 434.7000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_06932_ net:_29370_ net:_29926_ net:clk net:net20218 net:net17556 net:net18567 net:net20981 net:net20995 net:net21477 net:net23083
+	comment: capacity:8 usage:8 congestion:1 (vias)
+	bbox = (641.7000, 441.6000) - (648.6000, 448.5000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:net23095
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (165.6000, 414.0000) - (172.5000, 420.9000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net23095
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (172.5000, 414.0000) - (179.4000, 420.9000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net21643
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (193.2000, 303.6000) - (200.1000, 310.5000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net21679
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (207.0000, 338.1000) - (213.9000, 345.0000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net20694
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (213.9000, 172.5000) - (220.8000, 179.4000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net21269
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (213.9000, 282.9000) - (220.8000, 289.8000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net21259
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (234.6000, 255.3000) - (241.5000, 262.2000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net20849
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (241.5000, 276.0000) - (248.4000, 282.9000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net22456
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (241.5000, 593.4000) - (248.4000, 600.3000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net22616
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (269.1000, 282.9000) - (276.0000, 289.8000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net19506
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (289.8000, 565.8000) - (296.7000, 572.7000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net19506
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (296.7000, 565.8000) - (303.6000, 572.7000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net22633
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (310.5000, 386.4000) - (317.4000, 393.3000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net22633
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (317.4000, 386.4000) - (324.3000, 393.3000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net18611
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (324.3000, 358.8000) - (331.2000, 365.7000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net18611
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (331.2000, 358.8000) - (338.1000, 365.7000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net21379
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (338.1000, 593.4000) - (345.0000, 600.3000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net22782
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (351.9000, 269.1000) - (358.8000, 276.0000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net22587
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (358.8000, 483.0000) - (365.7000, 489.9000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net21870
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (365.7000, 310.5000) - (372.6000, 317.4000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net22587
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (365.7000, 483.0000) - (372.6000, 489.9000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net21027 net:net21030
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (372.6000, 455.4000) - (379.5000, 462.3000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net21027 net:net21030
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (379.5000, 455.4000) - (386.4000, 462.3000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net20976 net:net22003
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (379.5000, 676.2000) - (386.4000, 683.1000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net22176
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (379.5000, 683.1000) - (386.4000, 690.0000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net22783
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (386.4000, 276.0000) - (393.3000, 282.9000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net20234
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (407.1000, 745.2000) - (414.0000, 752.1000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net19503
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (407.1000, 752.1000) - (414.0000, 759.0000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net21565
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (420.9000, 255.3000) - (427.8000, 262.2000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net22635
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (427.8000, 483.0000) - (434.7000, 489.9000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net20879
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (434.7000, 124.2000) - (441.6000, 131.1000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net22793
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (434.7000, 414.0000) - (441.6000, 420.9000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net22635
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (434.7000, 483.0000) - (441.6000, 489.9000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net22162
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (434.7000, 627.9000) - (441.6000, 634.8000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net22793
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (441.6000, 414.0000) - (448.5000, 420.9000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net21839
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (448.5000, 338.1000) - (455.4000, 345.0000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net18617
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (448.5000, 579.6000) - (455.4000, 586.5000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net18617
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (455.4000, 579.6000) - (462.3000, 586.5000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net20591
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (469.2000, 448.5000) - (476.1000, 455.4000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net16951
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (476.1000, 345.0000) - (483.0000, 351.9000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:_24989_ net:clk net:net19855
+	comment: capacity:2 usage:2 congestion:1 (vias)
+	bbox = (483.0000, 434.7000) - (489.9000, 441.6000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net20862
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (489.9000, 690.0000) - (496.8000, 696.9000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:u_mac_array.gen_row\[2\].gen_col\[2\].u_mac_pe.acc_out[14] net:net19376
+	comment: capacity:2 usage:2 congestion:1 (wires + vias)
+	bbox = (503.7000, 393.3000) - (510.6000, 400.2000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:u_mac_array.gen_row\[2\].gen_col\[2\].u_mac_pe.acc_out[14] net:net19376
+	comment: capacity:2 usage:2 congestion:1 (wires)
+	bbox = (510.6000, 393.3000) - (517.5000, 400.2000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:_29733_ net:net21865
+	comment: capacity:1 usage:1 congestion:1 (vias)
+	bbox = (510.6000, 407.1000) - (517.5000, 414.0000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:u_mac_array.gen_row\[2\].gen_col\[2\].u_mac_pe.acc_out[14] net:net19376
+	comment: capacity:2 usage:2 congestion:1 (wires + vias)
+	bbox = (517.5000, 393.3000) - (524.4000, 400.2000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:_29322_ net:net21865
+	comment: capacity:2 usage:2 congestion:1 (wires + vias)
+	bbox = (545.1000, 407.1000) - (552.0000, 414.0000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:_02094_ net:net17693 net:net22037
+	comment: capacity:2 usage:2 congestion:1 (vias)
+	bbox = (565.8000, 379.5000) - (572.7000, 386.4000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net17458 net:net21986
+	comment: capacity:0 usage:1 congestion:2 (wires + vias)
+	bbox = (565.8000, 420.9000) - (572.7000, 427.8000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:_29312_ net:_29664_
+	comment: capacity:2 usage:2 congestion:1 (wires + vias)
+	bbox = (572.7000, 393.3000) - (579.6000, 400.2000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:_29331_ net:_29377_
+	comment: capacity:2 usage:3 congestion:1 (wires + vias)
+	bbox = (572.7000, 434.7000) - (579.6000, 441.6000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:_29664_ net:net19260
+	comment: capacity:2 usage:2 congestion:1 (wires + vias)
+	bbox = (586.5000, 393.3000) - (593.4000, 400.2000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net21960
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (586.5000, 400.2000) - (593.4000, 407.1000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net19527
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (586.5000, 579.6000) - (593.4000, 586.5000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net17210
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (586.5000, 669.3000) - (593.4000, 676.2000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net22763
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (593.4000, 255.3000) - (600.3000, 262.2000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net21960
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (593.4000, 400.2000) - (600.3000, 407.1000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net19527
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (593.4000, 579.6000) - (600.3000, 586.5000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net20995
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (607.2000, 441.6000) - (614.1000, 448.5000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:u_mac_array.gen_row\[6\].gen_col\[6\].u_mac_pe.acc_out[3] net:u_mac_array.gen_row\[6\].gen_col\[7\].u_mac_pe.acc_out[6]
+	comment: capacity:2 usage:2 congestion:1 (wires + vias)
+	bbox = (614.1000, 407.1000) - (621.0000, 414.0000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net17458 net:net20266 net:net23379
+	comment: capacity:2 usage:2 congestion:1 (vias)
+	bbox = (614.1000, 420.9000) - (621.0000, 427.8000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:_02106_ net:net20241
+	comment: capacity:2 usage:2 congestion:1 (wires + vias)
+	bbox = (614.1000, 434.7000) - (621.0000, 441.6000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net20995
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (614.1000, 441.6000) - (621.0000, 448.5000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net22300
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (641.7000, 296.7000) - (648.6000, 303.6000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net21761
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (648.6000, 255.3000) - (655.5000, 262.2000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net20855
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (662.4000, 510.6000) - (669.3000, 517.5000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net20855
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (669.3000, 510.6000) - (676.2000, 517.5000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net20798
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (696.9000, 572.7000) - (703.8000, 579.6000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net20519
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (703.8000, 241.5000) - (710.7000, 248.4000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net20994
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (710.7000, 358.8000) - (717.6000, 365.7000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net20994
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (717.6000, 358.8000) - (724.5000, 365.7000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net20589 net:net20656
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (724.5000, 193.2000) - (731.4000, 200.1000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net20736
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (724.5000, 441.6000) - (731.4000, 448.5000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net20736
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (731.4000, 441.6000) - (738.3000, 448.5000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net20685
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (731.4000, 538.2000) - (738.3000, 545.1000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net20685
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (738.3000, 538.2000) - (745.2000, 545.1000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net20713
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (738.3000, 676.2000) - (745.2000, 683.1000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net22072
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (759.0000, 386.4000) - (765.9000, 393.3000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net22072
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (765.9000, 386.4000) - (772.8000, 393.3000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net20255
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (807.3000, 414.0000) - (814.2000, 420.9000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net21263
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (807.3000, 427.8000) - (814.2000, 434.7000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net20255
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (814.2000, 414.0000) - (821.1000, 420.9000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net21263
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (814.2000, 427.8000) - (821.1000, 434.7000) on Layer met5
+violation type: Vertical congestion
+	srcs: net:_01170_ net:_23845_ net:_23987_ net:_23988_ net:_25623_ net:_25624_ net:_29594_ net:net16568 net:net17452 net:net17772 net:net17915 net:net18369 net:net18880 net:net19348 net:net19854 net:net20641 net:net20919 net:net21271 net:net21674 net:net21675 net:net21701 net:net22740 net:net22997
+	comment: capacity:9 usage:9 congestion:1 (vias)
+	bbox = (483.0000, 379.5000) - (489.9000, 386.4000) on Layer met2
+violation type: Vertical congestion
+	srcs: net:_23957_ net:_23990_ net:_25507_ net:_29228_ net:_29782_ net:_29908_ net:u_mac_array.gen_row\[2\].gen_col\[0\].u_mac_pe.acc_out[3] net:net17479 net:net17588 net:net17641 net:net19264 net:net21305 net:net22037 net:net22038 net:net22799 net:net22923 net:net23329
+	comment: capacity:13 usage:13 congestion:1 (vias)
+	bbox = (496.8000, 379.5000) - (503.7000, 386.4000) on Layer met2
+violation type: Vertical congestion
+	srcs: net:_25150_ net:_29625_ net:_29908_ net:clk net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[11] net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[7] net:u_mac_array.gen_row\[2\].gen_col\[7\].u_mac_pe.acc_out[6] net:net16568 net:net16585 net:net17470 net:net17670 net:net17690 net:net19309 net:net19311 net:net19519 net:net19855 net:net19856 net:net21001 net:net21305 net:net22740 net:net22799 net:net22822 net:net22923
+	comment: capacity:12 usage:12 congestion:1 (vias)
+	bbox = (496.8000, 414.0000) - (503.7000, 420.9000) on Layer met2
+violation type: Vertical congestion
+	srcs: net:_25155_ net:_25156_ net:_25613_ net:_29975_ net:_29994_ net:clk net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[11] net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[9] net:u_mac_array.gen_row\[2\].gen_col\[4\].u_mac_pe.acc_out[13] net:net17770 net:net19856 net:net19887 net:net19907 net:net20605 net:net20661 net:net20821 net:net21997 net:net22822 net:net22858 net:net22948
+	comment: capacity:13 usage:14 congestion:1 (vias)
+	bbox = (503.7000, 427.8000) - (510.6000, 434.7000) on Layer met2
+violation type: Vertical congestion
+	srcs: net:_23868_ net:_23960_ net:_23961_ net:_23965_ net:_23967_ net:_23970_ net:_23973_ net:_23975_ net:_23999_ net:_24008_ net:_24248_ net:u_mac_array.gen_row\[2\].gen_col\[3\].u_mac_pe.acc_out[12] net:net19288 net:net19581 net:net19886 net:net20242 net:net20419 net:net20820 net:net21043 net:net21305 net:net22886 net:net23291
+	comment: capacity:12 usage:12 congestion:1 (vias)
+	bbox = (510.6000, 358.8000) - (517.5000, 365.7000) on Layer met2
+violation type: Vertical congestion
+	srcs: net:_23842_ net:_23868_ net:_23952_ net:_23956_ net:_23960_ net:_23965_ net:_23967_ net:_23999_ net:net17598 net:net18355 net:net18365 net:net18637 net:net19383 net:net19581 net:net20419 net:net20806 net:net20820 net:net20899 net:net21043 net:net21313 net:net22041 net:net22886 net:net23291
+	comment: capacity:12 usage:12 congestion:1 (wires + vias)
+	bbox = (510.6000, 372.6000) - (517.5000, 379.5000) on Layer met2
+violation type: Vertical congestion
+	srcs: net:_25439_ net:_25441_ net:_25442_ net:_25459_ net:_25489_ net:_25490_ net:_25511_ net:_25512_ net:_25514_ net:_29822_ net:_29966_ net:u_mac_array.gen_row\[4\].gen_col\[0\].u_mac_pe.acc_out[5] net:net16714 net:net17453 net:net17573 net:net18358 net:net19295 net:net19318 net:net19340 net:net19383 net:net20490 net:net21257 net:net21652 net:net21653 net:net22131 net:net22958 net:net23283
+	comment: capacity:13 usage:13 congestion:1 (vias)
+	bbox = (517.5000, 400.2000) - (524.4000, 407.1000) on Layer met2
+violation type: Vertical congestion
+	srcs: net:_25440_ net:_25441_ net:_25466_ net:_25488_ net:_25491_ net:_25518_ net:_29312_ net:u_mac_array.gen_row\[2\].gen_col\[0\].u_mac_pe.acc_out[4] net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[14] net:u_mac_array.gen_row\[2\].gen_col\[2\].u_mac_pe.acc_out[14] net:u_mac_array.gen_row\[4\].gen_col\[0\].u_mac_pe.acc_out[0] net:net17890 net:net18112 net:net18375 net:net18378 net:net19302 net:net19339 net:net19383 net:net19570 net:net21334 net:net21933 net:net22353 net:net22977
+	comment: capacity:12 usage:12 congestion:1 (vias)
+	bbox = (524.4000, 393.3000) - (531.3000, 400.2000) on Layer met2
+violation type: Vertical congestion
+	srcs: net:_25431_ net:_25432_ net:_25433_ net:_25434_ net:_25439_ net:_25440_ net:_25444_ net:_25458_ net:_25462_ net:_25465_ net:_25466_ net:_25467_ net:_25468_ net:_25469_ net:_25470_ net:_25471_ net:_25472_ net:u_mac_array.gen_row\[4\].gen_col\[0\].u_mac_pe.acc_out[0] net:net17549 net:net17550 net:net18112 net:net19374 net:net19570 net:net21369 net:net22631
+	comment: capacity:12 usage:12 congestion:1 (vias)
+	bbox = (524.4000, 414.0000) - (531.3000, 420.9000) on Layer met2
+violation type: Vertical congestion
+	srcs: net:_24858_ net:_24859_ net:_24860_ net:_24863_ net:_24864_ net:_24902_ net:_24904_ net:_25112_ net:_25141_ net:_25143_ net:_25397_ net:net16643 net:net16951 net:net18215 net:net18216 net:net18373 net:net19374 net:net19375 net:net19887 net:net20733 net:net21334 net:net22013 net:net22137
+	comment: capacity:12 usage:12 congestion:1 (vias)
+	bbox = (524.4000, 441.6000) - (531.3000, 448.5000) on Layer met2
+violation type: Vertical congestion
+	srcs: net:_23831_ net:_23832_ net:_23834_ net:_23840_ net:_23847_ net:_23860_ net:_23928_ net:_25628_ net:u_mac_array.gen_row\[2\].gen_col\[3\].u_mac_pe.acc_out[14] net:net17640 net:net18151 net:net18152 net:net18365 net:net18646 net:net19288 net:net19383 net:net19551 net:net19886 net:net20185 net:net20243 net:net20277 net:net20278 net:net20490 net:net20504 net:net20806 net:net20815 net:net21652 net:net22475 net:net22809 net:net22961 net:net23121 net:net23289
+	comment: capacity:13 usage:14 congestion:1 (vias)
+	bbox = (531.3000, 379.5000) - (538.2000, 386.4000) on Layer met2
+violation type: Vertical congestion
+	srcs: net:_24822_ net:_24824_ net:_25438_ net:_25562_ net:clk net:u_mac_array.gen_row\[2\].gen_col\[4\].u_mac_pe.acc_out[5] net:net16743 net:net17862 net:net18151 net:net18373 net:net19311 net:net20461 net:net20727 net:net21170 net:net21609 net:net21696 net:net21926 net:net22166 net:net22821 net:net22822 net:net23289 net:net23324
+	comment: capacity:13 usage:14 congestion:1 (vias)
+	bbox = (531.3000, 441.6000) - (538.2000, 448.5000) on Layer met2
+violation type: Vertical congestion
+	srcs: net:_23837_ net:_23838_ net:_23839_ net:_23848_ net:_23859_ net:_23873_ net:_23888_ net:_23889_ net:u_mac_array.gen_row\[3\].gen_col\[0\].u_mac_pe.acc_out[12] net:net16529 net:net16543 net:net17496 net:net17497 net:net18005 net:net18085 net:net18364 net:net18656 net:net19538 net:net20243 net:net20498 net:net22667
+	comment: capacity:12 usage:12 congestion:1 (vias)
+	bbox = (538.2000, 372.6000) - (545.1000, 379.5000) on Layer met2
+violation type: Vertical congestion
+	srcs: net:_25466_ net:_25476_ net:_25477_ net:_25504_ net:_25505_ net:_25518_ net:_25519_ net:_25520_ net:_25522_ net:_25561_ net:_29356_ net:_29580_ net:net16543 net:net16642 net:net17496 net:net17817 net:net17823 net:net19297 net:net20243 net:net22403 net:net22739 net:net22740 net:net22896 net:net22899 net:net23171
+	comment: capacity:11 usage:12 congestion:1 (vias)
+	bbox = (538.2000, 407.1000) - (545.1000, 414.0000) on Layer met2
+violation type: Vertical congestion
+	srcs: net:_25476_ net:_25477_ net:_25479_ net:_25504_ net:_25505_ net:_25518_ net:_25519_ net:_25520_ net:_25522_ net:_25561_ net:_25612_ net:_29356_ net:_29580_ net:net16543 net:net16642 net:net17817 net:net17823 net:net20111 net:net20243 net:net22403 net:net22739 net:net22740 net:net22899
+	comment: capacity:12 usage:13 congestion:1 (vias)
+	bbox = (538.2000, 414.0000) - (545.1000, 420.9000) on Layer met2
+violation type: Vertical congestion
+	srcs: net:_02108_ net:_23857_ net:_23859_ net:_23861_ net:_23879_ net:_29322_ net:clk net:u_mac_array.gen_row\[2\].gen_col\[0\].u_mac_pe.acc_out[0] net:u_mac_array.gen_row\[2\].gen_col\[3\].u_mac_pe.acc_out[16] net:u_mac_array.gen_row\[4\].gen_col\[0\].u_mac_pe.acc_out[2] net:net17849 net:net18084 net:net18896 net:net19600 net:net19605 net:net20142 net:net20810 net:net20814 net:net21039 net:net23062 net:net23292
+	comment: capacity:13 usage:14 congestion:1 (vias)
+	bbox = (545.1000, 379.5000) - (552.0000, 386.4000) on Layer met2
+violation type: Vertical congestion
+	srcs: net:_01141_ net:_24735_ net:_24867_ net:_25143_ net:_25144_ net:_29338_ net:_29388_ net:_29449_ net:_29508_ net:_29688_ net:_29692_ net:_29904_ net:_29929_ net:clk net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[12] net:u_mac_array.gen_row\[4\].gen_col\[0\].u_mac_pe.acc_out[2] net:u_mac_array.gen_row\[5\].gen_col\[2\].u_mac_pe.acc_out[3] net:net16543 net:net17553 net:net17761 net:net17862 net:net17889 net:net19295 net:net19296 net:net19310 net:net19382 net:net20297 net:net20409 net:net22595 net:net23066 net:net23280 net:net23284 net:net23292
+	comment: capacity:13 usage:14 congestion:1 (vias)
+	bbox = (545.1000, 427.8000) - (552.0000, 434.7000) on Layer met2
+violation type: Vertical congestion
+	srcs: net:_01141_ net:_24735_ net:_24834_ net:_24835_ net:_24836_ net:_24837_ net:_24867_ net:_25143_ net:_25144_ net:_29508_ net:_29688_ net:_29929_ net:clk net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[12] net:u_mac_array.gen_row\[5\].gen_col\[2\].u_mac_pe.acc_out[3] net:net16543 net:net17553 net:net17761 net:net17889 net:net19295 net:net19310 net:net19382 net:net19639 net:net20297 net:net20409 net:net23187 net:net23188 net:net23292
+	comment: capacity:13 usage:14 congestion:1 (vias)
+	bbox = (545.1000, 434.7000) - (552.0000, 441.6000) on Layer met2
+violation type: Vertical congestion
+	srcs: net:_02183_ net:_06008_ net:_06010_ net:_29356_ net:_29361_ net:_29363_ net:_29923_ net:_29967_ net:_29969_ net:clk net:matrix_a\[54\][7] net:u_mac_array.gen_row\[2\].gen_col\[0\].u_mac_pe.acc_out[0] net:u_mac_array.gen_row\[2\].gen_col\[0\].u_mac_pe.acc_out[16] net:u_mac_array.gen_row\[5\].gen_col\[1\].u_mac_pe.acc_out[2] net:net16524 net:net17527 net:net18896 net:net19255 net:net19257 net:net19288 net:net19289 net:net19301 net:net20121 net:net20143 net:net21525 net:net21865 net:net22067 net:net22241 net:net23019 net:net23141 net:net23150
+	comment: capacity:12 usage:13 congestion:1 (vias)
+	bbox = (552.0000, 393.3000) - (558.9000, 400.2000) on Layer met2
+violation type: Vertical congestion
+	srcs: net:_01140_ net:_01141_ net:_24761_ net:_24769_ net:_24839_ net:_24868_ net:_29309_ net:_29333_ net:_29363_ net:_29368_ net:_29369_ net:_29373_ net:_29374_ net:_29908_ net:_29930_ net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[12] net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[13] net:net17492 net:net17579 net:net17580 net:net17888 net:net18161 net:net18173 net:net19255 net:net19267 net:net19279 net:net21237 net:net22106 net:net22218 net:net22645 net:net22664 net:net23081 net:net23141 net:net23150 net:net23317
+	comment: capacity:13 usage:13 congestion:1 (vias)
+	bbox = (552.0000, 427.8000) - (558.9000, 434.7000) on Layer met2
+violation type: Vertical congestion
+	srcs: net:_01140_ net:_01141_ net:_24761_ net:_24762_ net:_24763_ net:_24764_ net:_24769_ net:_24839_ net:_24868_ net:_24870_ net:_29363_ net:_29373_ net:_29374_ net:_29926_ net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[12] net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[13] net:net16742 net:net17492 net:net17579 net:net17888 net:net19279 net:net21237 net:net22106 net:net22218 net:net22645 net:net23141 net:net23150
+	comment: capacity:13 usage:13 congestion:1 (vias)
+	bbox = (552.0000, 434.7000) - (558.9000, 441.6000) on Layer met2
+violation type: Vertical congestion
+	srcs: net:_24759_ net:_24761_ net:_24762_ net:_24763_ net:_24764_ net:_24769_ net:_24839_ net:_24868_ net:_24870_ net:_29363_ net:_29374_ net:_29926_ net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[13] net:net16742 net:net16979 net:net17888 net:net21170 net:net21237 net:net22106 net:net22645 net:net23141 net:net23150
+	comment: capacity:12 usage:12 congestion:1 (vias)
+	bbox = (552.0000, 441.6000) - (558.9000, 448.5000) on Layer met2
+violation type: Vertical congestion
+	srcs: net:_29315_ net:_29328_ net:_29333_ net:_29335_ net:_29347_ net:_29368_ net:_29372_ net:_29738_ net:_29752_ net:_29759_ net:_29760_ net:_29868_ net:_29872_ net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[14] net:net17748 net:net17806 net:net17807 net:net18051 net:net18920 net:net18928 net:net19257 net:net19284 net:net20112 net:net20639 net:net21474 net:net22749 net:net22877
+	comment: capacity:13 usage:13 congestion:1 (vias)
+	bbox = (558.9000, 407.1000) - (565.8000, 414.0000) on Layer met2
+violation type: Vertical congestion
+	srcs: net:_24785_ net:_24786_ net:_24840_ net:_25139_ net:_25140_ net:_29309_ net:_29320_ net:_29335_ net:_29378_ net:_29760_ net:_29872_ net:_29913_ net:_29931_ net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[14] net:net17505 net:net17526 net:net18150 net:net18172 net:net18920 net:net18969 net:net19340 net:net20288 net:net21236 net:net21474 net:net22428 net:net22521 net:net22749 net:net22877
+	comment: capacity:13 usage:13 congestion:1 (vias)
+	bbox = (558.9000, 427.8000) - (565.8000, 434.7000) on Layer met2
+violation type: Vertical congestion
+	srcs: net:_24771_ net:_24785_ net:_24786_ net:_24840_ net:_24868_ net:_24869_ net:_25140_ net:_29320_ net:_29378_ net:_29760_ net:_29913_ net:_29931_ net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[14] net:net16951 net:net18150 net:net18969 net:net20288 net:net21085 net:net21236 net:net21474 net:net22428 net:net22521 net:net22749 net:net22877
+	comment: capacity:13 usage:14 congestion:1 (vias)
+	bbox = (558.9000, 434.7000) - (565.8000, 441.6000) on Layer met2
+violation type: Vertical congestion
+	srcs: net:_02080_ net:_02094_ net:_02101_ net:clk net:matrix_a\[48\][6] net:matrix_a\[50\][5] net:matrix_a\[52\][6] net:matrix_a\[53\][6] net:matrix_a\[53\][7] net:u_mac_array.gen_row\[4\].gen_col\[0\].u_mac_pe.acc_out[3] net:u_mac_array.gen_row\[4\].gen_col\[0\].u_mac_pe.acc_out[8] net:net17997 net:net18194 net:net19266 net:net19288 net:net19322 net:net20048 net:net20112 net:net20122 net:net20131 net:net20142 net:net22037 net:net22520 net:net22910 net:net23323
+	comment: capacity:10 usage:10 congestion:1 (vias)
+	bbox = (565.8000, 379.5000) - (572.7000, 386.4000) on Layer met2
+violation type: Vertical congestion
+	srcs: net:_29328_ net:_29335_ net:_29360_ net:_29383_ net:_29385_ net:_29664_ net:_29733_ net:_29869_ net:matrix_a\[53\][7] net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[18] net:u_mac_array.gen_row\[4\].gen_col\[0\].u_mac_pe.acc_out[3] net:net17638 net:net17639 net:net17710 net:net17997 net:net19258 net:net19266 net:net20112 net:net20113 net:net20122 net:net20131 net:net22520 net:net22910 net:net23080 net:net23323
+	comment: capacity:12 usage:12 congestion:1 (vias)
+	bbox = (565.8000, 400.2000) - (572.7000, 407.1000) on Layer met2
+violation type: Vertical congestion
+	srcs: net:_29319_ net:_29328_ net:_29333_ net:_29335_ net:_29360_ net:_29362_ net:_29365_ net:_29383_ net:_29385_ net:_29733_ net:_29869_ net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[18] net:net17638 net:net17710 net:net17997 net:net19258 net:net19266 net:net19282 net:net20111 net:net20112 net:net20113 net:net22520 net:net22848 net:net23323
+	comment: capacity:12 usage:12 congestion:1 (vias)
+	bbox = (565.8000, 407.1000) - (572.7000, 414.0000) on Layer met2
+violation type: Vertical congestion
+	srcs: net:_24788_ net:_24789_ net:_24797_ net:_24841_ net:_24842_ net:_24872_ net:_25113_ net:_25135_ net:_25136_ net:_29316_ net:net20218 net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[13] net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[14] net:net17710 net:net17756 net:net17757 net:net19282 net:net19887 net:net20111 net:net20113 net:net22427 net:net22451 net:net22520 net:net23072 net:net23323
+	comment: capacity:12 usage:14 congestion:3 (wires + vias)
+	bbox = (565.8000, 434.7000) - (572.7000, 441.6000) on Layer met2
+violation type: Vertical congestion
+	srcs: net:_24737_ net:_24753_ net:_24778_ net:_24779_ net:_24782_ net:_24789_ net:_24793_ net:_24797_ net:_25136_ net:clk net:net17710 net:net17711 net:net17757 net:net17982 net:net17983 net:net19282 net:net20090 net:net20454 net:net20737 net:net21173 net:net22013 net:net23043 net:net23072 net:net23323
+	comment: capacity:10 usage:10 congestion:1 (vias)
+	bbox = (565.8000, 455.4000) - (572.7000, 462.3000) on Layer met2
+violation type: Vertical congestion
+	srcs: net:_02073_ net:_02094_ net:_29004_ net:_29348_ net:_29382_ net:_29867_ net:clk net:matrix_a\[52\][5] net:matrix_a\[53\][5] net:u_mac_array.gen_row\[2\].gen_col\[3\].u_mac_pe.acc_out[18] net:u_mac_array.gen_row\[6\].gen_col\[1\].u_mac_pe.acc_out[3] net:net17738 net:net17739 net:net18193 net:net18891 net:net18969 net:net19264 net:net19289 net:net19322 net:net20021 net:net21865 net:net22037 net:net22779 net:net22960 net:net23127
+	comment: capacity:13 usage:13 congestion:1 (vias)
+	bbox = (572.7000, 386.4000) - (579.6000, 393.3000) on Layer met2
+violation type: Vertical congestion
+	srcs: net:_29004_ net:_29311_ net:_29313_ net:_29315_ net:_29321_ net:_29326_ net:_29331_ net:_29337_ net:_29367_ net:_29382_ net:_29385_ net:_29389_ net:_29592_ net:_29864_ net:_29866_ net:_29867_ net:_29868_ net:_29892_ net:u_mac_array.gen_row\[2\].gen_col\[0\].u_mac_pe.acc_out[18] net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[18] net:u_mac_array.gen_row\[2\].gen_col\[3\].u_mac_pe.acc_out[18] net:net17552 net:net17738 net:net18891 net:net18969 net:net19264 net:net19289 net:net19301 net:net19338 net:net19356 net:net21865 net:net23127
+	comment: capacity:13 usage:14 congestion:1 (vias)
+	bbox = (572.7000, 400.2000) - (579.6000, 407.1000) on Layer met2
+violation type: Vertical congestion
+	srcs: net:_29310_ net:_29311_ net:_29312_ net:_29313_ net:_29315_ net:_29321_ net:_29326_ net:_29327_ net:_29331_ net:_29333_ net:_29337_ net:_29360_ net:_29365_ net:_29367_ net:_29385_ net:_29864_ net:_29866_ net:_29867_ net:_29868_ net:_29892_ net:u_mac_array.gen_row\[2\].gen_col\[0\].u_mac_pe.acc_out[18] net:net17552 net:net17738 net:net18969 net:net19338 net:net19356 net:net20112 net:net22898 net:net23127 net:net23381
+	comment: capacity:13 usage:13 congestion:1 (vias)
+	bbox = (572.7000, 407.1000) - (579.6000, 414.0000) on Layer met2
+violation type: Vertical congestion
+	srcs: net:_29310_ net:_29311_ net:_29312_ net:_29313_ net:_29317_ net:_29318_ net:_29327_ net:_29331_ net:_29333_ net:_29337_ net:_29360_ net:_29365_ net:_29367_ net:_29864_ net:_29867_ net:_29892_ net:u_mac_array.gen_row\[2\].gen_col\[0\].u_mac_pe.acc_out[18] net:net17552 net:net17738 net:net18969 net:net19261 net:net19304 net:net20112 net:net22898 net:net23127 net:net23381
+	comment: capacity:13 usage:13 congestion:1 (vias)
+	bbox = (572.7000, 414.0000) - (579.6000, 420.9000) on Layer met2
+violation type: Vertical congestion
+	srcs: net:_02348_ net:_24800_ net:_24813_ net:_25114_ net:_25115_ net:_29317_ net:_29318_ net:_29331_ net:_29365_ net:_29367_ net:_29377_ net:_29390_ net:_29391_ net:_29508_ net:u_mac_array.gen_row\[2\].gen_col\[0\].u_mac_pe.acc_out[18] net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[18] net:net17552 net:net18969 net:net19261 net:net19294 net:net19304 net:net19354 net:net20113 net:net22851 net:net23127 net:net23279
+	comment: capacity:13 usage:13 congestion:1 (vias)
+	bbox = (572.7000, 427.8000) - (579.6000, 434.7000) on Layer met2
+violation type: Vertical congestion
+	srcs: net:_02348_ net:_24795_ net:_24798_ net:_24800_ net:_24810_ net:_24811_ net:_24813_ net:_25114_ net:_25115_ net:_25132_ net:_29317_ net:_29331_ net:_29367_ net:_29390_ net:_29391_ net:_29508_ net:u_mac_array.gen_row\[2\].gen_col\[0\].u_mac_pe.acc_out[18] net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[18] net:net16743 net:net17552 net:net18969 net:net19294 net:net19304 net:net19354 net:net19907 net:net20113 net:net22851 net:net23127
+	comment: capacity:13 usage:14 congestion:1 (vias)
+	bbox = (572.7000, 434.7000) - (579.6000, 441.6000) on Layer met2
+violation type: Vertical congestion
+	srcs: net:_24762_ net:_24777_ net:_24784_ net:_24790_ net:_24791_ net:_24792_ net:_24794_ net:_24795_ net:_24798_ net:_24801_ net:_24809_ net:_24810_ net:_24811_ net:_25115_ net:_25132_ net:_29006_ net:_29794_ net:u_mac_array.gen_row\[2\].gen_col\[0\].u_mac_pe.acc_out[18] net:net16743 net:net16979 net:net17887 net:net17888 net:net19294 net:net19304 net:net20246 net:net21005 net:net22098 net:net22851
+	comment: capacity:13 usage:13 congestion:1 (vias)
+	bbox = (572.7000, 448.5000) - (579.6000, 455.4000) on Layer met2
+violation type: Vertical congestion
+	srcs: net:_29302_ net:_29305_ net:_29310_ net:_29311_ net:_29312_ net:_29314_ net:_29321_ net:_29322_ net:_29327_ net:_29328_ net:_29331_ net:_29336_ net:_29338_ net:_29347_ net:_29348_ net:_29360_ net:_29562_ net:_29887_ net:_29890_ net:net17983 net:net17984 net:net18011 net:net18878 net:net18880 net:net20051 net:net20112 net:net20113 net:net22144 net:net22813 net:net23382 net:net23383
+	comment: capacity:13 usage:13 congestion:1 (vias)
+	bbox = (579.6000, 400.2000) - (586.5000, 407.1000) on Layer met2
+violation type: Vertical congestion
+	srcs: net:_29302_ net:_29305_ net:_29306_ net:_29310_ net:_29311_ net:_29314_ net:_29321_ net:_29322_ net:_29323_ net:_29327_ net:_29328_ net:_29331_ net:_29336_ net:_29338_ net:_29343_ net:_29347_ net:_29360_ net:_29887_ net:net17983 net:net17984 net:net20051 net:net20112 net:net20113 net:net22812 net:net22813 net:net23380 net:net23381 net:net23382 net:net23383
+	comment: capacity:13 usage:13 congestion:1 (vias)
+	bbox = (579.6000, 407.1000) - (586.5000, 414.0000) on Layer met2
+violation type: Vertical congestion
+	srcs: net:_02107_ net:_02187_ net:_05986_ net:_05998_ net:_06000_ net:_29341_ net:_29476_ net:_29768_ net:clk net:matrix_a\[54\][6] net:matrix_a\[55\][6] net:u_mac_array.gen_row\[6\].gen_col\[2\].u_mac_pe.acc_out[9] net:net17165 net:net17530 net:net17705 net:net17803 net:net18238 net:net19245 net:net19327 net:net20122 net:net22143 net:net22248 net:net22902
+	comment: capacity:12 usage:12 congestion:1 (vias)
+	bbox = (586.5000, 379.5000) - (593.4000, 386.4000) on Layer met2
+violation type: Vertical congestion
+	srcs: net:_02107_ net:_05998_ net:_06000_ net:_29306_ net:_29340_ net:_29341_ net:_29358_ net:_29368_ net:_29677_ net:_29768_ net:clk net:matrix_a\[54\][6] net:matrix_a\[55\][6] net:u_mac_array.gen_row\[6\].gen_col\[2\].u_mac_pe.acc_out[9] net:net17165 net:net17530 net:net17705 net:net18895 net:net19245 net:net19260 net:net19324 net:net19327 net:net20122 net:net20131 net:net22029 net:net22143 net:net22248 net:net23157
+	comment: capacity:13 usage:13 congestion:1 (vias)
+	bbox = (586.5000, 386.4000) - (593.4000, 393.3000) on Layer met2
+violation type: Vertical congestion
+	srcs: net:_29306_ net:_29315_ net:_29326_ net:_29337_ net:_29340_ net:_29341_ net:_29344_ net:_29345_ net:_29349_ net:_29350_ net:_29368_ net:_29768_ net:_29818_ net:u_mac_array.gen_row\[3\].gen_col\[0\].u_mac_pe.acc_out[11] net:net19245 net:net19250 net:net19291 net:net19327 net:net19331 net:net19333 net:net23179 net:net23380 net:net23381 net:net23382 net:net23383
+	comment: capacity:13 usage:13 congestion:1 (vias)
+	bbox = (586.5000, 407.1000) - (593.4000, 414.0000) on Layer met2
+violation type: Vertical congestion
+	srcs: net:_29315_ net:_29331_ net:_29337_ net:_29341_ net:_29344_ net:_29345_ net:_29349_ net:_29350_ net:_29368_ net:_29393_ net:_29768_ net:_29818_ net:u_mac_array.gen_row\[3\].gen_col\[0\].u_mac_pe.acc_out[11] net:net18050 net:net19245 net:net19250 net:net19291 net:net19320 net:net19327 net:net19331 net:net19333 net:net23179 net:net23380 net:net23381 net:net23382 net:net23383
+	comment: capacity:13 usage:13 congestion:1 (vias)
+	bbox = (586.5000, 414.0000) - (593.4000, 420.9000) on Layer met2
+violation type: Vertical congestion
+	srcs: net:_25130_ net:_25131_ net:_28839_ net:_29301_ net:_29332_ net:_29337_ net:_29344_ net:_29349_ net:_29655_ net:_29768_ net:_29917_ net:_29931_ net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[17] net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[18] net:net16613 net:net16639 net:net16743 net:net17505 net:net18050 net:net19287 net:net19293 net:net19320 net:net19886 net:net20288 net:net23179
+	comment: capacity:13 usage:13 congestion:1 (vias)
+	bbox = (586.5000, 434.7000) - (593.4000, 441.6000) on Layer met2
+violation type: Vertical congestion
+	srcs: net:_29301_ net:_29302_ net:_29303_ net:_29307_ net:_29325_ net:_29331_ net:_29336_ net:_29340_ net:_29342_ net:_29354_ net:_29412_ net:_29566_ net:_29771_ net:u_mac_array.gen_row\[6\].gen_col\[6\].u_mac_pe.acc_out[10] net:net17823 net:net19260 net:net19337 net:net19360 net:net19753 net:net21476 net:net21961 net:net23074 net:net23082 net:net23300 net:net23383
+	comment: capacity:12 usage:13 congestion:1 (vias)
+	bbox = (593.4000, 400.2000) - (600.3000, 407.1000) on Layer met2
+violation type: Vertical congestion
+	srcs: net:_29301_ net:_29302_ net:_29303_ net:_29307_ net:_29323_ net:_29331_ net:_29340_ net:_29342_ net:_29379_ net:_29387_ net:_29412_ net:_29745_ net:_29771_ net:_29904_ net:net17519 net:net17823 net:net19260 net:net19337 net:net19358 net:net19360 net:net19505 net:net19753 net:net21476 net:net21961 net:net22773 net:net23082 net:net23381 net:net23383
+	comment: capacity:12 usage:12 congestion:1 (vias)
+	bbox = (593.4000, 407.1000) - (600.3000, 414.0000) on Layer met2
+violation type: Vertical congestion
+	srcs: net:_29304_ net:_29322_ net:_29334_ net:_29344_ net:_29366_ net:_29412_ net:_29414_ net:_29812_ net:_29861_ net:clk net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[17] net:u_mac_array.gen_row\[6\].gen_col\[7\].u_mac_pe.acc_out[10] net:net17531 net:net17533 net:net19290 net:net19341 net:net19348 net:net19355 net:net19681 net:net19704 net:net22029 net:net22800 net:net23155 net:net23177 net:net23178
+	comment: capacity:13 usage:13 congestion:1 (vias)
+	bbox = (600.3000, 400.2000) - (607.2000, 407.1000) on Layer met2
+violation type: Vertical congestion
+	srcs: net:_02077_ net:_06171_ net:_06217_ net:_29804_ net:_29836_ net:_29855_ net:_29858_ net:clk net:matrix_a\[51\][0] net:u_mac_array.gen_row\[6\].gen_col\[2\].u_mac_pe.acc_out[4] net:net16593 net:net17557 net:net17604 net:net18090 net:net18201 net:net18878 net:net18894 net:net19261 net:net19330 net:net20051 net:net20241 net:net20288 net:net21707 net:net22058 net:net22723 net:net22779 net:net22919 net:net23175 net:net23378 net:net23379
+	comment: capacity:13 usage:13 congestion:1 (vias)
+	bbox = (607.2000, 427.8000) - (614.1000, 434.7000) on Layer met2
+violation type: Vertical congestion
+	srcs: net:_02095_ net:_29384_ net:_29404_ net:_29414_ net:net20245 net:u_mac_array.gen_row\[6\].gen_col\[7\].u_mac_pe.acc_out[6] net:net16721 net:net17458 net:net17459 net:net17599 net:net17633 net:net17638 net:net17643 net:net17716 net:net17802 net:net18044 net:net18083 net:net18226 net:net19267 net:net19291 net:net19305 net:net20266 net:net21003 net:net22730 net:net22800 net:net22845 net:net22881 net:net22921 net:net23187
+	comment: capacity:12 usage:12 congestion:1 (vias)
+	bbox = (614.1000, 407.1000) - (621.0000, 414.0000) on Layer met2
+violation type: Vertical congestion
+	srcs: net:_06011_ net:_29917_ net:matrix_a\[52\][0] net:matrix_a\[53\][0] net:net17165 net:net18889 net:net19328 net:net19434 net:net19889 net:net20023 net:net20051 net:net20959 net:net21363 net:net21865 net:net21978 net:net22067 net:net22240 net:net22247 net:net22252 net:net22336
+	comment: capacity:13 usage:13 congestion:1 (vias)
+	bbox = (627.9000, 427.8000) - (634.8000, 434.7000) on Layer met2
+violation type: Vertical congestion
+	srcs: net:_06177_ net:_06813_ net:_06815_ net:_06854_ net:_06863_ net:_06932_ net:u_mac_array.gen_row\[6\].gen_col\[6\].u_mac_pe.acc_out[2] net:net17504 net:net17555 net:net17750 net:net18091 net:net18220 net:net18221 net:net18559 net:net18596 net:net19325 net:net19889 net:net20651 net:net20980 net:net20981 net:net21321 net:net21845 net:net21997 net:net22082 net:net22326 net:net23302
+	comment: capacity:12 usage:12 congestion:1 (vias)
+	bbox = (641.7000, 427.8000) - (648.6000, 434.7000) on Layer met2
+violation type: Vertical congestion
+	srcs: net:net16951 net:net17929 net:net18023 net:net19315 net:net21364 net:net21938 net:net22733
+	comment: capacity:5 usage:5 congestion:1 (vias)
+	bbox = (476.1000, 441.6000) - (483.0000, 448.5000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:net18369 net:net18880 net:net19854 net:net22659 net:net22756
+	comment: capacity:1 usage:1 congestion:1 (vias)
+	bbox = (483.0000, 386.4000) - (489.9000, 393.3000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:_29353_ net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[5] net:net16930 net:net17732 net:net18656 net:net19273 net:net22337
+	comment: capacity:6 usage:6 congestion:1 (vias)
+	bbox = (489.9000, 407.1000) - (496.8000, 414.0000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:u_mac_array.gen_row\[5\].gen_col\[3\].u_mac_pe.acc_out[0] net:net18645 net:net19907 net:net22135 net:net22166 net:net22407 net:net22517 net:net22992
+	comment: capacity:7 usage:7 congestion:1 (vias)
+	bbox = (503.7000, 427.8000) - (510.6000, 434.7000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:u_mac_array.gen_row\[5\].gen_col\[3\].u_mac_pe.acc_out[0] net:net18645 net:net19907 net:net22135 net:net22166 net:net22407 net:net22517 net:net22992
+	comment: capacity:7 usage:7 congestion:1 (vias)
+	bbox = (503.7000, 434.7000) - (510.6000, 441.6000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:_25406_ net:_29822_ net:net17453 net:net19295 net:net19318 net:net19319 net:net19541 net:net20887 net:net22294
+	comment: capacity:7 usage:7 congestion:1 (vias)
+	bbox = (517.5000, 407.1000) - (524.4000, 414.0000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:_25392_ net:_25406_ net:_25435_ net:net17453 net:net19295 net:net19541 net:net20887 net:net22202 net:net22294
+	comment: capacity:7 usage:7 congestion:1 (vias)
+	bbox = (517.5000, 420.9000) - (524.4000, 427.8000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:_25392_ net:_25408_ net:u_mac_array.gen_row\[5\].gen_col\[5\].u_mac_pe.acc_out[0] net:net17453 net:net19295 net:net20887 net:net21607 net:net22202 net:net22294
+	comment: capacity:7 usage:7 congestion:1 (vias)
+	bbox = (517.5000, 434.7000) - (524.4000, 441.6000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:_23921_ net:net16593 net:net19069 net:net23195
+	comment: capacity:4 usage:4 congestion:1 (wires + vias)
+	bbox = (524.4000, 379.5000) - (531.3000, 386.4000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:u_mac_array.gen_row\[4\].gen_col\[0\].u_mac_pe.acc_out[1] net:net17497 net:net18854 net:net19302 net:net20815 net:net23158
+	comment: capacity:4 usage:4 congestion:1 (wires + vias)
+	bbox = (531.3000, 324.3000) - (538.2000, 331.2000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:u_mac_array.gen_row\[4\].gen_col\[0\].u_mac_pe.acc_out[1] net:net17791 net:net18151 net:net19538 net:net19886 net:net20504 net:net21295 net:net23121 net:net23158
+	comment: capacity:7 usage:7 congestion:1 (vias)
+	bbox = (531.3000, 400.2000) - (538.2000, 407.1000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:_24822_ net:_25448_ net:_25450_ net:net18151 net:net19886 net:net20504 net:net20727 net:net21295 net:net23121
+	comment: capacity:7 usage:7 congestion:1 (vias)
+	bbox = (531.3000, 434.7000) - (538.2000, 441.6000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:net18004 net:net19297 net:net22658 net:net23171
+	comment: capacity:4 usage:4 congestion:1 (wires + vias)
+	bbox = (538.2000, 372.6000) - (545.1000, 379.5000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:net18004 net:net19297 net:net22658 net:net23171
+	comment: capacity:4 usage:4 congestion:1 (wires + vias)
+	bbox = (538.2000, 379.5000) - (545.1000, 386.4000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:_25476_ net:_25479_ net:_25561_ net:u_mac_array.gen_row\[2\].gen_col\[7\].u_mac_pe.acc_out[12] net:net17790
+	comment: capacity:4 usage:4 congestion:1 (wires + vias)
+	bbox = (538.2000, 414.0000) - (545.1000, 420.9000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:_25479_ net:u_mac_array.gen_row\[2\].gen_col\[7\].u_mac_pe.acc_out[12] net:net17790 net:net19887 net:net21607 net:net21696
+	comment: capacity:4 usage:4 congestion:1 (wires + vias)
+	bbox = (538.2000, 434.7000) - (545.1000, 441.6000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:_25479_ net:u_mac_array.gen_row\[2\].gen_col\[7\].u_mac_pe.acc_out[12] net:net17790 net:net21696
+	comment: capacity:4 usage:4 congestion:1 (wires + vias)
+	bbox = (538.2000, 441.6000) - (545.1000, 448.5000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:_23851_ net:_23909_ net:_29318_ net:_29636_ net:_29674_ net:net17501 net:net19754 net:net21516 net:net22595
+	comment: capacity:7 usage:7 congestion:1 (vias)
+	bbox = (545.1000, 358.8000) - (552.0000, 365.7000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:_23851_ net:_29674_ net:net17501 net:net17933 net:net19754 net:net20142 net:net20810 net:net21516 net:net22592 net:net22595
+	comment: capacity:7 usage:7 congestion:1 (vias)
+	bbox = (545.1000, 372.6000) - (552.0000, 379.5000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:_25499_ net:_29361_ net:_29674_ net:net17501 net:net17933 net:net18895 net:net19754 net:net22592 net:net22595
+	comment: capacity:7 usage:7 congestion:1 (vias)
+	bbox = (545.1000, 393.3000) - (552.0000, 400.2000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:_25499_ net:_25504_ net:_29322_ net:_29692_ net:net17501 net:net18981 net:net19600 net:net19754 net:net22283 net:net22592 net:net22595
+	comment: capacity:7 usage:8 congestion:1 (vias)
+	bbox = (545.1000, 407.1000) - (552.0000, 414.0000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:_29687_ net:_29692_ net:net20304 net:net19296 net:net22283 net:net22592 net:net22595 net:net23280 net:net23284
+	comment: capacity:7 usage:7 congestion:1 (vias)
+	bbox = (545.1000, 427.8000) - (552.0000, 434.7000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:_24834_ net:_29687_ net:clk net:net20304 net:net19296 net:net22283 net:net22592 net:net23280 net:net23284
+	comment: capacity:7 usage:7 congestion:1 (vias)
+	bbox = (545.1000, 441.6000) - (552.0000, 448.5000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:_24769_ net:_29371_ net:net18161 net:net22218 net:net22664
+	comment: capacity:4 usage:5 congestion:1 (wires + vias)
+	bbox = (552.0000, 434.7000) - (558.9000, 441.6000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:_24769_ net:_29371_ net:net18161 net:net22218 net:net22664
+	comment: capacity:4 usage:5 congestion:1 (wires + vias)
+	bbox = (552.0000, 441.6000) - (558.9000, 448.5000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:_02080_ net:_29755_ net:net17807 net:net17808 net:net18891 net:net20051 net:net20639 net:net22882 net:net23144
+	comment: capacity:6 usage:6 congestion:1 (vias)
+	bbox = (558.9000, 379.5000) - (565.8000, 386.4000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:_29315_ net:_29368_ net:_29759_ net:net17457 net:net17806 net:net17807 net:net19257 net:net20639
+	comment: capacity:6 usage:6 congestion:1 (vias)
+	bbox = (558.9000, 407.1000) - (565.8000, 414.0000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:_25139_ net:net17526 net:net17806 net:net18172 net:net20288 net:net21236 net:net22521 net:net22730 net:net23001
+	comment: capacity:6 usage:6 congestion:1 (vias)
+	bbox = (558.9000, 427.8000) - (565.8000, 434.7000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:_02094_ net:clk net:matrix_a\[52\][6] net:u_mac_array.gen_row\[4\].gen_col\[0\].u_mac_pe.acc_out[8] net:net22037 net:net22451 net:net23067
+	comment: capacity:4 usage:5 congestion:1 (vias)
+	bbox = (565.8000, 379.5000) - (572.7000, 386.4000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:_29664_ net:clk net:matrix_a\[52\][6] net:u_mac_array.gen_row\[4\].gen_col\[0\].u_mac_pe.acc_out[8] net:net20131 net:net22037 net:net22451 net:net23067
+	comment: capacity:4 usage:5 congestion:1 (vias)
+	bbox = (565.8000, 386.4000) - (572.7000, 393.3000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:_29664_ net:_29869_ net:clk net:matrix_a\[52\][6] net:net20131 net:net22451 net:net23067 net:net23080
+	comment: capacity:4 usage:5 congestion:1 (vias)
+	bbox = (565.8000, 393.3000) - (572.7000, 400.2000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:net21986 net:net22451 net:net22848 net:net22908 net:net23043 net:net23067 net:net23080 net:net23296
+	comment: capacity:4 usage:4 congestion:1 (vias)
+	bbox = (565.8000, 420.9000) - (572.7000, 427.8000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:net19887 net:net22427 net:net22451 net:net22848 net:net22908 net:net23043 net:net23080 net:net23296
+	comment: capacity:4 usage:5 congestion:1 (wires + vias)
+	bbox = (565.8000, 427.8000) - (572.7000, 434.7000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:net19887 net:net22427 net:net22451 net:net22908 net:net23043 net:net23080 net:net23296
+	comment: capacity:4 usage:5 congestion:1 (wires + vias)
+	bbox = (565.8000, 434.7000) - (572.7000, 441.6000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:_02094_ net:_29006_ net:_29318_ net:net17693 net:net18885 net:net19301 net:net19338 net:net19352 net:net20021 net:net22248
+	comment: capacity:6 usage:7 congestion:1 (vias)
+	bbox = (572.7000, 372.6000) - (579.6000, 379.5000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:_02094_ net:_29006_ net:_29318_ net:net17693 net:net18885 net:net19301 net:net19338 net:net20021 net:net22037 net:net22248
+	comment: capacity:6 usage:7 congestion:1 (vias)
+	bbox = (572.7000, 379.5000) - (579.6000, 386.4000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:_29006_ net:_29312_ net:_29315_ net:_29318_ net:_29337_ net:_29592_ net:net19301 net:net19338 net:net19356
+	comment: capacity:6 usage:6 congestion:1 (vias)
+	bbox = (572.7000, 400.2000) - (579.6000, 407.1000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:_29006_ net:_29331_ net:_29377_ net:_29391_ net:_29592_ net:net19354 net:net19356 net:net23279
+	comment: capacity:6 usage:6 congestion:1 (vias)
+	bbox = (572.7000, 434.7000) - (579.6000, 441.6000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:_29302_ net:_29322_ net:_29338_ net:u_mac_array.gen_row\[3\].gen_col\[0\].u_mac_pe.acc_out[11] net:net18878 net:net20112 net:net22813
+	comment: capacity:4 usage:5 congestion:1 (vias)
+	bbox = (579.6000, 400.2000) - (586.5000, 407.1000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:_29302_ net:_29322_ net:_29323_ net:_29338_ net:u_mac_array.gen_row\[3\].gen_col\[0\].u_mac_pe.acc_out[11] net:net18878 net:net20112 net:net22812 net:net22813 net:net23383
+	comment: capacity:4 usage:5 congestion:1 (vias)
+	bbox = (579.6000, 407.1000) - (586.5000, 414.0000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:_29331_ net:_29357_ net:net19246 net:net19256 net:net22730 net:net22812
+	comment: capacity:4 usage:5 congestion:1 (wires + vias)
+	bbox = (579.6000, 434.7000) - (586.5000, 441.6000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:_29306_ net:_29655_ net:_29767_ net:_29883_ net:_29893_ net:_29896_ net:net17662 net:net19313 net:net19331
+	comment: capacity:6 usage:6 congestion:1 (vias)
+	bbox = (586.5000, 400.2000) - (593.4000, 407.1000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:_29306_ net:_29655_ net:_29767_ net:_29893_ net:_29896_ net:net17662 net:net19331 net:net19333
+	comment: capacity:6 usage:7 congestion:1 (wires + vias)
+	bbox = (586.5000, 407.1000) - (593.4000, 414.0000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:_29307_ net:_29325_ net:_29346_ net:net18207 net:net19260 net:net19753 net:net21960
+	comment: capacity:4 usage:4 congestion:1 (vias)
+	bbox = (593.4000, 393.3000) - (600.3000, 400.2000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:_06000_ net:u_mac_array.gen_row\[3\].gen_col\[0\].u_mac_pe.acc_out[18] net:net17693 net:net18883 net:net19290 net:net19352 net:net22050 net:net23075
+	comment: capacity:6 usage:6 congestion:1 (vias)
+	bbox = (600.3000, 379.5000) - (607.2000, 386.4000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:_29334_ net:net18883 net:net19290 net:net19352 net:net19704 net:net22050 net:net23075
+	comment: capacity:6 usage:6 congestion:1 (wires + vias)
+	bbox = (600.3000, 400.2000) - (607.2000, 407.1000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:_29884_ net:matrix_a\[50\][0] net:u_mac_array.gen_row\[6\].gen_col\[0\].u_mac_pe.acc_out[3] net:net17191 net:net19341 net:net19342 net:net19704 net:net19707 net:net22050
+	comment: capacity:6 usage:6 congestion:1 (vias)
+	bbox = (600.3000, 448.5000) - (607.2000, 455.4000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:_29326_ net:_29855_ net:u_mac_array.gen_row\[2\].gen_col\[1\].u_mac_pe.acc_out[4] net:u_mac_array.gen_row\[6\].gen_col\[6\].u_mac_pe.acc_out[3] net:net17557 net:net17958 net:net18894 net:net22813 net:net22845 net:net23180
+	comment: capacity:5 usage:6 congestion:1 (vias)
+	bbox = (607.2000, 400.2000) - (614.1000, 407.1000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:_29377_ net:net17414 net:net18090 net:net18878 net:net19330 net:net20184 net:net20241 net:net21707
+	comment: capacity:5 usage:6 congestion:1 (vias)
+	bbox = (607.2000, 434.7000) - (614.1000, 441.6000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:clk net:u_mac_array.gen_row\[2\].gen_col\[0\].u_mac_pe.acc_out[13] net:net16614 net:net17415 net:net19705 net:net19947 net:net23177
+	comment: capacity:5 usage:5 congestion:1 (vias)
+	bbox = (607.2000, 510.6000) - (614.1000, 517.5000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:_06218_ net:_29316_ net:clk net:net17458 net:net18226 net:net18315 net:net20266 net:net22600 net:net23016
+	comment: capacity:5 usage:6 congestion:1 (vias)
+	bbox = (614.1000, 420.9000) - (621.0000, 427.8000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:_02106_ net:_06218_ net:_29316_ net:clk net:matrix_a\[49\][1] net:net18226 net:net18315 net:net22600 net:net23016 net:net23083
+	comment: capacity:5 usage:6 congestion:1 (vias)
+	bbox = (614.1000, 427.8000) - (621.0000, 434.7000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:_02106_ net:_06218_ net:_29316_ net:matrix_a\[49\][1] net:net18226 net:net20995 net:net20996 net:net22600 net:net23016 net:net23083
+	comment: capacity:5 usage:6 congestion:1 (vias)
+	bbox = (614.1000, 434.7000) - (621.0000, 441.6000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:_06930_ net:u_mac_array.gen_row\[6\].gen_col\[6\].u_mac_pe.acc_out[3] net:net17801 net:net22241 net:net22248 net:net23003 net:net23316
+	comment: capacity:5 usage:5 congestion:1 (vias)
+	bbox = (621.0000, 407.1000) - (627.9000, 414.0000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:_06213_ net:_06833_ net:_06834_ net:clk net:u_mac_array.gen_row\[6\].gen_col\[6\].u_mac_pe.acc_out[2] net:net19341 net:net21724 net:net23293
+	comment: capacity:5 usage:5 congestion:1 (vias)
+	bbox = (634.8000, 427.8000) - (641.7000, 434.7000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:_09332_ net:_09461_ net:net17392 net:net17974 net:net19436 net:net19603 net:net20674 net:net20915 net:net22121
+	comment: capacity:5 usage:5 congestion:1 (vias)
+	bbox = (648.6000, 503.7000) - (655.5000, 510.6000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:u_mac_array.gen_row\[6\].gen_col\[0\].u_mac_pe.acc_out[2] net:u_mac_array.gen_row\[6\].gen_col\[0\].u_mac_pe.acc_out[7] net:net17191 net:net18550 net:net19341 net:net19652 net:net21544 net:net21918
+	comment: capacity:6 usage:6 congestion:1 (vias)
+	bbox = (662.4000, 448.5000) - (669.3000, 455.4000) on Layer met4
+violation type: Vertical congestion
+	srcs: net:net16613 net:net17323 net:net17423 net:net17812 net:net18058 net:net18595 net:net19341
+	comment: capacity:6 usage:6 congestion:1 (vias)
+	bbox = (662.4000, 503.7000) - (669.3000, 510.6000) on Layer met4
