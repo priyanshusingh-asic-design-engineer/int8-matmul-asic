@@ -1,0 +1,268 @@
+violation type: Horizontal congestion
+	srcs: net:net23095
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (55.2000, 414.0000) - (62.1000, 420.9000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net23095
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (62.1000, 414.0000) - (69.0000, 420.9000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net21269 net:net21274
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (75.9000, 165.6000) - (82.8000, 172.5000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net21679
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (75.9000, 234.6000) - (82.8000, 241.5000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net22070
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (75.9000, 579.6000) - (82.8000, 586.5000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net21259
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (82.8000, 193.2000) - (89.7000, 200.1000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net20849 net:net21668
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (82.8000, 241.5000) - (89.7000, 248.4000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net22070
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (82.8000, 579.6000) - (89.7000, 586.5000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net21643
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (89.7000, 200.1000) - (96.6000, 207.0000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net20849
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (89.7000, 241.5000) - (96.6000, 248.4000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net22281
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (89.7000, 331.2000) - (96.6000, 338.1000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net19530
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (124.2000, 338.1000) - (131.1000, 345.0000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net22008
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (124.2000, 345.0000) - (131.1000, 351.9000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net22529
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (124.2000, 614.1000) - (131.1000, 621.0000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net21913 net:net22573
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (124.2000, 703.8000) - (131.1000, 710.7000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net22573
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (131.1000, 703.8000) - (138.0000, 710.7000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net21870 net:net22206
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (138.0000, 345.0000) - (144.9000, 351.9000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net22616
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (172.5000, 172.5000) - (179.4000, 179.4000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net22782
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (172.5000, 234.6000) - (179.4000, 241.5000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net21865
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (172.5000, 455.4000) - (179.4000, 462.3000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net21865
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (179.4000, 455.4000) - (186.3000, 462.3000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net22633
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (193.2000, 338.1000) - (200.1000, 345.0000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net21030
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (193.2000, 414.0000) - (200.1000, 420.9000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net22587
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (193.2000, 703.8000) - (200.1000, 710.7000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net21030
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (200.1000, 414.0000) - (207.0000, 420.9000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net20976 net:net22176
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (248.4000, 814.2000) - (255.3000, 821.1000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net17376
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (255.3000, 759.0000) - (262.2000, 765.9000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net22003
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (269.1000, 717.6000) - (276.0000, 724.5000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net16951
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (276.0000, 172.5000) - (282.9000, 179.4000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net22635
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (310.5000, 455.4000) - (317.4000, 462.3000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net21027
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (317.4000, 386.4000) - (324.3000, 393.3000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net22793
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (317.4000, 427.8000) - (324.3000, 434.7000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net22635
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (317.4000, 455.4000) - (324.3000, 462.3000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net22889
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (324.3000, 324.3000) - (331.2000, 331.2000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net21027
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (324.3000, 386.4000) - (331.2000, 393.3000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net22793
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (324.3000, 427.8000) - (331.2000, 434.7000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net20234
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (358.8000, 814.2000) - (365.7000, 821.1000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net22293
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (469.2000, 213.9000) - (476.1000, 220.8000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net22127
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (476.1000, 552.0000) - (483.0000, 558.9000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net22162
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (476.1000, 648.6000) - (483.0000, 655.5000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net22127
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (483.0000, 552.0000) - (489.9000, 558.9000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net22860
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (517.5000, 552.0000) - (524.4000, 558.9000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net22860
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (524.4000, 552.0000) - (531.3000, 558.9000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net22254
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (545.1000, 538.2000) - (552.0000, 545.1000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net22254
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (552.0000, 538.2000) - (558.9000, 545.1000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net21986
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (586.5000, 372.6000) - (593.4000, 379.5000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net21986
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (593.4000, 372.6000) - (600.3000, 379.5000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net21856
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (600.3000, 621.0000) - (607.2000, 627.9000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net22763
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (621.0000, 207.0000) - (627.9000, 213.9000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net21960
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (627.9000, 351.9000) - (634.8000, 358.8000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net19527
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (655.5000, 372.6000) - (662.4000, 379.5000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net19527
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (662.4000, 372.6000) - (669.3000, 379.5000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net20855
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (662.4000, 469.2000) - (669.3000, 476.1000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net21618
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (662.4000, 779.7000) - (669.3000, 786.6000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net20855
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (669.3000, 469.2000) - (676.2000, 476.1000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net21761
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (690.0000, 179.4000) - (696.9000, 186.3000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net21649
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (696.9000, 351.9000) - (703.8000, 358.8000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net20995
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (710.7000, 414.0000) - (717.6000, 420.9000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net20995
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (717.6000, 414.0000) - (724.5000, 420.9000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net20994
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (752.1000, 186.3000) - (759.0000, 193.2000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net20519
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (759.0000, 193.2000) - (765.9000, 200.1000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net18571
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (759.0000, 407.1000) - (765.9000, 414.0000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net20685
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (759.0000, 524.4000) - (765.9000, 531.3000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net20685
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (765.9000, 524.4000) - (772.8000, 531.3000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net22097
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (765.9000, 621.0000) - (772.8000, 627.9000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net20713
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (800.4000, 690.0000) - (807.3000, 696.9000) on Layer met5
+violation type: Horizontal congestion
+	srcs: net:net20262
+	comment: capacity:0 usage:0 congestion:1 (vias)
+	bbox = (814.2000, 227.7000) - (821.1000, 234.6000) on Layer met5

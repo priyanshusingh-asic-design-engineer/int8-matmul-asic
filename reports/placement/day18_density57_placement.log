@@ -1,0 +1,409 @@
+OpenROAD 26Q4-3723-ge545fa7c8a
+Features included (+) or not (-): -GPU +GUI
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ODB-0227] LEF file: /OpenROAD-flow-scripts/flow/platforms/sky130hd/lef/sky130_fd_sc_hd.tlef, created 13 layers, 25 vias
+[INFO ODB-0227] LEF file: /OpenROAD-flow-scripts/flow/platforms/sky130hd/lef/sky130_fd_sc_hd_merged.lef, created 441 library cells
+
+========== DAY18: 57% DENSITY PLACEMENT ==========
+[INFO GPL-0190] Using 2 of 4 threads for placement: one per core, SMT siblings idle.
+[INFO GPL-0001] ---- Initialize GPL Main Data Structures
+[INFO GPL-0002] DBU: 1000
+[INFO GPL-0003] SiteSize: (  0.460  2.720 ) um
+[INFO GPL-0004] CoreBBox: ( 10.120 10.880 ) ( 870.780 870.400 ) um
+[INFO GPL-0016] Core area:                  739754.483 um^2
+[INFO GPL-0036] Movable instances area:     359911.434 um^2
+[INFO GPL-0037] Total instances area:       372245.763 um^2
+[INFO GPL-0035] Pin density area adjust:     22463.825 um^2
+[INFO GPL-0032] ---- Initialize Region: Top-level
+[INFO GPL-0006] Number of instances:             53268
+[INFO GPL-0007] Movable instances:               43410
+[INFO GPL-0008] Fixed instances:                  9858
+[INFO GPL-0009] Dummy instances:                     0
+[INFO GPL-0010] Number of nets:                  43436
+[INFO GPL-0011] Number of pins:                 142605
+[INFO GPL-0012] Die BBox:       (  0.000  0.000 ) ( 880.855 880.855 ) um
+[INFO GPL-0013] Placement BBox: ( 10.120 10.880 ) ( 870.780 870.400 ) um
+[INFO GPL-0014] Region name: top-level.
+[INFO GPL-0015] Region area:                739754.483 um^2
+[INFO GPL-0017] Fixed instances area:        12334.330 um^2
+[INFO GPL-0018] Movable instances area:     382375.258 um^2
+[INFO GPL-0019] Utilization:                    52.566 %
+[INFO GPL-0020] Standard cells area:        382375.258 um^2
+[INFO GPL-0021] Large instances area:            0.000 um^2
+[INFO GPL-0005] ---- Execute Conjugate Gradient Initial Placement.
+[INFO GPL-0051] Source of initial instance position counters:
+	Odb location = 43410	Core center = 0	Region center = 0
+[InitialPlace]  Iter: 1 conjugate gradient residual: 0.03191954 HPWL: 1713168605
+[InitialPlace]  Iter: 2 conjugate gradient residual: 0.00034782 HPWL: 419445356
+[InitialPlace]  Iter: 3 conjugate gradient residual: 0.01035391 HPWL: 355336527
+[InitialPlace]  Iter: 4 conjugate gradient residual: 0.01261451 HPWL: 351968339
+[InitialPlace]  Iter: 5 conjugate gradient residual: 0.01358133 HPWL: 351640331
+[InitialPlace]  Iter: 6 conjugate gradient residual: 0.01615918 HPWL: 351374924
+[InitialPlace]  Iter: 7 conjugate gradient residual: 0.01556891 HPWL: 351366885
+[InitialPlace]  Iter: 8 conjugate gradient residual: 0.01612488 HPWL: 351139241
+[InitialPlace]  Iter: 9 conjugate gradient residual: 0.01547515 HPWL: 351135054
+[InitialPlace]  Iter: 10 conjugate gradient residual: 0.01581642 HPWL: 350944224
+[InitialPlace]  Iter: 11 conjugate gradient residual: 0.01516336 HPWL: 350957587
+[InitialPlace]  Iter: 12 conjugate gradient residual: 0.01419509 HPWL: 350723204
+[InitialPlace]  Iter: 13 conjugate gradient residual: 0.01261270 HPWL: 350683787
+[InitialPlace]  Iter: 14 conjugate gradient residual: 0.01344829 HPWL: 350503733
+[InitialPlace]  Iter: 15 conjugate gradient residual: 0.01281724 HPWL: 350520043
+[InitialPlace]  Iter: 16 conjugate gradient residual: 0.01196624 HPWL: 350317677
+[InitialPlace]  Iter: 17 conjugate gradient residual: 0.01067538 HPWL: 350330630
+[InitialPlace]  Iter: 18 conjugate gradient residual: 0.01037330 HPWL: 350138818
+[InitialPlace]  Iter: 19 conjugate gradient residual: 0.00887306 HPWL: 350162252
+[InitialPlace]  Iter: 20 conjugate gradient residual: 0.00797729 HPWL: 349973932
+[INFO GPL-0033] ---- Initialize Nesterov Region: Top-level
+[INFO GPL-0023] Placement target density:       0.5700
+[INFO GPL-0024] Movable insts average area:      8.808 um^2
+[INFO GPL-0025] Ideal bin area:                 15.453 um^2
+[INFO GPL-0026] Ideal bin count:                 47869
+[INFO GPL-0027] Total bin area:             739754.483 um^2
+[INFO GPL-0028] Bin count (X, Y):         128 ,    128
+[INFO GPL-0029] Bin size (W * H):       6.724 *  6.715 um
+[INFO GPL-0030] Number of bins:                  16384
+[INFO GPL-0084] ---- Execute Nesterov Global Placement.
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+        0 |   0.9971 |  8.691114e+04 |   +0.00% |  6.25e-17 |
+       10 |   0.9921 |  1.068296e+05 |  +22.92% |  1.02e-16 |
+       20 |   0.9915 |  1.131583e+05 |   +5.92% |  1.65e-16 |
+       30 |   0.9915 |  1.174324e+05 |   +3.78% |  2.69e-16 |
+       40 |   0.9911 |  1.230469e+05 |   +4.78% |  4.39e-16 |
+       50 |   0.9908 |  1.283505e+05 |   +4.31% |  7.14e-16 |
+       60 |   0.9905 |  1.325918e+05 |   +3.30% |  1.16e-15 |
+       70 |   0.9903 |  1.356087e+05 |   +2.28% |  1.89e-15 |
+       80 |   0.9901 |  1.371249e+05 |   +1.12% |  3.08e-15 |
+       90 |   0.9900 |  1.373638e+05 |   +0.17% |  5.02e-15 |
+      100 |   0.9900 |  1.368322e+05 |   -0.39% |  8.18e-15 |
+      110 |   0.9899 |  1.360510e+05 |   -0.57% |  1.33e-14 |
+      120 |   0.9897 |  1.355554e+05 |   -0.36% |  2.17e-14 |
+      130 |   0.9896 |  1.358540e+05 |   +0.22% |  3.53e-14 |
+      140 |   0.9896 |  1.374705e+05 |   +1.19% |  5.76e-14 |
+      150 |   0.9895 |  1.411522e+05 |   +2.68% |  9.37e-14 |
+      160 |   0.9892 |  1.482614e+05 |   +5.04% |  1.53e-13 |
+      170 |   0.9882 |  1.610099e+05 |   +8.60% |  2.48e-13 |
+      180 |   0.9864 |  1.812671e+05 |  +12.58% |  4.03e-13 |
+      190 |   0.9831 |  2.091882e+05 |  +15.40% |  6.55e-13 |
+      200 |   0.9780 |  2.439955e+05 |  +16.64% |  1.06e-12 |
+      210 |   0.9707 |  2.852681e+05 |  +16.92% |  1.72e-12 |
+      220 |   0.9605 |  3.337264e+05 |  +16.99% |  2.79e-12 |
+      230 |   0.9469 |  3.907447e+05 |  +17.09% |  4.52e-12 |
+      240 |   0.9292 |  4.581220e+05 |  +17.24% |  7.31e-12 |
+      250 |   0.9046 |  5.366858e+05 |  +17.15% |  1.18e-11 |
+      260 |   0.8739 |  6.234846e+05 |  +16.17% |  1.91e-11 |
+      270 |   0.8380 |  7.111222e+05 |  +14.06% |  3.08e-11 |
+      280 |   0.8000 |  7.925857e+05 |  +11.46% |  4.96e-11 |
+      290 |   0.7617 |  8.666104e+05 |   +9.34% |  8.02e-11 |
+      300 |   0.7207 |  9.346638e+05 |   +7.85% |  1.30e-10 |
+      310 |   0.6758 |  1.004715e+06 |   +7.49% |  2.10e-10 |
+[INFO GPL-0100] Timing-driven iteration 1/2, virtual: true.
+[INFO GPL-0101]    Iter: 320, overflow: 0.633, keep resizer changes at: 0, HPWL: 1073184447
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |     43436
+    final |     +0.3% |     143 |      66 |           163 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0034] Found 170 slew violations.
+[INFO RSZ-0039] Resized 143 instances.
+[INFO RSZ-0038] Inserted 66 buffers in 163 nets.
+   Iter   |    Area   | Removed | Inserted |   Pins
+          |           | Buffers | Buffers  | Remaining
+-------------------------------------------------------
+        0 |     +0.0% |       0 |        0 |     36580
+     3600 |     +0.0% |       0 |       10 |     32980
+     7200 |     +0.0% |       5 |       27 |     29380
+    10800 |     +0.1% |      25 |       58 |     25780
+    14400 |     +0.1% |      65 |      110 |     22180
+    18000 |     +0.2% |     110 |      177 |     18580
+    21600 |     +0.2% |     220 |      298 |     14980
+    25200 |     +0.1% |     369 |      416 |     11380
+    28800 |     -0.2% |     744 |      655 |      7780
+    32400 |     -3.2% |    2876 |     1555 |      4180
+    36000 |     -8.3% |    6678 |     2996 |       580
+    final |     -8.7% |    6858 |     3009 |         0
+-------------------------------------------------------
+[INFO GPL-0106] Timing-driven: worst slack 1.2989156e-09
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      320 |   0.6282 |  1.080876e+06 |   +7.58% |  3.39e-10 |
+[INFO GPL-0038] Routability snapshot saved at iter = 329
+      328 |   0.5949 |  1.140015e+06 |          |           |
+      330 |   0.5845 |  1.157788e+06 |   +7.12% |  5.47e-10 |
+      340 |   0.5341 |  1.264149e+06 |   +9.19% |  8.81e-10 |
+      350 |   0.4950 |  1.335224e+06 |   +5.62% |  1.42e-09 |
+      360 |   0.4631 |  1.407896e+06 |   +5.44% |  2.30e-09 |
+      370 |   0.4334 |  1.440961e+06 |   +2.35% |  3.73e-09 |
+      380 |   0.4033 |  1.390608e+06 |   -3.49% |  6.07e-09 |
+      390 |   0.3654 |  1.424814e+06 |   +2.46% |  9.86e-09 |
+      400 |   0.3262 |  1.437624e+06 |   +0.90% |  1.54e-08 |
+[WARNING GRT-0281] Net clk has a large fanout of 2377 terminals.
+[INFO GPL-0040] Routability pass 1: weighted congestion 1.3465 (target 1.0100), 342 of 11194 actionable tiles overflowed (3.1%).
+[INFO GPL-0048] Congestion improved on previous minimum (1e+30); updating minimum.
+[INFO GPL-0086] Inflation +15359.682 um^2 (+4.02% of movable), 4.02% of the 30.00% budget spent; target density 0.5700.
+[INFO GPL-0087] Routability end iteration: increase inflation and revert back to snapshot.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      410 |   0.6046 |  1.148617e+06 |   +0.00% |  5.22e-10 |
+      420 |   0.5409 |  1.278602e+06 |  +11.32% |  7.60e-10 |
+      430 |   0.5097 |  1.353674e+06 |   +5.87% |  1.11e-09 |
+      440 |   0.4866 |  1.413004e+06 |   +4.38% |  1.63e-09 |
+      450 |   0.4679 |  1.440285e+06 |   +1.93% |  2.39e-09 |
+      460 |   0.4433 |  1.403829e+06 |   -2.53% |  3.53e-09 |
+      470 |   0.4158 |  1.403823e+06 |   -0.00% |  5.19e-09 |
+      480 |   0.3863 |  1.441044e+06 |   +2.65% |  7.62e-09 |
+      490 |   0.3503 |  1.457776e+06 |   +1.16% |  1.12e-08 |
+      500 |   0.3221 |  1.433483e+06 |   -1.67% |  1.65e-08 |
+[INFO GPL-0040] Routability pass 2: weighted congestion 1.0938 (target 1.0100), 101 of 11495 actionable tiles overflowed (0.9%).
+[INFO GPL-0048] Congestion improved on previous minimum (1.347); updating minimum.
+[INFO GPL-0086] Inflation +2333.368 um^2 (+0.59% of movable), 4.63% of the 30.00% budget spent; target density 0.5700.
+[INFO GPL-0087] Routability end iteration: increase inflation and revert back to snapshot.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      510 |   0.6012 |  1.156347e+06 |   +0.00% |  5.42e-10 |
+      520 |   0.5369 |  1.291885e+06 |  +11.72% |  7.89e-10 |
+      530 |   0.5070 |  1.367942e+06 |   +5.89% |  1.15e-09 |
+      540 |   0.4843 |  1.427637e+06 |   +4.36% |  1.69e-09 |
+      550 |   0.4662 |  1.445431e+06 |   +1.25% |  2.49e-09 |
+      560 |   0.4404 |  1.404200e+06 |   -2.85% |  3.66e-09 |
+      570 |   0.4118 |  1.413535e+06 |   +0.66% |  5.39e-09 |
+      580 |   0.3839 |  1.451029e+06 |   +2.65% |  7.92e-09 |
+      590 |   0.3478 |  1.463857e+06 |   +0.88% |  1.16e-08 |
+      600 |   0.3209 |  1.438459e+06 |   -1.73% |  1.72e-08 |
+[INFO GPL-0040] Routability pass 3: weighted congestion 1.0755 (target 1.0100), 90 of 11579 actionable tiles overflowed (0.8%).
+[INFO GPL-0048] Congestion improved on previous minimum (1.094); updating minimum.
+[INFO GPL-0086] Inflation +1834.742 um^2 (+0.46% of movable), 5.11% of the 30.00% budget spent; target density 0.5700.
+[INFO GPL-0087] Routability end iteration: increase inflation and revert back to snapshot.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      610 |   0.5964 |  1.168686e+06 |   +0.00% |  5.63e-10 |
+      620 |   0.5321 |  1.306384e+06 |  +11.78% |  8.20e-10 |
+      630 |   0.5047 |  1.383360e+06 |   +5.89% |  1.20e-09 |
+      640 |   0.4828 |  1.440424e+06 |   +4.13% |  1.76e-09 |
+      650 |   0.4637 |  1.449450e+06 |   +0.63% |  2.58e-09 |
+      660 |   0.4375 |  1.405582e+06 |   -3.03% |  3.81e-09 |
+      670 |   0.4094 |  1.422414e+06 |   +1.20% |  5.60e-09 |
+      680 |   0.3804 |  1.459835e+06 |   +2.63% |  8.22e-09 |
+      690 |   0.3447 |  1.468156e+06 |   +0.57% |  1.21e-08 |
+      700 |   0.3187 |  1.443697e+06 |   -1.67% |  1.78e-08 |
+[INFO GPL-0040] Routability pass 4: weighted congestion 1.0745 (target 1.0100), 87 of 11627 actionable tiles overflowed (0.7%).
+[INFO GPL-0049] No improvement on minimum (1.0755); consecutive non-improvement count: 1.
+[INFO GPL-0086] Inflation +2228.812 um^2 (+0.55% of movable), 5.69% of the 30.00% budget spent; target density 0.5700.
+[INFO GPL-0087] Routability end iteration: increase inflation and revert back to snapshot.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      710 |   0.5908 |  1.188854e+06 |   +0.00% |  5.84e-10 |
+      720 |   0.5281 |  1.320464e+06 |  +11.07% |  8.50e-10 |
+      730 |   0.5019 |  1.398463e+06 |   +5.91% |  1.24e-09 |
+      740 |   0.4815 |  1.453036e+06 |   +3.90% |  1.82e-09 |
+      750 |   0.4623 |  1.453036e+06 |   +0.00% |  2.68e-09 |
+      760 |   0.4356 |  1.408907e+06 |   -3.04% |  3.95e-09 |
+      770 |   0.4066 |  1.433175e+06 |   +1.72% |  5.81e-09 |
+      780 |   0.3766 |  1.469496e+06 |   +2.53% |  8.53e-09 |
+      790 |   0.3416 |  1.472111e+06 |   +0.18% |  1.26e-08 |
+      800 |   0.3160 |  1.451388e+06 |   -1.41% |  1.85e-08 |
+[INFO GPL-0040] Routability pass 5: weighted congestion 1.0610 (target 1.0100), 81 of 11720 actionable tiles overflowed (0.7%).
+[INFO GPL-0048] Congestion improved on previous minimum (1.076); updating minimum.
+[INFO GPL-0086] Inflation +1839.014 um^2 (+0.46% of movable), 6.17% of the 30.00% budget spent; target density 0.5700.
+[INFO GPL-0087] Routability end iteration: increase inflation and revert back to snapshot.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      810 |   0.5840 |  1.210131e+06 |   +0.00% |  6.06e-10 |
+      820 |   0.5250 |  1.336018e+06 |  +10.40% |  8.83e-10 |
+      830 |   0.4985 |  1.413212e+06 |   +5.78% |  1.29e-09 |
+      840 |   0.4808 |  1.463691e+06 |   +3.57% |  1.89e-09 |
+      850 |   0.4597 |  1.455107e+06 |   -0.59% |  2.79e-09 |
+      860 |   0.4340 |  1.412592e+06 |   -2.92% |  4.11e-09 |
+      870 |   0.4041 |  1.443797e+06 |   +2.21% |  6.04e-09 |
+      880 |   0.3742 |  1.479320e+06 |   +2.46% |  8.86e-09 |
+      890 |   0.3387 |  1.474696e+06 |   -0.31% |  1.30e-08 |
+      900 |   0.3131 |  1.458526e+06 |   -1.10% |  1.92e-08 |
+[INFO GPL-0040] Routability pass 6: weighted congestion 1.0666 (target 1.0100), 84 of 11795 actionable tiles overflowed (0.7%).
+[INFO GPL-0049] No improvement on minimum (1.0610); consecutive non-improvement count: 1.
+[INFO GPL-0086] Inflation +1891.307 um^2 (+0.47% of movable), 6.67% of the 30.00% budget spent; target density 0.5700.
+[INFO GPL-0087] Routability end iteration: increase inflation and revert back to snapshot.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      910 |   0.5761 |  1.227856e+06 |   +0.00% |  6.29e-10 |
+      920 |   0.5206 |  1.349887e+06 |   +9.94% |  9.17e-10 |
+      930 |   0.4957 |  1.427437e+06 |   +5.74% |  1.34e-09 |
+      940 |   0.4791 |  1.473533e+06 |   +3.23% |  1.97e-09 |
+      950 |   0.4565 |  1.456389e+06 |   -1.16% |  2.90e-09 |
+      960 |   0.4307 |  1.418067e+06 |   -2.63% |  4.27e-09 |
+      970 |   0.4011 |  1.454278e+06 |   +2.55% |  6.27e-09 |
+      980 |   0.3687 |  1.488486e+06 |   +2.35% |  9.20e-09 |
+      990 |   0.3362 |  1.477376e+06 |   -0.75% |  1.36e-08 |
+     1000 |   0.3091 |  1.466355e+06 |   -0.75% |  2.00e-08 |
+[INFO GPL-0040] Routability pass 7: weighted congestion 1.0554 (target 1.0100), 74 of 11841 actionable tiles overflowed (0.6%).
+[INFO GPL-0048] Congestion improved on previous minimum (1.061); updating minimum.
+[INFO GPL-0086] Inflation +1576.255 um^2 (+0.39% of movable), 7.08% of the 30.00% budget spent; target density 0.5700.
+[INFO GPL-0087] Routability end iteration: increase inflation and revert back to snapshot.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+     1010 |   0.5683 |  1.247065e+06 |   +0.00% |  6.53e-10 |
+     1020 |   0.5178 |  1.365329e+06 |   +9.48% |  9.52e-10 |
+     1030 |   0.4927 |  1.442258e+06 |   +5.63% |  1.39e-09 |
+     1040 |   0.4782 |  1.482118e+06 |   +2.76% |  2.04e-09 |
+     1050 |   0.4551 |  1.456237e+06 |   -1.75% |  3.01e-09 |
+     1060 |   0.4285 |  1.423583e+06 |   -2.24% |  4.43e-09 |
+     1070 |   0.3985 |  1.464857e+06 |   +2.90% |  6.51e-09 |
+     1080 |   0.3657 |  1.496196e+06 |   +2.14% |  9.56e-09 |
+     1090 |   0.3339 |  1.479510e+06 |   -1.12% |  1.41e-08 |
+     1100 |   0.3064 |  1.473689e+06 |   -0.39% |  2.07e-08 |
+[INFO GPL-0040] Routability pass 8: weighted congestion 1.0427 (target 1.0100), 67 of 11866 actionable tiles overflowed (0.6%).
+[INFO GPL-0048] Congestion improved on previous minimum (1.055); updating minimum.
+[INFO GPL-0086] Inflation +1331.100 um^2 (+0.33% of movable), 7.43% of the 30.00% budget spent; target density 0.5700.
+[INFO GPL-0087] Routability end iteration: increase inflation and revert back to snapshot.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+     1110 |   0.5604 |  1.265122e+06 |   +0.00% |  6.78e-10 |
+     1120 |   0.5148 |  1.377679e+06 |   +8.90% |  9.88e-10 |
+     1130 |   0.4905 |  1.454625e+06 |   +5.59% |  1.45e-09 |
+     1140 |   0.4758 |  1.488709e+06 |   +2.34% |  2.12e-09 |
+     1150 |   0.4526 |  1.455538e+06 |   -2.23% |  3.13e-09 |
+     1160 |   0.4261 |  1.429122e+06 |   -1.81% |  4.60e-09 |
+     1170 |   0.3955 |  1.474273e+06 |   +3.16% |  6.76e-09 |
+     1180 |   0.3613 |  1.502463e+06 |   +1.91% |  9.93e-09 |
+     1190 |   0.3321 |  1.481578e+06 |   -1.39% |  1.46e-08 |
+     1200 |   0.3033 |  1.480810e+06 |   -0.05% |  2.15e-08 |
+[INFO GPL-0040] Routability pass 9: weighted congestion 1.0255 (target 1.0100), 47 of 11910 actionable tiles overflowed (0.4%).
+[INFO GPL-0048] Congestion improved on previous minimum (1.043); updating minimum.
+[INFO GPL-0086] Inflation +1011.778 um^2 (+0.25% of movable), 7.69% of the 30.00% budget spent; target density 0.5700.
+[INFO GPL-0087] Routability end iteration: increase inflation and revert back to snapshot.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+     1210 |   0.5524 |  1.283626e+06 |   +0.00% |  7.03e-10 |
+     1220 |   0.5129 |  1.391346e+06 |   +8.39% |  1.03e-09 |
+     1230 |   0.4879 |  1.466347e+06 |   +5.39% |  1.50e-09 |
+     1240 |   0.4749 |  1.492849e+06 |   +1.81% |  2.20e-09 |
+     1250 |   0.4508 |  1.453928e+06 |   -2.61% |  3.25e-09 |
+     1260 |   0.4224 |  1.435366e+06 |   -1.28% |  4.78e-09 |
+     1270 |   0.3922 |  1.483373e+06 |   +3.34% |  7.02e-09 |
+     1280 |   0.3593 |  1.506629e+06 |   +1.57% |  1.03e-08 |
+     1290 |   0.3301 |  1.482378e+06 |   -1.61% |  1.52e-08 |
+     1300 |   0.3001 |  1.487565e+06 |   +0.35% |  2.24e-08 |
+[INFO GPL-0040] Routability pass 10: weighted congestion 1.0244 (target 1.0100), 44 of 11949 actionable tiles overflowed (0.4%).
+[INFO GPL-0049] No improvement on minimum (1.0255); consecutive non-improvement count: 1.
+[INFO GPL-0086] Inflation +909.594 um^2 (+0.22% of movable), 7.93% of the 30.00% budget spent; target density 0.5700.
+[INFO GPL-0087] Routability end iteration: increase inflation and revert back to snapshot.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+     1310 |   0.5523 |  1.285679e+06 |   +0.00% |  7.03e-10 |
+     1320 |   0.5129 |  1.394896e+06 |   +8.49% |  1.03e-09 |
+     1330 |   0.4878 |  1.471022e+06 |   +5.46% |  1.50e-09 |
+     1340 |   0.4750 |  1.496981e+06 |   +1.76% |  2.20e-09 |
+     1350 |   0.4512 |  1.457164e+06 |   -2.66% |  3.25e-09 |
+     1360 |   0.4225 |  1.438627e+06 |   -1.27% |  4.78e-09 |
+     1370 |   0.3920 |  1.486693e+06 |   +3.34% |  7.02e-09 |
+     1380 |   0.3593 |  1.510719e+06 |   +1.62% |  1.03e-08 |
+     1390 |   0.3298 |  1.486334e+06 |   -1.61% |  1.52e-08 |
+     1400 |   0.3003 |  1.491441e+06 |   +0.34% |  2.24e-08 |
+[INFO GPL-0040] Routability pass 11: weighted congestion 1.0053 (target 1.0100), 38 of 11924 actionable tiles overflowed (0.3%).
+[INFO GPL-0050] Weighted routing congestion is lower than target routing congestion(1.0100), end routability optimization.
+[INFO GPL-0090] Routability finished. Target routing congestion achieved succesfully.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+     1410 |   0.2625 |  1.496486e+06 |   +0.34% |  3.29e-08 |
+     1420 |   0.2328 |  1.489013e+06 |   -0.50% |  4.85e-08 |
+     1430 |   0.2026 |  1.493312e+06 |   +0.29% |  7.14e-08 |
+[INFO GPL-0100] Timing-driven iteration 2/2, virtual: true.
+[INFO GPL-0101]    Iter: 1434, overflow: 0.194, keep resizer changes at: 0, HPWL: 1492671989
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |     43436
+    final |     +0.8% |     298 |     272 |           386 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0034] Found 398 slew violations.
+[INFO RSZ-0036] Found 2 capacitance violations.
+[INFO RSZ-0039] Resized 298 instances.
+[INFO RSZ-0038] Inserted 272 buffers in 386 nets.
+   Iter   |    Area   | Removed | Inserted |   Pins
+          |           | Buffers | Buffers  | Remaining
+-------------------------------------------------------
+        0 |     +0.0% |       0 |        0 |     36580
+     3600 |     +0.0% |       0 |       15 |     32980
+     7200 |     +0.1% |       7 |       43 |     29380
+    10800 |     +0.1% |      27 |       83 |     25780
+    14400 |     +0.2% |      67 |      145 |     22180
+    18000 |     +0.2% |     110 |      200 |     18580
+    21600 |     +0.2% |     219 |      304 |     14980
+    25200 |     +0.1% |     369 |      416 |     11380
+    28800 |     -0.1% |     749 |      673 |      7780
+    32400 |     -2.6% |    2900 |     1739 |      4180
+    36000 |     -6.7% |    6864 |     3685 |       580
+    final |     -6.7% |    7048 |     3900 |         0
+-------------------------------------------------------
+[WARNING RSZ-2034] 2 RebufferMt planning warnings on worker threads were not logged: RSZ-2005 x2. Run with set_thread_count 1 to log them.
+[INFO GPL-0106] Timing-driven: worst slack 1.2430392e-09
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+     1440 |   0.1791 |  1.494863e+06 |   +0.10% |  1.05e-07 |
+     1450 |   0.1554 |  1.497612e+06 |   +0.18% |  1.55e-07 |
+     1460 |   0.1353 |  1.498924e+06 |   +0.09% |  2.28e-07 |
+     1470 |   0.1177 |  1.499483e+06 |   +0.04% |  3.36e-07 |
+     1480 |   0.1009 |  1.500434e+06 |   +0.06% |  4.95e-07 |
+     1481 |   0.0992 |  1.500599e+06 |          |  5.35e-07 |
+---------------------------------------------------------------
+[INFO GPL-1001] Global placement finished at iteration 1481
+[INFO GPL-1017] Routability mode iteration count: 1073
+[INFO GPL-1005] Routability final weighted congestion: 0.9897
+[INFO GPL-1002] Placed Cell Area            412690.9081
+[INFO GPL-1003] Available Free Area         727420.1536
+[INFO GPL-1004] Minimum Feasible Density        0.5300 (cell_area / free_area)
+[INFO GPL-1006]   Suggested Target Densities:
+[INFO GPL-1007]     - For 90% usage of free space: 0.6304
+[INFO GPL-1008]     - For 80% usage of free space: 0.7092
+[INFO GPL-1011] Original area (um^2): 382375.26
+[INFO GPL-1012] Total routability artificial inflation: 30315.65 (+7.93%)
+[INFO GPL-1013] Total timing-driven delta area: 0.00 (+0.00%)
+[INFO GPL-1014] Final placement area: 412690.91 (+7.93%)
+[INFO GPL-1018] Final HPWL (um): 1500624.03
+
+========== GLOBAL PLACEMENT TIMING ==========
+worst slack max -0.46
+tns max -1.60
+worst slack min 0.37
+tns min 0.00
+
+========== DAY18 DETAILED PLACEMENT ==========
+[INFO DPL-0006] Core area: 739754.48 um^2
+[INFO DPL-0007] Movable instances area: 359911.43 um^2
+[INFO DPL-0008] Fixed instances area within core: 12334.33 um^2
+[INFO DPL-0009] Utilization: 50.3%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 53268 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |      11365 |      3161 |      8177
+        1 |         24 |        10 |        14
+        2 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 2.
+[INFO DPL-0500] Runtime: 1.13s
+Detailed Placement Analysis
+---------------------------------
+legalizer            negotiation
+total moves               45034
+total displacement     118295.9 u
+average displacement        2.2 u
+max displacement           14.1 u
+original HPWL         1500624.0 u
+legalized HPWL        1574214.1 u
+delta HPWL                    5 %
+
+
+========== DETAILED PLACEMENT TIMING ==========
+worst slack max -0.51
+tns max -2.66
+worst slack min 0.38
+tns min 0.00
+
+Day18 density optimization completed.

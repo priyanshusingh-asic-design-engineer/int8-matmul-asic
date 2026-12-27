@@ -1,0 +1,193 @@
+OpenROAD 26Q4-3723-ge545fa7c8a
+Features included (+) or not (-): -GPU +GUI
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ODB-0227] LEF file: /OpenROAD-flow-scripts/flow/platforms/sky130hd/lef/sky130_fd_sc_hd.tlef, created 13 layers, 25 vias
+[INFO ODB-0227] LEF file: /OpenROAD-flow-scripts/flow/platforms/sky130hd/lef/sky130_fd_sc_hd_merged.lef, created 441 library cells
+Removed verified orphaned zero_ net.
+[INFO DRT-0149] Reading tech and libs.
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+
+Units:                1000
+Number of layers:     13
+Number of macros:     441
+Number of vias:       29
+Number of viarulegen: 25
+
+[INFO DRT-0150] Reading design.
+[WARNING DRT-0120] Large net clk has 2377 pins which may impact routing performance. Consider optimization.
+
+Design:                   int8_matmul_accel
+Die area:                 ( 0 0 ) ( 880855 880855 )
+Number of track patterns: 12
+Number of DEF vias:       0
+Number of components:     53268
+Number of terminals:      64
+Number of snets:          2
+Number of nets:           43436
+
+[INFO DRT-0167] List of default vias:
+  Layer via
+    default via: M1M2_PR
+  Layer via2
+    default via: M2M3_PR
+  Layer via3
+    default via: M3M4_PR
+  Layer via4
+    default via: M4M5_PR
+[INFO DRT-0162] Library cell analysis.
+[INFO DRT-0163] Instance analysis.
+[INFO DRT-0164] Number of unique instances = 339.
+[INFO DRT-0168] Init region query.
+[INFO DRT-0024]   Complete FR_MASTERSLICE.
+[INFO DRT-0024]   Complete Fr_VIA.
+[INFO DRT-0024]   Complete li1.
+[INFO DRT-0024]   Complete mcon.
+[INFO DRT-0024]   Complete met1.
+[INFO DRT-0024]   Complete via.
+[INFO DRT-0024]   Complete met2.
+[INFO DRT-0024]   Complete via2.
+[INFO DRT-0024]   Complete met3.
+[INFO DRT-0024]   Complete via3.
+[INFO DRT-0024]   Complete met4.
+[INFO DRT-0024]   Complete via4.
+[INFO DRT-0024]   Complete met5.
+[INFO DRT-0033] FR_MASTERSLICE shape region query size = 0.
+[INFO DRT-0033] FR_VIA shape region query size = 0.
+[INFO DRT-0033] li1 shape region query size = 1152670.
+[INFO DRT-0033] mcon shape region query size = 617817.
+[INFO DRT-0033] met1 shape region query size = 148402.
+[INFO DRT-0033] via shape region query size = 50320.
+[INFO DRT-0033] met2 shape region query size = 30159.
+[INFO DRT-0033] via2 shape region query size = 40334.
+[INFO DRT-0033] met3 shape region query size = 30241.
+[INFO DRT-0033] via3 shape region query size = 40398.
+[INFO DRT-0033] met4 shape region query size = 12261.
+[INFO DRT-0033] via4 shape region query size = 2084.
+[INFO DRT-0033] met5 shape region query size = 2370.
+[INFO DRT-0165] Start pin access.
+[INFO DRT-0076]   Complete 1000 pins.
+[INFO DRT-0076]   Complete 2000 pins.
+[INFO DRT-0078]   Complete 2739 pins.
+[INFO DRT-0079]   Complete 100 unique inst patterns.
+[INFO DRT-0079]   Complete 200 unique inst patterns.
+[INFO DRT-0079]   Complete 300 unique inst patterns.
+[INFO DRT-0081]   Complete 339 unique inst patterns.
+[INFO DRT-0082]   Complete 10000 groups.
+[INFO DRT-0082]   Complete 20000 groups.
+[INFO DRT-0084]   Complete 28786 groups.
+#scanned instances     = 53268
+#unique  instances     = 339
+#stdCellGenAp          = 10185
+#stdCellValidPlanarAp  = 285
+#stdCellValidViaAp     = 7660
+#stdCellPinNoAp        = 0
+#stdCellPinCnt         = 142543
+#instTermValidViaApCnt = 0
+#macroGenAp            = 0
+#macroValidPlanarAp    = 0
+#macroValidViaAp       = 0
+#macroNoAp             = 0
+[INFO DRT-0166] Complete pin access.
+[INFO DRT-0267] cpu time = 00:06:01, elapsed time = 00:01:31, memory = 376.16 (MB), peak = 388.21 (MB)
+[INFO GRT-0020] Min routing layer: met1
+[INFO GRT-0021] Max routing layer: met5
+[INFO GRT-0022] Global adjustment: 0%
+[INFO GRT-0023] Grid origin: (0, 0)
+[INFO GRT-0088] Layer li1     Track-Pitch = 0.4600  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met1    Track-Pitch = 0.3400  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met2    Track-Pitch = 0.4600  line-2-Via Pitch: 0.3500
+[INFO GRT-0088] Layer met3    Track-Pitch = 0.6800  line-2-Via Pitch: 0.6150
+[INFO GRT-0088] Layer met4    Track-Pitch = 0.9200  line-2-Via Pitch: 1.0400
+[INFO GRT-0088] Layer met5    Track-Pitch = 3.4000  line-2-Via Pitch: 3.1100
+[INFO GRT-0003] Macros: 0
+[INFO GRT-0004] Blockages: 53885
+[INFO GRT-0019] Found 1 clock nets.
+[WARNING GRT-0281] Net clk has a large fanout of 2377 terminals.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 2377
+Design statistics
+Nets:                43436
+Special nets:        2
+Routing layers:      6
+
+[INFO GRT-0053] Routing resources analysis:
+          Routing      Original      Derated      Resource
+Layer     Direction    Resources     Resources    Reduction (%)
+---------------------------------------------------------------
+li1        Vertical            0             0          0.00%
+met1       Horizontal     240787        216708          10.00%
+met2       Vertical       227436        204693          10.00%
+met3       Horizontal     153630        138267          10.00%
+met4       Vertical        98682         88814          10.00%
+met5       Horizontal      16761         15950          4.84%
+---------------------------------------------------------------
+
+Stage 1: Pattern routing.
+Stage 2: Re-route of nets with negative slack.
+Stage 3: Pattern routing with detours.
+Stage 4: Maze routing on sparsified graph.
+Stage 5: Iterative rip-up and re-route.
+[WARNING GRT-0118] Iterative RRR finished with congestion remaining (15).
+Routing statistics
+Wire length:           5093764
+Total via count:       209385
+Total congestion:      14.82
+Min resource:          -0.41
+Bottleneck:            (5, 11, 24)
+[INFO GRT-0130] CUGR congestion report:
+Layer   Dir     Resource     Wire Dmd      Via Dmd    Total Dmd  Usage (%)   Wire Ovf    Via Ovf  Max Edge Ovf
+--------------------------------------------------------------------------------------------------------------
+li1       V         0.00         0.00         0.00         0.00       0.00       0.00       0.00          0.00
+met1      H    216708.21     84532.00     10913.81     95445.81      44.04       0.00       0.00          0.00
+met2      V    204692.75     94098.00      7855.30    101953.30      49.81       0.00       0.00          0.00
+met3      H    138266.58     40523.00      1607.36     42130.36      30.47       0.00       0.00          0.00
+met4      V     88814.11     30201.00       848.79     31049.79      34.96       0.00       0.00          0.00
+met5      H     15949.68      1554.00       167.93      1721.93      10.80       0.00      14.82          0.41
+--------------------------------------------------------------------------------------------------------------
+Total          664431.33    250908.00     21393.19    272301.19      40.98       0.00      14.82          0.41
+[INFO GRT-0018] Total wirelength: 2348622 um
+[INFO GRT-0014] Routed nets: 43436
+[WARNING GRT-0115] Global routing finished with congestion. Check the congestion regions in the DRC Viewer.
+[INFO GRT-0303] Global routing runtime = 00:00:14
+
+========== DAY18 DENSITY57 CONGESTION ==========
+[INFO GRT-0130] CUGR congestion report:
+Layer   Dir     Resource     Wire Dmd      Via Dmd    Total Dmd  Usage (%)   Wire Ovf    Via Ovf  Max Edge Ovf
+--------------------------------------------------------------------------------------------------------------
+li1       V         0.00         0.00         0.00         0.00       0.00       0.00       0.00          0.00
+met1      H    216708.21     84532.00     10913.81     95445.81      44.04       0.00       0.00          0.00
+met2      V    204692.75     94098.00      7855.30    101953.30      49.81       0.00       0.00          0.00
+met3      H    138266.58     40523.00      1607.36     42130.36      30.47       0.00       0.00          0.00
+met4      V     88814.11     30201.00       848.79     31049.79      34.96       0.00       0.00          0.00
+met5      H     15949.68      1554.00       167.93      1721.93      10.80       0.00      14.82          0.41
+--------------------------------------------------------------------------------------------------------------
+Total          664431.33    250908.00     21393.19    272301.19      40.98       0.00      14.82          0.41
+
+========== DAY18 DENSITY57 WIRE LENGTH ==========
+[INFO GRT-0278] Global route wire length by layer:
+Layer    Wire length  Percentage
+--------------------------------
+met1    583464.00um    33%
+met2    649497.00um    37%
+met3    279657.00um    16%
+met4    208386.90um    12%
+met5    10722.60um     0%
+--------------------------------
+
+========== DAY18 DENSITY57 TIMING ==========
+worst slack max -0.51
+tns max -3.14
+worst slack min 0.37
+tns min 0.00
+
+Day18 density57 global routing completed.
