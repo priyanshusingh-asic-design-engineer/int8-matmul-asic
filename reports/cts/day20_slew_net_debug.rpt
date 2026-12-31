@@ -1,0 +1,468 @@
+
+============================================
+VIOLATING PIN: wire17876/A
+============================================
+Pin full name: wire17876/A
+Pin direction: input
+Cell instance: wire17876
+Cell master:   sky130_fd_sc_hd__buf_1
+Max rise slew: 0.549826
+Max fall slew: 0.176397
+Connected net: _29650_
+Total connected pins: 2
+Driver count:         1
+Sink count:           1
+
+DRIVER INFORMATION:
+  Driver pin: _66478_/Y
+  Driver master: sky130_fd_sc_hd__a222oi_1
+
+CONNECTED NET REPORT:
+
+============================================
+VIOLATING PIN: _66478_/Y
+============================================
+Pin full name: _66478_/Y
+Pin direction: output
+Cell instance: _66478_
+Cell master:   sky130_fd_sc_hd__a222oi_1
+Max rise slew: 0.549824
+Max fall slew: 0.176396
+Connected net: _29650_
+Net connectivity already reported above.
+
+============================================
+VIOLATING PIN: _66633_/Y
+============================================
+Pin full name: _66633_/Y
+Pin direction: output
+Cell instance: _66633_
+Cell master:   sky130_fd_sc_hd__a222oi_1
+Max rise slew: 0.543219
+Max fall slew: 0.137713
+Connected net: _29800_
+Total connected pins: 2
+Driver count:         1
+Sink count:           1
+
+DRIVER INFORMATION:
+  Driver pin: _66633_/Y
+  Driver master: sky130_fd_sc_hd__a222oi_1
+
+CONNECTED NET REPORT:
+
+============================================
+VIOLATING PIN: _66660_/A2
+============================================
+Pin full name: _66660_/A2
+Pin direction: input
+Cell instance: _66660_
+Cell master:   sky130_fd_sc_hd__a31oi_4
+Max rise slew: 0.543219
+Max fall slew: 0.137713
+Connected net: _29800_
+Net connectivity already reported above.
+
+============================================
+VIOLATING PIN: _59809_/A
+============================================
+Pin full name: _59809_/A
+Pin direction: input
+Cell instance: _59809_
+Cell master:   sky130_fd_sc_hd__xnor2_1
+Max rise slew: 0.541986
+Max fall slew: 0.140494
+Connected net: _24207_
+Total connected pins: 3
+Driver count:         1
+Sink count:           2
+
+DRIVER INFORMATION:
+  Driver pin: _59750_/Y
+  Driver master: sky130_fd_sc_hd__o32ai_1
+
+CONNECTED NET REPORT:
+
+============================================
+VIOLATING PIN: _59752_/A1
+============================================
+Pin full name: _59752_/A1
+Pin direction: input
+Cell instance: _59752_
+Cell master:   sky130_fd_sc_hd__a21oi_1
+Max rise slew: 0.541985
+Max fall slew: 0.140494
+Connected net: _24207_
+Net connectivity already reported above.
+
+============================================
+VIOLATING PIN: _59750_/Y
+============================================
+Pin full name: _59750_/Y
+Pin direction: output
+Cell instance: _59750_
+Cell master:   sky130_fd_sc_hd__o32ai_1
+Max rise slew: 0.541984
+Max fall slew: 0.140494
+Connected net: _24207_
+Net connectivity already reported above.
+
+============================================
+VIOLATING PIN: wire17691/A
+============================================
+Pin full name: wire17691/A
+Pin direction: input
+Cell instance: wire17691
+Cell master:   sky130_fd_sc_hd__buf_1
+Max rise slew: 0.538630
+Max fall slew: 0.148160
+Connected net: _29771_
+Total connected pins: 2
+Driver count:         1
+Sink count:           1
+
+DRIVER INFORMATION:
+  Driver pin: _66603_/Y
+  Driver master: sky130_fd_sc_hd__a222oi_1
+
+CONNECTED NET REPORT:
+
+============================================
+VIOLATING PIN: _66603_/Y
+============================================
+Pin full name: _66603_/Y
+Pin direction: output
+Cell instance: _66603_
+Cell master:   sky130_fd_sc_hd__a222oi_1
+Max rise slew: 0.538628
+Max fall slew: 0.148159
+Connected net: _29771_
+Net connectivity already reported above.
+
+============================================
+VIOLATING PIN: _62604_/A1
+============================================
+Pin full name: _62604_/A1
+Pin direction: input
+Cell instance: _62604_
+Cell master:   sky130_fd_sc_hd__a21oi_1
+Max rise slew: 0.527562
+Max fall slew: 0.232792
+Connected net: _26920_
+Total connected pins: 4
+Driver count:         1
+Sink count:           3
+
+DRIVER INFORMATION:
+  Driver pin: _62571_/Y
+  Driver master: sky130_fd_sc_hd__o21ai_0
+
+CONNECTED NET REPORT:
+
+============================================
+VIOLATING PIN: _62572_/A2
+============================================
+Pin full name: _62572_/A2
+Pin direction: input
+Cell instance: _62572_
+Cell master:   sky130_fd_sc_hd__o21ai_0
+Max rise slew: 0.527562
+Max fall slew: 0.232792
+Connected net: _26920_
+Net connectivity already reported above.
+
+============================================
+VIOLATING PIN: _62603_/A1
+============================================
+Pin full name: _62603_/A1
+Pin direction: input
+Cell instance: _62603_
+Cell master:   sky130_fd_sc_hd__o21ai_0
+Max rise slew: 0.527561
+Max fall slew: 0.232791
+Connected net: _26920_
+Net connectivity already reported above.
+
+============================================
+VIOLATING PIN: _62571_/Y
+============================================
+Pin full name: _62571_/Y
+Pin direction: output
+Cell instance: _62571_
+Cell master:   sky130_fd_sc_hd__o21ai_0
+Max rise slew: 0.527559
+Max fall slew: 0.232786
+Connected net: _26920_
+Net connectivity already reported above.
+
+============================================
+VIOLATING PIN: _66508_/A
+============================================
+Pin full name: _66508_/A
+Pin direction: input
+Cell instance: _66508_
+Cell master:   sky130_fd_sc_hd__nand4_1
+Max rise slew: 0.524119
+Max fall slew: 0.194659
+Connected net: _29664_
+Total connected pins: 2
+Driver count:         1
+Sink count:           1
+
+DRIVER INFORMATION:
+  Driver pin: _66493_/Y
+  Driver master: sky130_fd_sc_hd__a21oi_1
+
+CONNECTED NET REPORT:
+
+============================================
+VIOLATING PIN: _66493_/Y
+============================================
+Pin full name: _66493_/Y
+Pin direction: output
+Cell instance: _66493_
+Cell master:   sky130_fd_sc_hd__a21oi_1
+Max rise slew: 0.524104
+Max fall slew: 0.194616
+Connected net: _29664_
+Net connectivity already reported above.
+
+============================================
+VIOLATING PIN: wire17521/A
+============================================
+Pin full name: wire17521/A
+Pin direction: input
+Cell instance: wire17521
+Cell master:   sky130_fd_sc_hd__buf_1
+Max rise slew: 0.521833
+Max fall slew: 0.167839
+Connected net: _29904_
+Total connected pins: 2
+Driver count:         1
+Sink count:           1
+
+DRIVER INFORMATION:
+  Driver pin: _66740_/Y
+  Driver master: sky130_fd_sc_hd__a222oi_1
+
+CONNECTED NET REPORT:
+
+============================================
+VIOLATING PIN: _66740_/Y
+============================================
+Pin full name: _66740_/Y
+Pin direction: output
+Cell instance: _66740_
+Cell master:   sky130_fd_sc_hd__a222oi_1
+Max rise slew: 0.521832
+Max fall slew: 0.167839
+Connected net: _29904_
+Net connectivity already reported above.
+
+============================================
+VIOLATING PIN: _54862_/A1
+============================================
+Pin full name: _54862_/A1
+Pin direction: input
+Cell instance: _54862_
+Cell master:   sky130_fd_sc_hd__o211ai_1
+Max rise slew: 0.512995
+Max fall slew: 0.263394
+Connected net: _32252_
+Total connected pins: 8
+Driver count:         1
+Sink count:           7
+
+DRIVER INFORMATION:
+  Driver pin: _34997_/X
+  Driver master: sky130_fd_sc_hd__and2_0
+
+CONNECTED NET REPORT:
+
+============================================
+VIOLATING PIN: _35000_/A1
+============================================
+Pin full name: _35000_/A1
+Pin direction: input
+Cell instance: _35000_
+Cell master:   sky130_fd_sc_hd__o21ai_4
+Max rise slew: 0.512995
+Max fall slew: 0.263393
+Connected net: _32252_
+Net connectivity already reported above.
+
+============================================
+VIOLATING PIN: _47731_/A1
+============================================
+Pin full name: _47731_/A1
+Pin direction: input
+Cell instance: _47731_
+Cell master:   sky130_fd_sc_hd__o211ai_2
+Max rise slew: 0.512994
+Max fall slew: 0.263393
+Connected net: _32252_
+Net connectivity already reported above.
+
+============================================
+VIOLATING PIN: _54890_/A1
+============================================
+Pin full name: _54890_/A1
+Pin direction: input
+Cell instance: _54890_
+Cell master:   sky130_fd_sc_hd__o211ai_1
+Max rise slew: 0.512993
+Max fall slew: 0.263392
+Connected net: _32252_
+Net connectivity already reported above.
+
+============================================
+VIOLATING PIN: _34999_/A1
+============================================
+Pin full name: _34999_/A1
+Pin direction: input
+Cell instance: _34999_
+Cell master:   sky130_fd_sc_hd__o21a_2
+Max rise slew: 0.512993
+Max fall slew: 0.263392
+Connected net: _32252_
+Net connectivity already reported above.
+
+============================================
+VIOLATING PIN: _54797_/A1
+============================================
+Pin full name: _54797_/A1
+Pin direction: input
+Cell instance: _54797_
+Cell master:   sky130_fd_sc_hd__o211ai_1
+Max rise slew: 0.512992
+Max fall slew: 0.263392
+Connected net: _32252_
+Net connectivity already reported above.
+
+============================================
+VIOLATING PIN: _54833_/A1
+============================================
+Pin full name: _54833_/A1
+Pin direction: input
+Cell instance: _54833_
+Cell master:   sky130_fd_sc_hd__o211ai_1
+Max rise slew: 0.512992
+Max fall slew: 0.263392
+Connected net: _32252_
+Net connectivity already reported above.
+
+============================================
+VIOLATING PIN: _34997_/X
+============================================
+Pin full name: _34997_/X
+Pin direction: output
+Cell instance: _34997_
+Cell master:   sky130_fd_sc_hd__and2_0
+Max rise slew: 0.512991
+Max fall slew: 0.263392
+Connected net: _32252_
+Net connectivity already reported above.
+
+============================================
+VIOLATING PIN: _41017_/A
+============================================
+Pin full name: _41017_/A
+Pin direction: input
+Cell instance: _41017_
+Cell master:   sky130_fd_sc_hd__and2_0
+Max rise slew: 0.503707
+Max fall slew: 0.239273
+Connected net: _06173_
+Total connected pins: 8
+Driver count:         1
+Sink count:           7
+
+DRIVER INFORMATION:
+  Driver pin: _41014_/Y
+  Driver master: sky130_fd_sc_hd__o211ai_1
+
+CONNECTED NET REPORT:
+
+============================================
+VIOLATING PIN: _41018_/A
+============================================
+Pin full name: _41018_/A
+Pin direction: input
+Cell instance: _41018_
+Cell master:   sky130_fd_sc_hd__nand2_1
+Max rise slew: 0.503707
+Max fall slew: 0.239273
+Connected net: _06173_
+Net connectivity already reported above.
+
+============================================
+VIOLATING PIN: _44492_/B
+============================================
+Pin full name: _44492_/B
+Pin direction: input
+Cell instance: _44492_
+Cell master:   sky130_fd_sc_hd__nand3_1
+Max rise slew: 0.503707
+Max fall slew: 0.239273
+Connected net: _06173_
+Net connectivity already reported above.
+
+============================================
+VIOLATING PIN: _44419_/B
+============================================
+Pin full name: _44419_/B
+Pin direction: input
+Cell instance: _44419_
+Cell master:   sky130_fd_sc_hd__nand3_1
+Max rise slew: 0.503707
+Max fall slew: 0.239272
+Connected net: _06173_
+Net connectivity already reported above.
+
+============================================
+VIOLATING PIN: _43466_/B
+============================================
+Pin full name: _43466_/B
+Pin direction: input
+Cell instance: _43466_
+Cell master:   sky130_fd_sc_hd__nand3_1
+Max rise slew: 0.503707
+Max fall slew: 0.239272
+Connected net: _06173_
+Net connectivity already reported above.
+
+============================================
+VIOLATING PIN: _44295_/A1
+============================================
+Pin full name: _44295_/A1
+Pin direction: input
+Cell instance: _44295_
+Cell master:   sky130_fd_sc_hd__a21oi_1
+Max rise slew: 0.503707
+Max fall slew: 0.239272
+Connected net: _06173_
+Net connectivity already reported above.
+
+============================================
+VIOLATING PIN: _44491_/B
+============================================
+Pin full name: _44491_/B
+Pin direction: input
+Cell instance: _44491_
+Cell master:   sky130_fd_sc_hd__and3_1
+Max rise slew: 0.503706
+Max fall slew: 0.239272
+Connected net: _06173_
+Net connectivity already reported above.
+
+============================================
+VIOLATING PIN: _41014_/Y
+============================================
+Pin full name: _41014_/Y
+Pin direction: output
+Cell instance: _41014_
+Cell master:   sky130_fd_sc_hd__o211ai_1
+Max rise slew: 0.503705
+Max fall slew: 0.239268
+Connected net: _06173_
+Net connectivity already reported above.

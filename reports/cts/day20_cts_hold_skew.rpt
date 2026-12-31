@@ -1,0 +1,8 @@
+Clock core_clk
+ 1.0254 source latency _70028_/CLK ^
+-1.1309 target latency _69140_/CLK ^
+-0.0500 clock uncertainty
+ 0.0000 CRPR
+--------------
+-0.1556 hold skew
+

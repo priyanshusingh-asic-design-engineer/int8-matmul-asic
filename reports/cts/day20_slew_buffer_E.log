@@ -1,0 +1,159 @@
+OpenROAD 26Q4-3723-ge545fa7c8a 
+Features included (+) or not (-): -GPU +GUI
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ODB-0227] LEF file: /OpenROAD-flow-scripts/flow/platforms/sky130hd/lef/sky130_fd_sc_hd.tlef, created 13 layers, 25 vias
+[INFO ODB-0227] LEF file: /OpenROAD-flow-scripts/flow/platforms/sky130hd/lef/sky130_fd_sc_hd_merged.lef, created 441 library cells
+
+========== PRE-INSERTION TIMING ==========
+worst slack max 0.00
+tns max 0.00
+worst slack min 0.06
+tns min 0.00
+
+========== ORIGINAL TARGET NET ==========
+Net _29904_
+ Pin capacitance: 0.00-0.00
+ Wire capacitance: 0.01
+ Total capacitance: 0.01-0.01
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _66740_/Y output (sky130_fd_sc_hd__a222oi_1) (549, 434)
+
+Load pins
+ wire17521/A input (sky130_fd_sc_hd__buf_1) 0.00-0.00 (597, 423)
+
+
+========== INSERTING LOCAL BUFFER ==========
+
+========== BUFFER INSERTION DIAGNOSTICS ==========
+Buffer lookup: _9043047917730000_p_Instance
+New net lookup: _90a4fe7917730000_p_Net
+Inserted buffer: sky130_fd_sc_hd__buf_2
+Buffer instance: day20_slew_buf_2990423419
+
+Original target net after insertion:
+Net _29904_
+ Pin capacitance: 0.00-0.00
+ Wire capacitance: 0.00
+ Total capacitance: 0.01-0.01
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _66740_/Y output (sky130_fd_sc_hd__a222oi_1) (549, 434)
+
+Load pins
+ day20_slew_buf_2990423419/A input (sky130_fd_sc_hd__buf_2) 0.00-0.00 (573, 430)
+
+
+New net after insertion:
+New net full name: day20_slew_net_2990423416
+Net day20_slew_net_2990423416
+ Pin capacitance: 0.00-0.00
+ Wire capacitance: 0.01-0.01
+ Total capacitance: 0.01-0.01
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ day20_slew_buf_2990423419/X output (sky130_fd_sc_hd__buf_2) (574, 430)
+
+Load pins
+ wire17521/A input (sky130_fd_sc_hd__buf_1) 0.00-0.00 (597, 423)
+
+
+========== DETAILED PLACEMENT ==========
+[INFO DPL-0006] Core area: 739754.48 um^2
+[INFO DPL-0007] Movable instances area: 371134.70 um^2
+[INFO DPL-0008] Fixed instances area within core: 12334.33 um^2
+[INFO DPL-0009] Utilization: 51.8%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 53863 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |         10 |         2 |         8
+        1 |         14 |         2 |        12
+        2 |         14 |         2 |        12
+        3 |         13 |         3 |        10
+        4 |          8 |         2 |         6
+        5 |          7 |         2 |         5
+        6 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 6.
+[INFO DPL-0500] Runtime: 0.55s
+Detailed Placement Analysis
+---------------------------------
+legalizer            negotiation
+total moves                 105
+total displacement         27.4 u
+average displacement        0.0 u
+max displacement           14.6 u
+original HPWL         1482819.0 u
+legalized HPWL        1482821.3 u
+delta HPWL                    0 %
+
+
+========== ORIGINAL NET AFTER INSERTION ==========
+Net _29904_
+ Pin capacitance: 0.00-0.00
+ Wire capacitance: 0.00
+ Total capacitance: 0.01-0.01
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _66740_/Y output (sky130_fd_sc_hd__a222oi_1) (549, 434)
+
+Load pins
+ day20_slew_buf_2990423419/A input (sky130_fd_sc_hd__buf_2) 0.00-0.00 (573, 431)
+
+
+========== NEW BUFFER OUTPUT NET ==========
+Net day20_slew_net_2990423416
+ Pin capacitance: 0.00-0.00
+ Wire capacitance: 0.01
+ Total capacitance: 0.01-0.01
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ day20_slew_buf_2990423419/X output (sky130_fd_sc_hd__buf_2) (574, 431)
+
+Load pins
+ wire17521/A input (sky130_fd_sc_hd__buf_1) 0.00-0.00 (597, 423)
+
+
+========== POST-INSERTION SETUP TIMING ==========
+worst slack max 0.00
+tns max 0.00
+
+========== POST-INSERTION HOLD TIMING ==========
+worst slack min 0.06
+tns min 0.00
+
+========== POST-INSERTION SLEW VIOLATIONS ==========
+
+========== FANOUT AND CAPACITANCE VIOLATIONS ==========
+
+========== PLACEMENT LEGALITY ==========
+
+========== DESIGN AREA ==========
+Design area 383469 um^2 52% utilization.
+
+========== SAVING EXPERIMENT E ==========
+ODB: results/cts/day20_cts_slew_buffer_E.odb
+DEF: results/cts/day20_cts_slew_buffer_E.def

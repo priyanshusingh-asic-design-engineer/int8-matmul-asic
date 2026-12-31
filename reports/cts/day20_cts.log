@@ -1,0 +1,179 @@
+OpenROAD 26Q4-3723-ge545fa7c8a 
+Features included (+) or not (-): -GPU +GUI
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+
+========== VERIFYING INPUT FILES ==========
+Found: /OpenROAD-flow-scripts/flow/platforms/sky130hd/lef/sky130_fd_sc_hd.tlef
+Found: /OpenROAD-flow-scripts/flow/platforms/sky130hd/lef/sky130_fd_sc_hd_merged.lef
+Found: /OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+Found: results/placement/day16_setup_repaired_detailed_place.odb
+Found: constraints/int8_matmul_accel.sdc
+
+========== LOADING SKY130HD ==========
+[INFO ODB-0227] LEF file: /OpenROAD-flow-scripts/flow/platforms/sky130hd/lef/sky130_fd_sc_hd.tlef, created 13 layers, 25 vias
+[INFO ODB-0227] LEF file: /OpenROAD-flow-scripts/flow/platforms/sky130hd/lef/sky130_fd_sc_hd_merged.lef, created 441 library cells
+
+========== LOADING FROZEN DAY16D DATABASE ==========
+
+========== PRE-CTS TIMING ==========
+
+PRE-CTS SETUP:
+worst slack max 0.03
+tns max 0.00
+
+PRE-CTS HOLD:
+worst slack min 0.36
+tns min 0.00
+
+========== REPAIRING CLOCK INVERTERS ==========
+
+========== RUNNING CLOCK TREE SYNTHESIS ==========
+[INFO CTS-0050] Root buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0051] Sink buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0052] The following clock buffers will be used for CTS:
+                    sky130_fd_sc_hd__clkbuf_1
+                    sky130_fd_sc_hd__clkbuf_2
+                    sky130_fd_sc_hd__clkbuf_4
+                    sky130_fd_sc_hd__clkbuf_8
+                    sky130_fd_sc_hd__clkbuf_16
+[INFO CTS-0049] Characterization buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0007] Net "clk" found for clock "core_clk".
+[INFO CTS-0010]  Clock net "clk" has 2376 sinks.
+[INFO CTS-0008] TritonCTS found 1 clock nets.
+[INFO CTS-0097] Characterization used 5 buffer(s) types.
+[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net clk.
+[INFO CTS-0028]  Total number of sinks: 2376.
+[INFO CTS-0060]  Register sinks will be clustered in groups of up to 16 and based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0204] A clustering solution was found from clustering size of 16 and max clustering diameter of 166.
+[INFO CTS-0205] Better solution may be possible if either -sink_clustering_size, -sink_clustering_max_diameter, or both options are omitted to enable automatic clustering.
+[INFO CTS-0019]  Total number of sinks after clustering: 277.
+[INFO CTS-0024]  Normalized sink region: [(6.17875, 3.15399), (63.1934, 61.65)].
+[INFO CTS-0025]     Width:  57.0146.
+[INFO CTS-0026]     Height: 58.4960.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 139
+    Sub-region size: 57.0146 X 29.2480
+[INFO CTS-0034]     Segment length (rounded): 14.
+ Level 2
+    Direction: Horizontal
+    Sinks per sub-region: 70
+    Sub-region size: 28.5073 X 29.2480
+[INFO CTS-0034]     Segment length (rounded): 14.
+ Level 3
+    Direction: Vertical
+    Sinks per sub-region: 35
+    Sub-region size: 28.5073 X 14.6240
+[INFO CTS-0034]     Segment length (rounded): 8.
+ Level 4
+    Direction: Horizontal
+    Sinks per sub-region: 18
+    Sub-region size: 14.2537 X 14.6240
+[INFO CTS-0034]     Segment length (rounded): 8.
+ Level 5
+    Direction: Vertical
+    Sinks per sub-region: 9
+    Sub-region size: 14.2537 X 7.3120
+[INFO CTS-0034]     Segment length (rounded): 4.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (1911.535 um) and max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 277.
+[INFO CTS-0018]     Created 314 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 4.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 4.
+[INFO CTS-0015]     Created 314 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 3:4, 4:3, 5:18, 6:37, 7:48, 8:50, 9:32, 10:36, 11:52, 12:19, 13:9, 16:1..
+[INFO CTS-0017]     Max level of the clock tree: 5.
+[INFO CTS-0098] Clock net "clk"
+[INFO CTS-0099]  Sinks 2625
+[INFO CTS-0100]  Leaf buffers 277
+[INFO CTS-0101]  Average sink wire length 1025.38 um
+[INFO CTS-0102]  Path depth 3 - 4
+[INFO CTS-0207]  Dummy loads inserted 249
+[INFO CTS-0500] Runtime: 27.26s
+
+========== CTS COMPLETED ==========
+
+========== POST-CTS DETAILED PLACEMENT ==========
+[INFO DPL-0006] Core area: 739754.48 um^2
+[INFO DPL-0007] Movable instances area: 370780.61 um^2
+[INFO DPL-0008] Fixed instances area within core: 12334.33 um^2
+[INFO DPL-0009] Utilization: 51.8%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 53831 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |       6900 |       902 |      5983
+        1 |       3317 |       405 |      2912
+        2 |       2107 |       241 |      1866
+        3 |       1500 |       170 |      1330
+        4 |       1080 |       129 |       951
+        5 |        827 |        96 |       731
+        6 |        663 |        77 |       586
+        7 |        528 |        60 |       468
+        8 |        453 |        57 |       396
+        9 |        389 |        53 |       336
+       10 |        292 |        40 |       252
+       20 |        111 |        17 |        82
+       30 |         43 |         7 |        36
+       40 |         12 |         3 |         9
+       50 |         14 |         4 |        10
+       60 |         12 |         3 |         9
+       67 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 67.
+[INFO DPL-0500] Runtime: 3.40s
+Detailed Placement Analysis
+---------------------------------
+legalizer            negotiation
+total moves               23130
+total displacement       9004.0 u
+average displacement        0.2 u
+max displacement           23.3 u
+original HPWL         1476207.6 u
+legalized HPWL        1482485.4 u
+delta HPWL                    0 %
+
+
+========== POST-CTS PARASITIC ESTIMATION ==========
+
+========== POST-CTS SETUP TIMING ==========
+worst slack max -0.03
+tns max -0.10
+
+========== POST-CTS HOLD TIMING ==========
+worst slack min -0.64
+tns min -160.67
+
+========== POST-CTS SETUP CLOCK SKEW ==========
+
+========== POST-CTS HOLD CLOCK SKEW ==========
+
+========== POST-CTS ELECTRICAL VIOLATIONS ==========
+
+========== POST-CTS DESIGN AREA ==========
+Design area 383115 um^2 52% utilization.
+
+========== POST-CTS PLACEMENT LEGALITY ==========
+
+========== SAVING POST-CTS DATABASE ==========
+
+========== DAY20 CTS COMPLETED ==========
+Post-CTS ODB:           results/cts/day20_cts_raw.odb
+Post-CTS DEF:           results/cts/day20_cts_raw.def
+Placement report:       reports/cts/day20_cts_placement.rpt
+Electrical report:      reports/cts/day20_cts_electrical.rpt
+Setup paths:            reports/cts/day20_cts_setup_paths.rpt
+Hold paths:             reports/cts/day20_cts_hold_paths.rpt
+Setup clock skew:       reports/cts/day20_cts_setup_skew.rpt
+Hold clock skew:        reports/cts/day20_cts_hold_skew.rpt
+Design area:            reports/cts/day20_cts_area.rpt

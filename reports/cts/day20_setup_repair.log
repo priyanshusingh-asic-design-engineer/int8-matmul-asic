@@ -1,0 +1,100 @@
+OpenROAD 26Q4-3723-ge545fa7c8a 
+Features included (+) or not (-): -GPU +GUI
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+
+========== LOADING SKY130HD ==========
+[INFO ODB-0227] LEF file: /OpenROAD-flow-scripts/flow/platforms/sky130hd/lef/sky130_fd_sc_hd.tlef, created 13 layers, 25 vias
+[INFO ODB-0227] LEF file: /OpenROAD-flow-scripts/flow/platforms/sky130hd/lef/sky130_fd_sc_hd_merged.lef, created 441 library cells
+
+========== PRE-REPAIR SETUP TIMING ==========
+worst slack max -0.04
+tns max -0.11
+
+========== PRE-REPAIR HOLD TIMING ==========
+worst slack min 0.06
+tns min 0.00
+
+========== RUNNING SETUP TIMING REPAIR ==========
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0094] Found 6 endpoints with setup violations.
+[INFO RSZ-0099] Repairing 6 out of 6 (100.00%) violating endpoints...
+   Iter   | Removed | Resized | Inserted | Cloned |  Pin  |   Area   |    WNS   |    TNS     |  Viol  |  Worst
+          | Buffers |  Gates  | Buffers  |  Gates | Swaps |          |          |            | Endpts | Endpoint
+------------------------------------------------------------------------------------------------------------------------------
+       0* |       0 |       0 |        0 |      0 |     0 |    +0.0% |   -0.035 |       -0.1 |      6 | _68684_/D
+       7* |       0 |       6 |        0 |      0 |     0 |    +0.0% |    0.010 |        0.0 |      6 | _68323_/D
+       8* |       0 |       6 |        0 |      0 |     0 |    +0.0% |    0.010 |        0.0 |      6 | _68323_/D
+       9* |       0 |       6 |        0 |      0 |     0 |    +0.0% |    0.010 |        0.0 |      6 | _68323_/D
+      10* |       0 |       6 |        0 |      0 |     0 |    +0.0% |    0.010 |        0.0 |      6 | _68323_/D
+      10* |       0 |       6 |        0 |      0 |     0 |    +0.0% |    0.010 |        0.0 |      6 | _68323_/D
+      11* |       0 |       6 |        0 |      0 |     0 |    +0.0% |    0.010 |        0.0 |      6 | _68323_/D
+      12* |       0 |       6 |        0 |      0 |     0 |    +0.0% |    0.010 |        0.0 |      6 | _68323_/D
+      12* |       0 |       6 |        0 |      0 |     0 |    +0.0% |    0.010 |        0.0 |      6 | _68323_/D
+    final |       0 |       6 |        0 |      0 |     0 |    +0.0% |    0.010 |        0.0 |      0 | _68323_/D
+------------------------------------------------------------------------------------------------------------------------------
+[INFO RSZ-0051] Resized 6 instances: 6 up, 0 up match, 0 down, 0 VT
+[INFO RSZ-0505] Runtime: 1.27s
+
+========== POST-REPAIR DETAILED PLACEMENT ==========
+[INFO DPL-0006] Core area: 739754.48 um^2
+[INFO DPL-0007] Movable instances area: 371093.41 um^2
+[INFO DPL-0008] Fixed instances area within core: 12334.33 um^2
+[INFO DPL-0009] Utilization: 51.8%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 53859 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |         47 |         9 |        38
+        1 |         12 |         4 |         8
+        2 |          8 |         2 |         6
+        3 |          5 |         2 |         3
+        4 |          9 |         3 |         6
+        5 |         11 |         2 |         9
+        6 |         12 |         3 |         9
+        7 |         21 |         3 |        18
+        8 |         18 |         2 |        16
+        9 |         11 |         4 |         7
+       10 |         24 |         4 |        20
+       16 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 16.
+[INFO DPL-0500] Runtime: 1.28s
+Detailed Placement Analysis
+---------------------------------
+legalizer            negotiation
+total moves                 365
+total displacement         82.9 u
+average displacement        0.0 u
+max displacement           15.0 u
+original HPWL         1482773.1 u
+legalized HPWL        1482784.1 u
+delta HPWL                    0 %
+
+
+========== POST-REPAIR SETUP TIMING ==========
+worst slack max 0.01
+tns max 0.00
+
+========== POST-REPAIR HOLD TIMING ==========
+worst slack min 0.06
+tns min 0.00
+
+========== ELECTRICAL VIOLATIONS ==========
+
+========== DESIGN AREA ==========
+Design area 383428 um^2 52% utilization.
+
+========== PLACEMENT LEGALITY ==========
+
+========== SAVING SETUP-REPAIRED DATABASE ==========
+
+========== DAY20 SETUP REPAIR COMPLETED ==========
+ODB: results/cts/day20_cts_setup_repaired.odb
+DEF: results/cts/day20_cts_setup_repaired.def

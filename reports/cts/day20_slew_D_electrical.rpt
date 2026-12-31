@@ -1,0 +1,13 @@
+max slew
+
+Pin wire17521/A ^
+max slew    0.5000
+slew        0.5218
+------------------
+Slack      -0.0218 (VIOLATED)
+Pin _66740_/Y ^
+max slew    0.5000
+slew        0.5218
+------------------
+Slack      -0.0218 (VIOLATED)
+

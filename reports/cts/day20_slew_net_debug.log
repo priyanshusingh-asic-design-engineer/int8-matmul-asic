@@ -1,0 +1,149 @@
+OpenROAD 26Q4-3723-ge545fa7c8a 
+Features included (+) or not (-): -GPU +GUI
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ODB-0227] LEF file: /OpenROAD-flow-scripts/flow/platforms/sky130hd/lef/sky130_fd_sc_hd.tlef, created 13 layers, 25 vias
+[INFO ODB-0227] LEF file: /OpenROAD-flow-scripts/flow/platforms/sky130hd/lef/sky130_fd_sc_hd_merged.lef, created 441 library cells
+Net _29650_
+ Pin capacitance: 0.00-0.00
+ Wire capacitance: 0.01
+ Total capacitance: 0.01-0.01
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _66478_/Y output (sky130_fd_sc_hd__a222oi_1) (656, 238)
+
+Load pins
+ wire17876/A input (sky130_fd_sc_hd__buf_1) 0.00-0.00 (606, 251)
+
+Net _29800_
+ Pin capacitance: 0.01-0.01
+ Wire capacitance: 0.00
+ Total capacitance: 0.01-0.01
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _66633_/Y output (sky130_fd_sc_hd__a222oi_1) (629, 418)
+
+Load pins
+ _66660_/A2 input (sky130_fd_sc_hd__a31oi_4) 0.01-0.01 (612, 409)
+
+Net _24207_
+ Pin capacitance: 0.01-0.01
+ Wire capacitance: 0.01
+ Total capacitance: 0.01-0.01
+ Number of drivers: 1
+ Number of loads: 2
+ Number of pins: 3
+
+Driver pins
+ _59750_/Y output (sky130_fd_sc_hd__o32ai_1) (446, 344)
+
+Load pins
+ _59752_/A1 input (sky130_fd_sc_hd__a21oi_1) 0.00-0.00 (473, 349)
+ _59809_/A input (sky130_fd_sc_hd__xnor2_1) 0.00-0.00 (477, 336)
+
+Net _29771_
+ Pin capacitance: 0.00-0.00
+ Wire capacitance: 0.01
+ Total capacitance: 0.01-0.01
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _66603_/Y output (sky130_fd_sc_hd__a222oi_1) (595, 407)
+
+Load pins
+ wire17691/A input (sky130_fd_sc_hd__buf_1) 0.00-0.00 (600, 464)
+
+Net _26920_
+ Pin capacitance: 0.01-0.01
+ Wire capacitance: 0.01-0.01
+ Total capacitance: 0.02-0.02
+ Number of drivers: 1
+ Number of loads: 3
+ Number of pins: 4
+
+Driver pins
+ _62571_/Y output (sky130_fd_sc_hd__o21ai_0) (223, 532)
+
+Load pins
+ _62572_/A2 input (sky130_fd_sc_hd__o21ai_0) 0.00-0.00 (251, 502)
+ _62603_/A1 input (sky130_fd_sc_hd__o21ai_0) 0.00-0.00 (249, 505)
+ _62604_/A1 input (sky130_fd_sc_hd__a21oi_1) 0.00-0.00 (249, 496)
+
+Net _29664_
+ Pin capacitance: 0.00-0.00
+ Wire capacitance: 0.02-0.02
+ Total capacitance: 0.02-0.02
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _66493_/Y output (sky130_fd_sc_hd__a21oi_1) (666, 396)
+
+Load pins
+ _66508_/A input (sky130_fd_sc_hd__nand4_1) 0.00-0.00 (541, 390)
+
+Net _29904_
+ Pin capacitance: 0.00-0.00
+ Wire capacitance: 0.01
+ Total capacitance: 0.01-0.01
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _66740_/Y output (sky130_fd_sc_hd__a222oi_1) (549, 434)
+
+Load pins
+ wire17521/A input (sky130_fd_sc_hd__buf_1) 0.00-0.00 (597, 423)
+
+Net _32252_
+ Pin capacitance: 0.02-0.03
+ Wire capacitance: 0.01
+ Total capacitance: 0.03-0.04
+ Number of drivers: 1
+ Number of loads: 7
+ Number of pins: 8
+
+Driver pins
+ _34997_/X output (sky130_fd_sc_hd__and2_0) (324, 594)
+
+Load pins
+ _34999_/A1 input (sky130_fd_sc_hd__o21a_2) 0.00-0.00 (335, 597)
+ _35000_/A1 input (sky130_fd_sc_hd__o21ai_4) 0.01-0.01 (335, 605)
+ _47731_/A1 input (sky130_fd_sc_hd__o211ai_2) 0.00-0.00 (346, 603)
+ _54797_/A1 input (sky130_fd_sc_hd__o211ai_1) 0.00-0.00 (330, 603)
+ _54833_/A1 input (sky130_fd_sc_hd__o211ai_1) 0.00-0.00 (320, 600)
+ _54862_/A1 input (sky130_fd_sc_hd__o211ai_1) 0.00-0.00 (334, 619)
+ _54890_/A1 input (sky130_fd_sc_hd__o211ai_1) 0.00-0.00 (335, 597)
+
+Net _06173_
+ Pin capacitance: 0.01-0.02
+ Wire capacitance: 0.01
+ Total capacitance: 0.02-0.02
+ Number of drivers: 1
+ Number of loads: 7
+ Number of pins: 8
+
+Driver pins
+ _41014_/Y output (sky130_fd_sc_hd__o211ai_1) (614, 450)
+
+Load pins
+ _41017_/A input (sky130_fd_sc_hd__and2_0) 0.00-0.00 (641, 455)
+ _41018_/A input (sky130_fd_sc_hd__nand2_1) 0.00-0.00 (641, 456)
+ _43466_/B input (sky130_fd_sc_hd__nand3_1) 0.00-0.00 (639, 453)
+ _44295_/A1 input (sky130_fd_sc_hd__a21oi_1) 0.00-0.00 (637, 452)
+ _44419_/B input (sky130_fd_sc_hd__nand3_1) 0.00-0.00 (638, 447)
+ _44491_/B input (sky130_fd_sc_hd__and3_1) 0.00-0.00 (635, 454)
+ _44492_/B input (sky130_fd_sc_hd__nand3_1) 0.00-0.00 (639, 458)
+
+
+Slew diagnostic report saved to reports/cts/day20_slew_net_debug.rpt

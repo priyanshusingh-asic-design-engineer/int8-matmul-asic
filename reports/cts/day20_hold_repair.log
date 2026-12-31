@@ -1,0 +1,174 @@
+OpenROAD 26Q4-3723-ge545fa7c8a 
+Features included (+) or not (-): -GPU +GUI
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+
+========== LOADING SKY130HD ==========
+[INFO ODB-0227] LEF file: /OpenROAD-flow-scripts/flow/platforms/sky130hd/lef/sky130_fd_sc_hd.tlef, created 13 layers, 25 vias
+[INFO ODB-0227] LEF file: /OpenROAD-flow-scripts/flow/platforms/sky130hd/lef/sky130_fd_sc_hd_merged.lef, created 441 library cells
+
+========== LOADING RAW CTS CHECKPOINT ==========
+
+========== PRE-REPAIR HOLD TIMING ==========
+worst slack min -0.64
+tns min -160.67
+
+========== PRE-REPAIR SETUP TIMING ==========
+worst slack max -0.03
+tns max -0.10
+
+========== RUNNING HOLD TIMING REPAIR ==========
+[INFO RSZ-0046] Found 762 endpoints with hold violations.
+Iteration | Resized | Buffers | Cloned Gates |   Area   |   WNS   |   TNS   | Endpoint
+--------------------------------------------------------------------------------------
+        0 |       0 |       0 |            0 |    +0.0% |  -0.643 | -160.666 | _69056_/D
+       10 |       0 |      18 |            0 |    +0.0% |  -0.459 | -68.575 | _69601_/D
+       20 |       0 |      19 |            0 |    +0.0% |  -0.459 | -57.741 | _69601_/D
+       30 |       0 |      21 |            0 |    +0.1% |  -0.412 | -36.562 | _69636_/D
+       40 |       0 |      23 |            0 |    +0.1% |  -0.412 | -31.106 | _69636_/D
+       50 |       0 |      23 |            0 |    +0.1% |  -0.412 | -31.106 | _69636_/D
+       60 |       0 |      23 |            0 |    +0.1% |  -0.412 | -31.106 | _69636_/D
+       70 |       0 |      24 |            0 |    +0.1% |  -0.401 | -21.113 | _69121_/D
+       80 |       0 |      25 |            0 |    +0.1% |  -0.398 | -19.064 | _70247_/D
+       90 |       0 |      26 |            0 |    +0.1% |  -0.336 |  -8.580 | _69963_/D
+      100 |       0 |      26 |            0 |    +0.1% |  -0.336 |  -8.580 | _69963_/D
+      110 |       0 |      26 |            0 |    +0.1% |  -0.336 |  -8.580 | _69963_/D
+      120 |       0 |      27 |            0 |    +0.1% |  -0.247 |  -1.615 | _69982_/D
+      130 |       0 |      27 |            0 |    +0.1% |  -0.247 |  -1.615 | _69982_/D
+      140 |       0 |      27 |            0 |    +0.1% |  -0.247 |  -1.615 | _69982_/D
+      150 |       0 |      27 |            0 |    +0.1% |  -0.247 |  -1.615 | _69982_/D
+      160 |       0 |      27 |            0 |    +0.1% |  -0.247 |  -1.615 | _69982_/D
+      170 |       0 |      27 |            0 |    +0.1% |  -0.247 |  -1.615 | _69982_/D
+      180 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      190 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      200 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      210 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      220 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      230 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      240 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      250 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      260 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      270 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      280 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      290 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      300 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      310 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      320 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      330 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      340 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      350 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      360 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      370 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      380 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      390 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      400 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      410 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      420 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      430 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      440 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      450 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      460 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      470 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      480 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      490 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      500 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      510 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      520 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      530 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      540 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      550 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      560 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      570 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      580 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      590 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      600 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      610 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      620 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      630 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      640 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      650 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      660 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      670 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      680 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      690 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      700 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      710 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      720 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      730 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      740 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      750 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+      760 |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+    final |       0 |      28 |            0 |    +0.1% |   0.067 |   0.000 | _69066_/D
+--------------------------------------------------------------------------------------
+[INFO RSZ-0032] Inserted 28 hold buffers.
+[INFO RSZ-0506] Runtime: 3.02s
+
+========== POST-REPAIR DETAILED PLACEMENT ==========
+[INFO DPL-0006] Core area: 739754.48 um^2
+[INFO DPL-0007] Movable instances area: 371060.88 um^2
+[INFO DPL-0008] Fixed instances area within core: 12334.33 um^2
+[INFO DPL-0009] Utilization: 51.8%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 53859 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |        147 |        27 |       120
+        1 |         39 |         9 |        30
+        2 |         46 |        10 |        36
+        3 |         38 |         8 |        30
+        4 |         30 |         6 |        24
+        5 |         31 |         4 |        27
+        6 |         26 |         3 |        23
+        7 |          8 |         2 |         6
+        8 |         34 |         2 |        32
+        9 |         18 |         2 |        16
+       10 |         14 |         2 |        12
+       12 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 12.
+[INFO DPL-0500] Runtime: 1.11s
+Detailed Placement Analysis
+---------------------------------
+legalizer            negotiation
+total moves                 589
+total displacement        249.1 u
+average displacement        0.0 u
+max displacement           12.8 u
+original HPWL         1482633.0 u
+legalized HPWL        1482772.1 u
+delta HPWL                    0 %
+
+
+========== POST-REPAIR PARASITIC ESTIMATION ==========
+
+========== POST-REPAIR HOLD TIMING ==========
+worst slack min 0.06
+tns min 0.00
+
+========== POST-REPAIR SETUP TIMING ==========
+worst slack max -0.04
+tns max -0.11
+
+========== ELECTRICAL VIOLATIONS ==========
+
+========== DESIGN AREA ==========
+Design area 383395 um^2 52% utilization.
+
+========== PLACEMENT LEGALITY ==========
+
+========== SAVING HOLD-REPAIRED CHECKPOINT ==========
+
+========== HOLD REPAIR EXPERIMENT COMPLETED ==========
+ODB:             results/cts/day20_cts_hold_repaired.odb
+DEF:             results/cts/day20_cts_hold_repaired.def
+Pre-repair hold: reports/cts/day20_hold_pre_repair.rpt
+Post-repair hold:reports/cts/day20_hold_post_repair.rpt
+Post-repair setup:reports/cts/day20_setup_post_hold_repair.rpt
+Electrical:      reports/cts/day20_hold_repair_electrical.rpt
+Area:            reports/cts/day20_hold_repair_area.rpt

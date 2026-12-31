@@ -1,0 +1,77 @@
+OpenROAD 26Q4-3723-ge545fa7c8a 
+Features included (+) or not (-): -GPU +GUI
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ODB-0227] LEF file: /OpenROAD-flow-scripts/flow/platforms/sky130hd/lef/sky130_fd_sc_hd.tlef, created 13 layers, 25 vias
+[INFO ODB-0227] LEF file: /OpenROAD-flow-scripts/flow/platforms/sky130hd/lef/sky130_fd_sc_hd_merged.lef, created 441 library cells
+
+========== FINAL HOLD TIMING ==========
+worst slack min 0.06
+tns min 0.00
+
+========== FINAL SETUP TIMING ==========
+worst slack max -0.04
+tns max -0.11
+
+========== CLOCK SKEW ==========
+Clock core_clk
+ 1.1293 source latency _69044_/CLK ^
+-1.0299 target latency _69125_/CLK ^
+ 0.2000 clock uncertainty
+ 0.0000 CRPR
+--------------
+ 0.2994 setup skew
+
+Clock core_clk
+ 1.0254 source latency _70028_/CLK ^
+-1.1309 target latency _69140_/CLK ^
+-0.0500 clock uncertainty
+ 0.0000 CRPR
+--------------
+-0.1556 hold skew
+
+
+========== ELECTRICAL VIOLATIONS ==========
+max slew
+
+Pin                                    Limit    Slew   Slack
+------------------------------------------------------------
+wire17876/A                             0.50    0.55   -0.05 (VIOLATED)
+_66478_/Y                               0.50    0.55   -0.05 (VIOLATED)
+_66633_/Y                               0.50    0.54   -0.04 (VIOLATED)
+_66660_/A2                              0.50    0.54   -0.04 (VIOLATED)
+_59809_/A                               0.50    0.54   -0.04 (VIOLATED)
+_59752_/A1                              0.50    0.54   -0.04 (VIOLATED)
+_59750_/Y                               0.50    0.54   -0.04 (VIOLATED)
+wire17691/A                             0.50    0.54   -0.04 (VIOLATED)
+_66603_/Y                               0.50    0.54   -0.04 (VIOLATED)
+_62604_/A1                              0.50    0.53   -0.03 (VIOLATED)
+_62572_/A2                              0.50    0.53   -0.03 (VIOLATED)
+_62603_/A1                              0.50    0.53   -0.03 (VIOLATED)
+_62571_/Y                               0.50    0.53   -0.03 (VIOLATED)
+_66508_/A                               0.50    0.52   -0.02 (VIOLATED)
+_66493_/Y                               0.50    0.52   -0.02 (VIOLATED)
+wire17521/A                             0.50    0.52   -0.02 (VIOLATED)
+_66740_/Y                               0.50    0.52   -0.02 (VIOLATED)
+_54862_/A1                              0.50    0.51   -0.01 (VIOLATED)
+_35000_/A1                              0.50    0.51   -0.01 (VIOLATED)
+_47731_/A1                              0.50    0.51   -0.01 (VIOLATED)
+_54890_/A1                              0.50    0.51   -0.01 (VIOLATED)
+_34999_/A1                              0.50    0.51   -0.01 (VIOLATED)
+_54797_/A1                              0.50    0.51   -0.01 (VIOLATED)
+_54833_/A1                              0.50    0.51   -0.01 (VIOLATED)
+_34997_/X                               0.50    0.51   -0.01 (VIOLATED)
+_41018_/A                               0.50    0.50   -0.00 (VIOLATED)
+_41017_/A                               0.50    0.50   -0.00 (VIOLATED)
+_44492_/B                               0.50    0.50   -0.00 (VIOLATED)
+_44419_/B                               0.50    0.50   -0.00 (VIOLATED)
+_43466_/B                               0.50    0.50   -0.00 (VIOLATED)
+_44295_/A1                              0.50    0.50   -0.00 (VIOLATED)
+_44491_/B                               0.50    0.50   -0.00 (VIOLATED)
+_41014_/Y                               0.50    0.50   -0.00 (VIOLATED)
+
+
+========== PLACEMENT LEGALITY ==========
+
+========== DESIGN AREA ==========
+Design area 383395 um^2 52% utilization.
