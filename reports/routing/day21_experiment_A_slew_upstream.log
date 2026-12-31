@@ -1,0 +1,31 @@
+OpenROAD 26Q4-3723-ge545fa7c8a 
+Features included (+) or not (-): -GPU +GUI
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ODB-0227] LEF file: /OpenROAD-flow-scripts/flow/platforms/sky130hd/lef/sky130_fd_sc_hd.tlef, created 13 layers, 25 vias
+[INFO ODB-0227] LEF file: /OpenROAD-flow-scripts/flow/platforms/sky130hd/lef/sky130_fd_sc_hd_merged.lef, created 441 library cells
+
+========== AND3 DRIVER INPUTS ==========
+
+Input pin : _66400_/A
+Input net : net22054
+Driven by : wire22057/X
+Cell type : sky130_fd_sc_hd__buf_2
+
+Input pin : _66400_/B
+Input net : net17997
+Driven by : wire17999/X
+Cell type : sky130_fd_sc_hd__buf_1
+
+Input pin : _66400_/C
+Input net : _29573_
+Driven by : _66399_/Y
+Cell type : sky130_fd_sc_hd__a221oi_2
+
+========== PATHS THROUGH NAND4 INPUT ==========
+Saved NAND4 path report.
+
+========== PATHS THROUGH AND3 OUTPUT ==========
+Saved AND3 path report.
+
+========== DIAGNOSTIC COMPLETED ==========

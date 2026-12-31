@@ -1,0 +1,44 @@
+OpenROAD 26Q4-3723-ge545fa7c8a 
+Features included (+) or not (-): -GPU +GUI
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ODB-0227] LEF file: /OpenROAD-flow-scripts/flow/platforms/sky130hd/lef/sky130_fd_sc_hd.tlef, created 13 layers, 25 vias
+[INFO ODB-0227] LEF file: /OpenROAD-flow-scripts/flow/platforms/sky130hd/lef/sky130_fd_sc_hd_merged.lef, created 441 library cells
+
+========== CRITICAL STARTPOINT ==========
+Instance: _69119_
+Cell type: sky130_fd_sc_hd__dfxtp_4
+
+Pin: _69119_/D
+Direction: input
+Net: _02333_
+
+Pin: _69119_/Q
+Direction: output
+Net: k_idx[2]
+Connected pins: 5
+
+Pin: _69119_/CLK
+Direction: input
+Net: clknet_leaf_82_clk
+
+========== CRITICAL ENDPOINT ==========
+Instance: _68779_
+Cell type: sky130_fd_sc_hd__dfxtp_1
+
+Pin: _68779_/D
+Direction: input
+Net: _02347_
+
+Pin: _68779_/Q
+Direction: output
+Net: u_mac_array.gen_row[6].gen_col[4].u_mac_pe.acc_out[18]
+
+Pin: _68779_/CLK
+Direction: input
+Net: clknet_leaf_168_clk
+
+========== DETAILED CRITICAL PATH ==========
+Saved detailed critical path.
+
+========== DIAGNOSTIC COMPLETED ==========

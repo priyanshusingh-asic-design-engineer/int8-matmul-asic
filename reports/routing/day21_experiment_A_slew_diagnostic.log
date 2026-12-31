@@ -1,0 +1,32 @@
+OpenROAD 26Q4-3723-ge545fa7c8a 
+Features included (+) or not (-): -GPU +GUI
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ODB-0227] LEF file: /OpenROAD-flow-scripts/flow/platforms/sky130hd/lef/sky130_fd_sc_hd.tlef, created 13 layers, 25 vias
+[INFO ODB-0227] LEF file: /OpenROAD-flow-scripts/flow/platforms/sky130hd/lef/sky130_fd_sc_hd_merged.lef, created 441 library cells
+
+========== TARGET SLEW PIN ==========
+Pin       : _66418_/C
+Direction : input
+Instance  : _66418_
+Cell type : sky130_fd_sc_hd__nand4_1
+Net       : _29574_
+
+========== NET CONNECTIVITY ==========
+Total connected pins : 2
+Driver pin count     : 1
+Sink pin count       : 1
+
+--- Driver pins ---
+Driver: _66400_/X | Cell: sky130_fd_sc_hd__and3_1
+
+--- Sink pins ---
+Sink: _66418_/C | Cell: sky130_fd_sc_hd__nand4_1
+
+========== TIMING PATH TO TARGET PIN ==========
+Saved target timing path report.
+
+========== ALL MAX-SLEW VIOLATIONS ==========
+Saved complete max-slew violation report.
+
+========== DIAGNOSTIC COMPLETED ==========

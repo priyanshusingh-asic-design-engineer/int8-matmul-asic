@@ -1,0 +1,39 @@
+OpenROAD 26Q4-3723-ge545fa7c8a 
+Features included (+) or not (-): -GPU +GUI
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ODB-0227] LEF file: /OpenROAD-flow-scripts/flow/platforms/sky130hd/lef/sky130_fd_sc_hd.tlef, created 13 layers, 25 vias
+[INFO ODB-0227] LEF file: /OpenROAD-flow-scripts/flow/platforms/sky130hd/lef/sky130_fd_sc_hd_merged.lef, created 441 library cells
+
+========== WORST SLEW DRIVER NET REPORT ==========
+
+============================================
+DRIVER PIN: _68631_/Q
+
+CONNECTED NET: u_mac_array.gen_row[5].gen_col[5].u_mac_pe.acc_out[3]
+[ERROR STA-0232] net u_mac_array.gen_row[5].gen_col[5].u_mac_pe.acc_out[3] not found.
+STA-0232
+    while executing
+"utl::error STA $id $msg"
+    (procedure "sta_error" line 2)
+    invoked from within
+"sta_error 232 "net $net_path not found.""
+    invoked from within
+"report_net $net_name"
+    ("foreach" body line 5)
+    invoked from within
+"foreach net_obj $nets {
+        set net_name [get_name $net_obj]
+
+        puts "\nCONNECTED NET: $net_name"
+        report_net $net_name
+    }"
+    ("foreach" body line 20)
+    invoked from within
+"foreach pin_name $worst_driver_pins {
+
+    puts "\n============================================"
+    puts "DRIVER PIN: $pin_name"
+
+    set pin_obj [ge..."
+    (file "flow/day21_worst_slew_net_report_fixed.tcl" line 34)

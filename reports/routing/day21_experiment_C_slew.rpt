@@ -1,0 +1,5608 @@
+max slew
+
+Pin _66838_/B v
+max slew    0.5000
+slew        1.5032
+------------------
+Slack      -1.0032 (VIOLATED)
+Pin _66826_/Y v
+max slew    0.5000
+slew        1.5019
+------------------
+Slack      -1.0019 (VIOLATED)
+Pin _66670_/A1 ^
+max slew    0.5000
+slew        1.4025
+------------------
+Slack      -0.9025 (VIOLATED)
+Pin _47365_/A ^
+max slew    0.5000
+slew        1.4010
+------------------
+Slack      -0.9010 (VIOLATED)
+Pin _47338_/B2 ^
+max slew    0.5000
+slew        1.4009
+------------------
+Slack      -0.9009 (VIOLATED)
+Pin _47488_/A2 ^
+max slew    0.5000
+slew        1.4009
+------------------
+Slack      -0.9009 (VIOLATED)
+Pin _68575_/Q ^
+max slew    0.5000
+slew        1.4009
+------------------
+Slack      -0.9009 (VIOLATED)
+Pin _66221_/B2 ^
+max slew    0.5000
+slew        1.3907
+------------------
+Slack      -0.8907 (VIOLATED)
+Pin _61177_/A ^
+max slew    0.5000
+slew        1.3904
+------------------
+Slack      -0.8904 (VIOLATED)
+Pin _65530_/A1 ^
+max slew    0.5000
+slew        1.3904
+------------------
+Slack      -0.8904 (VIOLATED)
+Pin _61186_/A2 ^
+max slew    0.5000
+slew        1.3904
+------------------
+Slack      -0.8904 (VIOLATED)
+Pin _70413_/Q ^
+max slew    0.5000
+slew        1.3904
+------------------
+Slack      -0.8904 (VIOLATED)
+Pin _66496_/A1 ^
+max slew    0.5000
+slew        1.3271
+------------------
+Slack      -0.8271 (VIOLATED)
+Pin _59343_/A2 ^
+max slew    0.5000
+slew        1.3261
+------------------
+Slack      -0.8261 (VIOLATED)
+Pin _59052_/A1 ^
+max slew    0.5000
+slew        1.3261
+------------------
+Slack      -0.8261 (VIOLATED)
+Pin _59091_/A ^
+max slew    0.5000
+slew        1.3261
+------------------
+Slack      -0.8261 (VIOLATED)
+Pin _70481_/Q ^
+max slew    0.5000
+slew        1.3261
+------------------
+Slack      -0.8261 (VIOLATED)
+Pin _66689_/A1 ^
+max slew    0.5000
+slew        1.0487
+------------------
+Slack      -0.5487 (VIOLATED)
+Pin _60601_/A ^
+max slew    0.5000
+slew        1.0483
+------------------
+Slack      -0.5483 (VIOLATED)
+Pin _60760_/A2 ^
+max slew    0.5000
+slew        1.0483
+------------------
+Slack      -0.5483 (VIOLATED)
+Pin _60629_/A ^
+max slew    0.5000
+slew        1.0483
+------------------
+Slack      -0.5483 (VIOLATED)
+Pin _70419_/Q ^
+max slew    0.5000
+slew        1.0483
+------------------
+Slack      -0.5483 (VIOLATED)
+Pin _66774_/B2 ^
+max slew    0.5000
+slew        1.0424
+------------------
+Slack      -0.5424 (VIOLATED)
+Pin _58785_/A ^
+max slew    0.5000
+slew        1.0423
+------------------
+Slack      -0.5423 (VIOLATED)
+Pin _58774_/A ^
+max slew    0.5000
+slew        1.0423
+------------------
+Slack      -0.5423 (VIOLATED)
+Pin _58885_/A2 ^
+max slew    0.5000
+slew        1.0423
+------------------
+Slack      -0.5423 (VIOLATED)
+Pin _70492_/Q ^
+max slew    0.5000
+slew        1.0423
+------------------
+Slack      -0.5423 (VIOLATED)
+Pin _66759_/B2 ^
+max slew    0.5000
+slew        0.9917
+------------------
+Slack      -0.4917 (VIOLATED)
+Pin _47956_/A2 ^
+max slew    0.5000
+slew        0.9725
+------------------
+Slack      -0.4725 (VIOLATED)
+Pin _47853_/A ^
+max slew    0.5000
+slew        0.9725
+------------------
+Slack      -0.4725 (VIOLATED)
+Pin _66065_/A ^
+max slew    0.5000
+slew        0.9725
+------------------
+Slack      -0.4725 (VIOLATED)
+Pin _68554_/Q ^
+max slew    0.5000
+slew        0.9725
+------------------
+Slack      -0.4725 (VIOLATED)
+Pin _66372_/A1 ^
+max slew    0.5000
+slew        0.8627
+------------------
+Slack      -0.3627 (VIOLATED)
+Pin _58927_/A ^
+max slew    0.5000
+slew        0.8620
+------------------
+Slack      -0.3620 (VIOLATED)
+Pin _58932_/A1 ^
+max slew    0.5000
+slew        0.8620
+------------------
+Slack      -0.3620 (VIOLATED)
+Pin _59327_/A2 ^
+max slew    0.5000
+slew        0.8620
+------------------
+Slack      -0.3620 (VIOLATED)
+Pin _70485_/Q ^
+max slew    0.5000
+slew        0.8620
+------------------
+Slack      -0.3620 (VIOLATED)
+Pin _66815_/C1 ^
+max slew    0.5000
+slew        0.8402
+------------------
+Slack      -0.3402 (VIOLATED)
+Pin _55947_/A ^
+max slew    0.5000
+slew        0.8396
+------------------
+Slack      -0.3396 (VIOLATED)
+Pin _56047_/A ^
+max slew    0.5000
+slew        0.8396
+------------------
+Slack      -0.3396 (VIOLATED)
+Pin _70605_/Q ^
+max slew    0.5000
+slew        0.8396
+------------------
+Slack      -0.3396 (VIOLATED)
+Pin _66220_/A1 ^
+max slew    0.5000
+slew        0.7933
+------------------
+Slack      -0.2933 (VIOLATED)
+Pin _59301_/A ^
+max slew    0.5000
+slew        0.7896
+------------------
+Slack      -0.2896 (VIOLATED)
+Pin _65942_/A1 ^
+max slew    0.5000
+slew        0.7896
+------------------
+Slack      -0.2896 (VIOLATED)
+Pin _59310_/A2 ^
+max slew    0.5000
+slew        0.7896
+------------------
+Slack      -0.2896 (VIOLATED)
+Pin _70489_/Q ^
+max slew    0.5000
+slew        0.7896
+------------------
+Slack      -0.2896 (VIOLATED)
+Pin _66771_/B2 ^
+max slew    0.5000
+slew        0.7308
+------------------
+Slack      -0.2308 (VIOLATED)
+Pin _62551_/A ^
+max slew    0.5000
+slew        0.7307
+------------------
+Slack      -0.2307 (VIOLATED)
+Pin _66042_/A ^
+max slew    0.5000
+slew        0.7307
+------------------
+Slack      -0.2307 (VIOLATED)
+Pin _70340_/Q ^
+max slew    0.5000
+slew        0.7307
+------------------
+Slack      -0.2307 (VIOLATED)
+Pin _66702_/C2 ^
+max slew    0.5000
+slew        0.7290
+------------------
+Slack      -0.2290 (VIOLATED)
+Pin _43992_/A ^
+max slew    0.5000
+slew        0.7288
+------------------
+Slack      -0.2288 (VIOLATED)
+Pin _44013_/A ^
+max slew    0.5000
+slew        0.7288
+------------------
+Slack      -0.2288 (VIOLATED)
+Pin _44132_/A2 ^
+max slew    0.5000
+slew        0.7288
+------------------
+Slack      -0.2288 (VIOLATED)
+Pin _68707_/Q ^
+max slew    0.5000
+slew        0.7288
+------------------
+Slack      -0.2288 (VIOLATED)
+Pin _66555_/A ^
+max slew    0.5000
+slew        0.7020
+------------------
+Slack      -0.2020 (VIOLATED)
+Pin _66418_/C ^
+max slew    0.5000
+slew        0.6968
+------------------
+Slack      -0.1968 (VIOLATED)
+Pin wire17818/X ^
+max slew    0.5000
+slew        0.6943
+------------------
+Slack      -0.1943 (VIOLATED)
+Pin _66644_/B1 ^
+max slew    0.5000
+slew        0.6911
+------------------
+Slack      -0.1911 (VIOLATED)
+Pin _66440_/C2 ^
+max slew    0.5000
+slew        0.6911
+------------------
+Slack      -0.1911 (VIOLATED)
+Pin _66399_/A2 ^
+max slew    0.5000
+slew        0.6911
+------------------
+Slack      -0.1911 (VIOLATED)
+Pin _66337_/C2 ^
+max slew    0.5000
+slew        0.6910
+------------------
+Slack      -0.1910 (VIOLATED)
+Pin _65804_/A2 ^
+max slew    0.5000
+slew        0.6910
+------------------
+Slack      -0.1910 (VIOLATED)
+Pin _66265_/C2 ^
+max slew    0.5000
+slew        0.6904
+------------------
+Slack      -0.1904 (VIOLATED)
+Pin _66298_/C1 ^
+max slew    0.5000
+slew        0.6903
+------------------
+Slack      -0.1903 (VIOLATED)
+Pin _66773_/B1 ^
+max slew    0.5000
+slew        0.6903
+------------------
+Slack      -0.1903 (VIOLATED)
+Pin _66824_/C1 ^
+max slew    0.5000
+slew        0.6903
+------------------
+Slack      -0.1903 (VIOLATED)
+Pin _66754_/C1 ^
+max slew    0.5000
+slew        0.6903
+------------------
+Slack      -0.1903 (VIOLATED)
+Pin _66587_/C1 ^
+max slew    0.5000
+slew        0.6903
+------------------
+Slack      -0.1903 (VIOLATED)
+Pin _66217_/B1 ^
+max slew    0.5000
+slew        0.6903
+------------------
+Slack      -0.1903 (VIOLATED)
+Pin _66602_/B1 ^
+max slew    0.5000
+slew        0.6900
+------------------
+Slack      -0.1900 (VIOLATED)
+Pin _66689_/B1 ^
+max slew    0.5000
+slew        0.6899
+------------------
+Slack      -0.1899 (VIOLATED)
+Pin _66728_/B1 ^
+max slew    0.5000
+slew        0.6899
+------------------
+Slack      -0.1899 (VIOLATED)
+Pin _66483_/B1 ^
+max slew    0.5000
+slew        0.6899
+------------------
+Slack      -0.1899 (VIOLATED)
+Pin fanout19293/X ^
+max slew    0.5000
+slew        0.6899
+------------------
+Slack      -0.1899 (VIOLATED)
+Pin _66400_/X ^
+max slew    0.5000
+slew        0.6884
+------------------
+Slack      -0.1884 (VIOLATED)
+Pin _41472_/B1 ^
+max slew    0.5000
+slew        0.6865
+------------------
+Slack      -0.1865 (VIOLATED)
+Pin _41365_/B ^
+max slew    0.5000
+slew        0.6864
+------------------
+Slack      -0.1864 (VIOLATED)
+Pin fanout18589/A ^
+max slew    0.5000
+slew        0.6861
+------------------
+Slack      -0.1861 (VIOLATED)
+Pin _44187_/A2 ^
+max slew    0.5000
+slew        0.6860
+------------------
+Slack      -0.1860 (VIOLATED)
+Pin _44161_/B1 ^
+max slew    0.5000
+slew        0.6860
+------------------
+Slack      -0.1860 (VIOLATED)
+Pin _44148_/B ^
+max slew    0.5000
+slew        0.6860
+------------------
+Slack      -0.1860 (VIOLATED)
+Pin _44174_/A3 ^
+max slew    0.5000
+slew        0.6860
+------------------
+Slack      -0.1860 (VIOLATED)
+Pin _44269_/B1 ^
+max slew    0.5000
+slew        0.6860
+------------------
+Slack      -0.1860 (VIOLATED)
+Pin _44153_/B ^
+max slew    0.5000
+slew        0.6860
+------------------
+Slack      -0.1860 (VIOLATED)
+Pin _44310_/A2 ^
+max slew    0.5000
+slew        0.6860
+------------------
+Slack      -0.1860 (VIOLATED)
+Pin fanout18590/X ^
+max slew    0.5000
+slew        0.6860
+------------------
+Slack      -0.1860 (VIOLATED)
+Pin fanout19540/A ^
+max slew    0.5000
+slew        0.6454
+------------------
+Slack      -0.1454 (VIOLATED)
+Pin wire19543/A ^
+max slew    0.5000
+slew        0.6454
+------------------
+Slack      -0.1454 (VIOLATED)
+Pin _57026_/A2 ^
+max slew    0.5000
+slew        0.6447
+------------------
+Slack      -0.1447 (VIOLATED)
+Pin _57023_/B ^
+max slew    0.5000
+slew        0.6447
+------------------
+Slack      -0.1447 (VIOLATED)
+Pin _57524_/B ^
+max slew    0.5000
+slew        0.6447
+------------------
+Slack      -0.1447 (VIOLATED)
+Pin _57548_/B ^
+max slew    0.5000
+slew        0.6447
+------------------
+Slack      -0.1447 (VIOLATED)
+Pin _57507_/B ^
+max slew    0.5000
+slew        0.6447
+------------------
+Slack      -0.1447 (VIOLATED)
+Pin _57511_/B ^
+max slew    0.5000
+slew        0.6447
+------------------
+Slack      -0.1447 (VIOLATED)
+Pin _57650_/D ^
+max slew    0.5000
+slew        0.6446
+------------------
+Slack      -0.1446 (VIOLATED)
+Pin _57720_/A2 ^
+max slew    0.5000
+slew        0.6446
+------------------
+Slack      -0.1446 (VIOLATED)
+Pin _57685_/B ^
+max slew    0.5000
+slew        0.6445
+------------------
+Slack      -0.1445 (VIOLATED)
+Pin _57271_/A2 ^
+max slew    0.5000
+slew        0.6445
+------------------
+Slack      -0.1445 (VIOLATED)
+Pin _57270_/B ^
+max slew    0.5000
+slew        0.6445
+------------------
+Slack      -0.1445 (VIOLATED)
+Pin _57300_/B1 ^
+max slew    0.5000
+slew        0.6445
+------------------
+Slack      -0.1445 (VIOLATED)
+Pin _57976_/B ^
+max slew    0.5000
+slew        0.6445
+------------------
+Slack      -0.1445 (VIOLATED)
+Pin _57964_/B ^
+max slew    0.5000
+slew        0.6445
+------------------
+Slack      -0.1445 (VIOLATED)
+Pin _57719_/B ^
+max slew    0.5000
+slew        0.6445
+------------------
+Slack      -0.1445 (VIOLATED)
+Pin _57747_/B ^
+max slew    0.5000
+slew        0.6445
+------------------
+Slack      -0.1445 (VIOLATED)
+Pin fanout18362/X ^
+max slew    0.5000
+slew        0.6445
+------------------
+Slack      -0.1445 (VIOLATED)
+Pin _54757_/C1 ^
+max slew    0.5000
+slew        0.6353
+------------------
+Slack      -0.1353 (VIOLATED)
+Pin _54826_/A ^
+max slew    0.5000
+slew        0.6353
+------------------
+Slack      -0.1353 (VIOLATED)
+Pin _34219_/A ^
+max slew    0.5000
+slew        0.6353
+------------------
+Slack      -0.1353 (VIOLATED)
+Pin _34220_/A ^
+max slew    0.5000
+slew        0.6352
+------------------
+Slack      -0.1352 (VIOLATED)
+Pin _54950_/A ^
+max slew    0.5000
+slew        0.6351
+------------------
+Slack      -0.1351 (VIOLATED)
+Pin _54967_/C1 ^
+max slew    0.5000
+slew        0.6350
+------------------
+Slack      -0.1350 (VIOLATED)
+Pin _58656_/A ^
+max slew    0.5000
+slew        0.6349
+------------------
+Slack      -0.1349 (VIOLATED)
+Pin _67054_/C1 ^
+max slew    0.5000
+slew        0.6349
+------------------
+Slack      -0.1349 (VIOLATED)
+Pin _54966_/A ^
+max slew    0.5000
+slew        0.6349
+------------------
+Slack      -0.1349 (VIOLATED)
+Pin _58687_/B2 ^
+max slew    0.5000
+slew        0.6349
+------------------
+Slack      -0.1349 (VIOLATED)
+Pin _58717_/A ^
+max slew    0.5000
+slew        0.6349
+------------------
+Slack      -0.1349 (VIOLATED)
+Pin _58720_/A1 ^
+max slew    0.5000
+slew        0.6349
+------------------
+Slack      -0.1349 (VIOLATED)
+Pin _58734_/A ^
+max slew    0.5000
+slew        0.6349
+------------------
+Slack      -0.1349 (VIOLATED)
+Pin _58735_/A ^
+max slew    0.5000
+slew        0.6349
+------------------
+Slack      -0.1349 (VIOLATED)
+Pin _58551_/A ^
+max slew    0.5000
+slew        0.6349
+------------------
+Slack      -0.1349 (VIOLATED)
+Pin _58522_/A1 ^
+max slew    0.5000
+slew        0.6348
+------------------
+Slack      -0.1348 (VIOLATED)
+Pin fanout19178/X ^
+max slew    0.5000
+slew        0.6348
+------------------
+Slack      -0.1348 (VIOLATED)
+Pin load_slew19544/A ^
+max slew    0.5000
+slew        0.6314
+------------------
+Slack      -0.1314 (VIOLATED)
+Pin wire22211/X ^
+max slew    0.5000
+slew        0.6314
+------------------
+Slack      -0.1314 (VIOLATED)
+Pin _66719_/A1 ^
+max slew    0.5000
+slew        0.6312
+------------------
+Slack      -0.1312 (VIOLATED)
+Pin _40679_/B2 ^
+max slew    0.5000
+slew        0.6310
+------------------
+Slack      -0.1310 (VIOLATED)
+Pin _40700_/A ^
+max slew    0.5000
+slew        0.6310
+------------------
+Slack      -0.1310 (VIOLATED)
+Pin _40810_/B ^
+max slew    0.5000
+slew        0.6310
+------------------
+Slack      -0.1310 (VIOLATED)
+Pin _68840_/Q ^
+max slew    0.5000
+slew        0.6310
+------------------
+Slack      -0.1310 (VIOLATED)
+Pin _45951_/B1 ^
+max slew    0.5000
+slew        0.6159
+------------------
+Slack      -0.1159 (VIOLATED)
+Pin _45962_/B ^
+max slew    0.5000
+slew        0.6159
+------------------
+Slack      -0.1159 (VIOLATED)
+Pin _47793_/B ^
+max slew    0.5000
+slew        0.6159
+------------------
+Slack      -0.1159 (VIOLATED)
+Pin _47795_/B1 ^
+max slew    0.5000
+slew        0.6159
+------------------
+Slack      -0.1159 (VIOLATED)
+Pin _47816_/D ^
+max slew    0.5000
+slew        0.6159
+------------------
+Slack      -0.1159 (VIOLATED)
+Pin _47850_/B ^
+max slew    0.5000
+slew        0.6158
+------------------
+Slack      -0.1158 (VIOLATED)
+Pin _47392_/B ^
+max slew    0.5000
+slew        0.6158
+------------------
+Slack      -0.1158 (VIOLATED)
+Pin _47393_/B1 ^
+max slew    0.5000
+slew        0.6158
+------------------
+Slack      -0.1158 (VIOLATED)
+Pin _46916_/B ^
+max slew    0.5000
+slew        0.6158
+------------------
+Slack      -0.1158 (VIOLATED)
+Pin _46909_/B1 ^
+max slew    0.5000
+slew        0.6158
+------------------
+Slack      -0.1158 (VIOLATED)
+Pin _46740_/B1 ^
+max slew    0.5000
+slew        0.6158
+------------------
+Slack      -0.1158 (VIOLATED)
+Pin _46768_/D ^
+max slew    0.5000
+slew        0.6158
+------------------
+Slack      -0.1158 (VIOLATED)
+Pin _46864_/B1 ^
+max slew    0.5000
+slew        0.6158
+------------------
+Slack      -0.1158 (VIOLATED)
+Pin _46862_/B ^
+max slew    0.5000
+slew        0.6158
+------------------
+Slack      -0.1158 (VIOLATED)
+Pin _46836_/B ^
+max slew    0.5000
+slew        0.6157
+------------------
+Slack      -0.1157 (VIOLATED)
+Pin _48284_/B ^
+max slew    0.5000
+slew        0.6156
+------------------
+Slack      -0.1156 (VIOLATED)
+Pin fanout18516/X ^
+max slew    0.5000
+slew        0.6156
+------------------
+Slack      -0.1156 (VIOLATED)
+Pin _60710_/B1 ^
+max slew    0.5000
+slew        0.6150
+------------------
+Slack      -0.1150 (VIOLATED)
+Pin _60727_/B1 ^
+max slew    0.5000
+slew        0.6150
+------------------
+Slack      -0.1150 (VIOLATED)
+Pin _61217_/B1 ^
+max slew    0.5000
+slew        0.6149
+------------------
+Slack      -0.1149 (VIOLATED)
+Pin _61214_/B1 ^
+max slew    0.5000
+slew        0.6149
+------------------
+Slack      -0.1149 (VIOLATED)
+Pin _61204_/B1 ^
+max slew    0.5000
+slew        0.6149
+------------------
+Slack      -0.1149 (VIOLATED)
+Pin _60718_/B1 ^
+max slew    0.5000
+slew        0.6149
+------------------
+Slack      -0.1149 (VIOLATED)
+Pin _60714_/B1 ^
+max slew    0.5000
+slew        0.6149
+------------------
+Slack      -0.1149 (VIOLATED)
+Pin _61211_/B1 ^
+max slew    0.5000
+slew        0.6149
+------------------
+Slack      -0.1149 (VIOLATED)
+Pin _61208_/B1 ^
+max slew    0.5000
+slew        0.6148
+------------------
+Slack      -0.1148 (VIOLATED)
+Pin _61186_/B1 ^
+max slew    0.5000
+slew        0.6146
+------------------
+Slack      -0.1146 (VIOLATED)
+Pin _44594_/B1 ^
+max slew    0.5000
+slew        0.6146
+------------------
+Slack      -0.1146 (VIOLATED)
+Pin _44591_/B1 ^
+max slew    0.5000
+slew        0.6146
+------------------
+Slack      -0.1146 (VIOLATED)
+Pin _44582_/B1 ^
+max slew    0.5000
+slew        0.6144
+------------------
+Slack      -0.1144 (VIOLATED)
+Pin _43649_/B1 ^
+max slew    0.5000
+slew        0.6144
+------------------
+Slack      -0.1144 (VIOLATED)
+Pin _59310_/B1 ^
+max slew    0.5000
+slew        0.6144
+------------------
+Slack      -0.1144 (VIOLATED)
+Pin _59314_/B1 ^
+max slew    0.5000
+slew        0.6144
+------------------
+Slack      -0.1144 (VIOLATED)
+Pin fanout16615/X ^
+max slew    0.5000
+slew        0.6144
+------------------
+Slack      -0.1144 (VIOLATED)
+Pin _66520_/A1 ^
+max slew    0.5000
+slew        0.6044
+------------------
+Slack      -0.1044 (VIOLATED)
+Pin _35685_/A1 ^
+max slew    0.5000
+slew        0.6044
+------------------
+Slack      -0.1044 (VIOLATED)
+Pin _35720_/A ^
+max slew    0.5000
+slew        0.6044
+------------------
+Slack      -0.1044 (VIOLATED)
+Pin _35970_/A2 ^
+max slew    0.5000
+slew        0.6044
+------------------
+Slack      -0.1044 (VIOLATED)
+Pin _69150_/Q ^
+max slew    0.5000
+slew        0.6044
+------------------
+Slack      -0.1044 (VIOLATED)
+Pin wire17163/A ^
+max slew    0.5000
+slew        0.5989
+------------------
+Slack      -0.0989 (VIOLATED)
+Pin _64846_/S ^
+max slew    0.5000
+slew        0.5989
+------------------
+Slack      -0.0989 (VIOLATED)
+Pin _64842_/S ^
+max slew    0.5000
+slew        0.5988
+------------------
+Slack      -0.0988 (VIOLATED)
+Pin _64845_/S ^
+max slew    0.5000
+slew        0.5988
+------------------
+Slack      -0.0988 (VIOLATED)
+Pin _36619_/B1 ^
+max slew    0.5000
+slew        0.5982
+------------------
+Slack      -0.0982 (VIOLATED)
+Pin _36618_/Y ^
+max slew    0.5000
+slew        0.5982
+------------------
+Slack      -0.0982 (VIOLATED)
+Pin _66384_/A ^
+max slew    0.5000
+slew        0.5922
+------------------
+Slack      -0.0922 (VIOLATED)
+Pin _60871_/A ^
+max slew    0.5000
+slew        0.5921
+------------------
+Slack      -0.0921 (VIOLATED)
+Pin _60805_/A1 ^
+max slew    0.5000
+slew        0.5921
+------------------
+Slack      -0.0921 (VIOLATED)
+Pin _61204_/A2 ^
+max slew    0.5000
+slew        0.5921
+------------------
+Slack      -0.0921 (VIOLATED)
+Pin _70408_/Q ^
+max slew    0.5000
+slew        0.5919
+------------------
+Slack      -0.0919 (VIOLATED)
+Pin _66412_/C1 ^
+max slew    0.5000
+slew        0.5899
+------------------
+Slack      -0.0899 (VIOLATED)
+Pin max_length22752/X ^
+max slew    0.5000
+slew        0.5882
+------------------
+Slack      -0.0882 (VIOLATED)
+Pin _44721_/B1 ^
+max slew    0.5000
+slew        0.5873
+------------------
+Slack      -0.0873 (VIOLATED)
+Pin _44610_/B1 ^
+max slew    0.5000
+slew        0.5873
+------------------
+Slack      -0.0873 (VIOLATED)
+Pin _66860_/S ^
+max slew    0.5000
+slew        0.5873
+------------------
+Slack      -0.0873 (VIOLATED)
+Pin _68003_/B1 ^
+max slew    0.5000
+slew        0.5872
+------------------
+Slack      -0.0872 (VIOLATED)
+Pin _66859_/S ^
+max slew    0.5000
+slew        0.5872
+------------------
+Slack      -0.0872 (VIOLATED)
+Pin fanout19998/A ^
+max slew    0.5000
+slew        0.5868
+------------------
+Slack      -0.0868 (VIOLATED)
+Pin _66846_/C1 ^
+max slew    0.5000
+slew        0.5867
+------------------
+Slack      -0.0867 (VIOLATED)
+Pin _35023_/C1 ^
+max slew    0.5000
+slew        0.5867
+------------------
+Slack      -0.0867 (VIOLATED)
+Pin _35022_/C1 ^
+max slew    0.5000
+slew        0.5867
+------------------
+Slack      -0.0867 (VIOLATED)
+Pin _35033_/S ^
+max slew    0.5000
+slew        0.5866
+------------------
+Slack      -0.0866 (VIOLATED)
+Pin _35034_/S ^
+max slew    0.5000
+slew        0.5866
+------------------
+Slack      -0.0866 (VIOLATED)
+Pin fanout19999/X ^
+max slew    0.5000
+slew        0.5866
+------------------
+Slack      -0.0866 (VIOLATED)
+Pin _61086_/B ^
+max slew    0.5000
+slew        0.5861
+------------------
+Slack      -0.0861 (VIOLATED)
+Pin _61128_/A2 ^
+max slew    0.5000
+slew        0.5861
+------------------
+Slack      -0.0861 (VIOLATED)
+Pin _59522_/B1 ^
+max slew    0.5000
+slew        0.5861
+------------------
+Slack      -0.0861 (VIOLATED)
+Pin _59676_/A2 ^
+max slew    0.5000
+slew        0.5861
+------------------
+Slack      -0.0861 (VIOLATED)
+Pin _59621_/A2 ^
+max slew    0.5000
+slew        0.5861
+------------------
+Slack      -0.0861 (VIOLATED)
+Pin _60644_/B ^
+max slew    0.5000
+slew        0.5861
+------------------
+Slack      -0.0861 (VIOLATED)
+Pin _60646_/B1 ^
+max slew    0.5000
+slew        0.5861
+------------------
+Slack      -0.0861 (VIOLATED)
+Pin _60645_/B ^
+max slew    0.5000
+slew        0.5861
+------------------
+Slack      -0.0861 (VIOLATED)
+Pin _59648_/B1 ^
+max slew    0.5000
+slew        0.5861
+------------------
+Slack      -0.0861 (VIOLATED)
+Pin _59039_/B1 ^
+max slew    0.5000
+slew        0.5861
+------------------
+Slack      -0.0861 (VIOLATED)
+Pin _59148_/A2 ^
+max slew    0.5000
+slew        0.5861
+------------------
+Slack      -0.0861 (VIOLATED)
+Pin _59175_/B1 ^
+max slew    0.5000
+slew        0.5860
+------------------
+Slack      -0.0860 (VIOLATED)
+Pin fanout18340/A ^
+max slew    0.5000
+slew        0.5860
+------------------
+Slack      -0.0860 (VIOLATED)
+Pin fanout18341/X ^
+max slew    0.5000
+slew        0.5860
+------------------
+Slack      -0.0860 (VIOLATED)
+Pin _57059_/A ^
+max slew    0.5000
+slew        0.5775
+------------------
+Slack      -0.0775 (VIOLATED)
+Pin _57271_/B2 ^
+max slew    0.5000
+slew        0.5773
+------------------
+Slack      -0.0773 (VIOLATED)
+Pin _66269_/B2 ^
+max slew    0.5000
+slew        0.5756
+------------------
+Slack      -0.0756 (VIOLATED)
+Pin _41625_/B1 ^
+max slew    0.5000
+slew        0.5756
+------------------
+Slack      -0.0756 (VIOLATED)
+Pin wire17422/A ^
+max slew    0.5000
+slew        0.5755
+------------------
+Slack      -0.0755 (VIOLATED)
+Pin _41162_/B1 ^
+max slew    0.5000
+slew        0.5755
+------------------
+Slack      -0.0755 (VIOLATED)
+Pin _66834_/Y ^
+max slew    0.5000
+slew        0.5755
+------------------
+Slack      -0.0755 (VIOLATED)
+Pin _41192_/A2 ^
+max slew    0.5000
+slew        0.5755
+------------------
+Slack      -0.0755 (VIOLATED)
+Pin _41190_/C ^
+max slew    0.5000
+slew        0.5754
+------------------
+Slack      -0.0754 (VIOLATED)
+Pin _58031_/A ^
+max slew    0.5000
+slew        0.5754
+------------------
+Slack      -0.0754 (VIOLATED)
+Pin _58346_/A1 ^
+max slew    0.5000
+slew        0.5754
+------------------
+Slack      -0.0754 (VIOLATED)
+Pin _58360_/A2 ^
+max slew    0.5000
+slew        0.5754
+------------------
+Slack      -0.0754 (VIOLATED)
+Pin _70526_/Q ^
+max slew    0.5000
+slew        0.5754
+------------------
+Slack      -0.0754 (VIOLATED)
+Pin _44029_/A2 ^
+max slew    0.5000
+slew        0.5753
+------------------
+Slack      -0.0753 (VIOLATED)
+Pin _43551_/A2 ^
+max slew    0.5000
+slew        0.5752
+------------------
+Slack      -0.0752 (VIOLATED)
+Pin _41231_/B ^
+max slew    0.5000
+slew        0.5752
+------------------
+Slack      -0.0752 (VIOLATED)
+Pin _41245_/A2 ^
+max slew    0.5000
+slew        0.5752
+------------------
+Slack      -0.0752 (VIOLATED)
+Pin _43520_/B ^
+max slew    0.5000
+slew        0.5750
+------------------
+Slack      -0.0750 (VIOLATED)
+Pin _41697_/A2 ^
+max slew    0.5000
+slew        0.5750
+------------------
+Slack      -0.0750 (VIOLATED)
+Pin _41651_/C ^
+max slew    0.5000
+slew        0.5750
+------------------
+Slack      -0.0750 (VIOLATED)
+Pin _41653_/A2 ^
+max slew    0.5000
+slew        0.5750
+------------------
+Slack      -0.0750 (VIOLATED)
+Pin _43495_/A2 ^
+max slew    0.5000
+slew        0.5749
+------------------
+Slack      -0.0749 (VIOLATED)
+Pin _44359_/C ^
+max slew    0.5000
+slew        0.5748
+------------------
+Slack      -0.0748 (VIOLATED)
+Pin _44449_/A2 ^
+max slew    0.5000
+slew        0.5747
+------------------
+Slack      -0.0747 (VIOLATED)
+Pin _44495_/A2 ^
+max slew    0.5000
+slew        0.5747
+------------------
+Slack      -0.0747 (VIOLATED)
+Pin fanout18560/X ^
+max slew    0.5000
+slew        0.5747
+------------------
+Slack      -0.0747 (VIOLATED)
+Pin rd_data[9] ^
+max slew    0.5000
+slew        0.5719
+------------------
+Slack      -0.0719 (VIOLATED)
+Pin _66524_/Y ^
+max slew    0.5000
+slew        0.5719
+------------------
+Slack      -0.0719 (VIOLATED)
+Pin fanout19384/A ^
+max slew    0.5000
+slew        0.5694
+------------------
+Slack      -0.0694 (VIOLATED)
+Pin fanout19383/A ^
+max slew    0.5000
+slew        0.5694
+------------------
+Slack      -0.0694 (VIOLATED)
+Pin _60583_/B1 ^
+max slew    0.5000
+slew        0.5692
+------------------
+Slack      -0.0692 (VIOLATED)
+Pin _60554_/B ^
+max slew    0.5000
+slew        0.5692
+------------------
+Slack      -0.0692 (VIOLATED)
+Pin _61038_/B ^
+max slew    0.5000
+slew        0.5690
+------------------
+Slack      -0.0690 (VIOLATED)
+Pin _61037_/B ^
+max slew    0.5000
+slew        0.5690
+------------------
+Slack      -0.0690 (VIOLATED)
+Pin _59380_/B ^
+max slew    0.5000
+slew        0.5690
+------------------
+Slack      -0.0690 (VIOLATED)
+Pin _59466_/B ^
+max slew    0.5000
+slew        0.5690
+------------------
+Slack      -0.0690 (VIOLATED)
+Pin _59396_/A2 ^
+max slew    0.5000
+slew        0.5690
+------------------
+Slack      -0.0690 (VIOLATED)
+Pin _59374_/D ^
+max slew    0.5000
+slew        0.5690
+------------------
+Slack      -0.0690 (VIOLATED)
+Pin _59526_/B ^
+max slew    0.5000
+slew        0.5690
+------------------
+Slack      -0.0690 (VIOLATED)
+Pin _59527_/C ^
+max slew    0.5000
+slew        0.5689
+------------------
+Slack      -0.0689 (VIOLATED)
+Pin _59599_/A2 ^
+max slew    0.5000
+slew        0.5689
+------------------
+Slack      -0.0689 (VIOLATED)
+Pin _59562_/B1 ^
+max slew    0.5000
+slew        0.5689
+------------------
+Slack      -0.0689 (VIOLATED)
+Pin _59587_/B ^
+max slew    0.5000
+slew        0.5688
+------------------
+Slack      -0.0688 (VIOLATED)
+Pin _59625_/B ^
+max slew    0.5000
+slew        0.5686
+------------------
+Slack      -0.0686 (VIOLATED)
+Pin fanout19385/X ^
+max slew    0.5000
+slew        0.5686
+------------------
+Slack      -0.0686 (VIOLATED)
+Pin _66404_/A1 ^
+max slew    0.5000
+slew        0.5670
+------------------
+Slack      -0.0670 (VIOLATED)
+Pin _54676_/A1 ^
+max slew    0.5000
+slew        0.5670
+------------------
+Slack      -0.0670 (VIOLATED)
+Pin _54741_/A ^
+max slew    0.5000
+slew        0.5670
+------------------
+Slack      -0.0670 (VIOLATED)
+Pin _55076_/A2 ^
+max slew    0.5000
+slew        0.5670
+------------------
+Slack      -0.0670 (VIOLATED)
+Pin _70655_/Q ^
+max slew    0.5000
+slew        0.5670
+------------------
+Slack      -0.0670 (VIOLATED)
+Pin _61032_/B1 ^
+max slew    0.5000
+slew        0.5635
+------------------
+Slack      -0.0635 (VIOLATED)
+Pin _59109_/B ^
+max slew    0.5000
+slew        0.5634
+------------------
+Slack      -0.0634 (VIOLATED)
+Pin _60988_/B ^
+max slew    0.5000
+slew        0.5634
+------------------
+Slack      -0.0634 (VIOLATED)
+Pin _61085_/B ^
+max slew    0.5000
+slew        0.5634
+------------------
+Slack      -0.0634 (VIOLATED)
+Pin _61107_/B ^
+max slew    0.5000
+slew        0.5634
+------------------
+Slack      -0.0634 (VIOLATED)
+Pin _60513_/B ^
+max slew    0.5000
+slew        0.5634
+------------------
+Slack      -0.0634 (VIOLATED)
+Pin _61141_/B ^
+max slew    0.5000
+slew        0.5634
+------------------
+Slack      -0.0634 (VIOLATED)
+Pin _61150_/A2 ^
+max slew    0.5000
+slew        0.5634
+------------------
+Slack      -0.0634 (VIOLATED)
+Pin _59203_/B1 ^
+max slew    0.5000
+slew        0.5634
+------------------
+Slack      -0.0634 (VIOLATED)
+Pin _61134_/B ^
+max slew    0.5000
+slew        0.5634
+------------------
+Slack      -0.0634 (VIOLATED)
+Pin _59834_/C ^
+max slew    0.5000
+slew        0.5634
+------------------
+Slack      -0.0634 (VIOLATED)
+Pin _59674_/D ^
+max slew    0.5000
+slew        0.5634
+------------------
+Slack      -0.0634 (VIOLATED)
+Pin _59584_/B ^
+max slew    0.5000
+slew        0.5634
+------------------
+Slack      -0.0634 (VIOLATED)
+Pin _60652_/B1 ^
+max slew    0.5000
+slew        0.5634
+------------------
+Slack      -0.0634 (VIOLATED)
+Pin _60672_/C ^
+max slew    0.5000
+slew        0.5634
+------------------
+Slack      -0.0634 (VIOLATED)
+Pin _60772_/C ^
+max slew    0.5000
+slew        0.5634
+------------------
+Slack      -0.0634 (VIOLATED)
+Pin fanout18336/X ^
+max slew    0.5000
+slew        0.5634
+------------------
+Slack      -0.0634 (VIOLATED)
+Pin wire20940/A ^
+max slew    0.5000
+slew        0.5624
+------------------
+Slack      -0.0624 (VIOLATED)
+Pin _66458_/C1 ^
+max slew    0.5000
+slew        0.5602
+------------------
+Slack      -0.0602 (VIOLATED)
+Pin _40507_/A ^
+max slew    0.5000
+slew        0.5600
+------------------
+Slack      -0.0600 (VIOLATED)
+Pin _40474_/A1 ^
+max slew    0.5000
+slew        0.5600
+------------------
+Slack      -0.0600 (VIOLATED)
+Pin _40786_/A2 ^
+max slew    0.5000
+slew        0.5600
+------------------
+Slack      -0.0600 (VIOLATED)
+Pin _68847_/Q ^
+max slew    0.5000
+slew        0.5598
+------------------
+Slack      -0.0598 (VIOLATED)
+Pin _46646_/Y ^
+max slew    0.5000
+slew        0.5572
+------------------
+Slack      -0.0572 (VIOLATED)
+Pin _46647_/B ^
+max slew    0.5000
+slew        0.5572
+------------------
+Slack      -0.0572 (VIOLATED)
+Pin _46650_/A2 ^
+max slew    0.5000
+slew        0.5572
+------------------
+Slack      -0.0572 (VIOLATED)
+Pin _46678_/A ^
+max slew    0.5000
+slew        0.5572
+------------------
+Slack      -0.0572 (VIOLATED)
+Pin _59438_/A ^
+max slew    0.5000
+slew        0.5563
+------------------
+Slack      -0.0563 (VIOLATED)
+Pin _65748_/A ^
+max slew    0.5000
+slew        0.5563
+------------------
+Slack      -0.0563 (VIOLATED)
+Pin _59767_/A ^
+max slew    0.5000
+slew        0.5563
+------------------
+Slack      -0.0563 (VIOLATED)
+Pin _59450_/A ^
+max slew    0.5000
+slew        0.5563
+------------------
+Slack      -0.0563 (VIOLATED)
+Pin _59435_/B ^
+max slew    0.5000
+slew        0.5563
+------------------
+Slack      -0.0563 (VIOLATED)
+Pin _59483_/A ^
+max slew    0.5000
+slew        0.5563
+------------------
+Slack      -0.0563 (VIOLATED)
+Pin _59411_/Y ^
+max slew    0.5000
+slew        0.5563
+------------------
+Slack      -0.0563 (VIOLATED)
+Pin _40784_/A1 ^
+max slew    0.5000
+slew        0.5563
+------------------
+Slack      -0.0563 (VIOLATED)
+Pin _37909_/A1 ^
+max slew    0.5000
+slew        0.5563
+------------------
+Slack      -0.0563 (VIOLATED)
+Pin _40787_/A1 ^
+max slew    0.5000
+slew        0.5563
+------------------
+Slack      -0.0563 (VIOLATED)
+Pin _40783_/A1 ^
+max slew    0.5000
+slew        0.5563
+------------------
+Slack      -0.0563 (VIOLATED)
+Pin _40786_/A1 ^
+max slew    0.5000
+slew        0.5563
+------------------
+Slack      -0.0563 (VIOLATED)
+Pin _37910_/A1 ^
+max slew    0.5000
+slew        0.5563
+------------------
+Slack      -0.0563 (VIOLATED)
+Pin _37912_/A1 ^
+max slew    0.5000
+slew        0.5563
+------------------
+Slack      -0.0563 (VIOLATED)
+Pin _37913_/A1 ^
+max slew    0.5000
+slew        0.5563
+------------------
+Slack      -0.0563 (VIOLATED)
+Pin _40794_/A1 ^
+max slew    0.5000
+slew        0.5562
+------------------
+Slack      -0.0562 (VIOLATED)
+Pin _40795_/A1 ^
+max slew    0.5000
+slew        0.5562
+------------------
+Slack      -0.0562 (VIOLATED)
+Pin _38398_/A1 ^
+max slew    0.5000
+slew        0.5562
+------------------
+Slack      -0.0562 (VIOLATED)
+Pin _38397_/A1 ^
+max slew    0.5000
+slew        0.5562
+------------------
+Slack      -0.0562 (VIOLATED)
+Pin _40797_/A1 ^
+max slew    0.5000
+slew        0.5562
+------------------
+Slack      -0.0562 (VIOLATED)
+Pin _40798_/A1 ^
+max slew    0.5000
+slew        0.5562
+------------------
+Slack      -0.0562 (VIOLATED)
+Pin _40800_/A1 ^
+max slew    0.5000
+slew        0.5562
+------------------
+Slack      -0.0562 (VIOLATED)
+Pin _40801_/A1 ^
+max slew    0.5000
+slew        0.5562
+------------------
+Slack      -0.0562 (VIOLATED)
+Pin fanout19954/X ^
+max slew    0.5000
+slew        0.5562
+------------------
+Slack      -0.0562 (VIOLATED)
+Pin fanout19591/A ^
+max slew    0.5000
+slew        0.5549
+------------------
+Slack      -0.0549 (VIOLATED)
+Pin _66655_/Y ^
+max slew    0.5000
+slew        0.5545
+------------------
+Slack      -0.0545 (VIOLATED)
+Pin wire17605/A ^
+max slew    0.5000
+slew        0.5545
+------------------
+Slack      -0.0545 (VIOLATED)
+Pin _41653_/B1 ^
+max slew    0.5000
+slew        0.5544
+------------------
+Slack      -0.0544 (VIOLATED)
+Pin _41651_/D ^
+max slew    0.5000
+slew        0.5544
+------------------
+Slack      -0.0544 (VIOLATED)
+Pin _41566_/B ^
+max slew    0.5000
+slew        0.5543
+------------------
+Slack      -0.0543 (VIOLATED)
+Pin _41628_/B ^
+max slew    0.5000
+slew        0.5543
+------------------
+Slack      -0.0543 (VIOLATED)
+Pin _41567_/B ^
+max slew    0.5000
+slew        0.5543
+------------------
+Slack      -0.0543 (VIOLATED)
+Pin _41537_/B ^
+max slew    0.5000
+slew        0.5543
+------------------
+Slack      -0.0543 (VIOLATED)
+Pin _41243_/B ^
+max slew    0.5000
+slew        0.5543
+------------------
+Slack      -0.0543 (VIOLATED)
+Pin _41245_/B1 ^
+max slew    0.5000
+slew        0.5543
+------------------
+Slack      -0.0543 (VIOLATED)
+Pin _41192_/B1 ^
+max slew    0.5000
+slew        0.5543
+------------------
+Slack      -0.0543 (VIOLATED)
+Pin _41190_/D ^
+max slew    0.5000
+slew        0.5543
+------------------
+Slack      -0.0543 (VIOLATED)
+Pin _41062_/B ^
+max slew    0.5000
+slew        0.5542
+------------------
+Slack      -0.0542 (VIOLATED)
+Pin _44544_/A ^
+max slew    0.5000
+slew        0.5542
+------------------
+Slack      -0.0542 (VIOLATED)
+Pin _65899_/A1 ^
+max slew    0.5000
+slew        0.5542
+------------------
+Slack      -0.0542 (VIOLATED)
+Pin _44223_/A ^
+max slew    0.5000
+slew        0.5542
+------------------
+Slack      -0.0542 (VIOLATED)
+Pin _65898_/A1 ^
+max slew    0.5000
+slew        0.5542
+------------------
+Slack      -0.0542 (VIOLATED)
+Pin _44221_/Y ^
+max slew    0.5000
+slew        0.5542
+------------------
+Slack      -0.0542 (VIOLATED)
+Pin _59037_/A ^
+max slew    0.5000
+slew        0.5538
+------------------
+Slack      -0.0538 (VIOLATED)
+Pin wire20421/A ^
+max slew    0.5000
+slew        0.5538
+------------------
+Slack      -0.0538 (VIOLATED)
+Pin _51077_/A ^
+max slew    0.5000
+slew        0.5538
+------------------
+Slack      -0.0538 (VIOLATED)
+Pin _51107_/A ^
+max slew    0.5000
+slew        0.5538
+------------------
+Slack      -0.0538 (VIOLATED)
+Pin _51271_/A2 ^
+max slew    0.5000
+slew        0.5538
+------------------
+Slack      -0.0538 (VIOLATED)
+Pin _66613_/B2 ^
+max slew    0.5000
+slew        0.5538
+------------------
+Slack      -0.0538 (VIOLATED)
+Pin _68425_/Q ^
+max slew    0.5000
+slew        0.5538
+------------------
+Slack      -0.0538 (VIOLATED)
+Pin _52233_/A ^
+max slew    0.5000
+slew        0.5538
+------------------
+Slack      -0.0538 (VIOLATED)
+Pin _52270_/A2 ^
+max slew    0.5000
+slew        0.5538
+------------------
+Slack      -0.0538 (VIOLATED)
+Pin _56563_/A1 ^
+max slew    0.5000
+slew        0.5537
+------------------
+Slack      -0.0537 (VIOLATED)
+Pin _56520_/A ^
+max slew    0.5000
+slew        0.5537
+------------------
+Slack      -0.0537 (VIOLATED)
+Pin _56562_/A2 ^
+max slew    0.5000
+slew        0.5537
+------------------
+Slack      -0.0537 (VIOLATED)
+Pin _43551_/B1 ^
+max slew    0.5000
+slew        0.5536
+------------------
+Slack      -0.0536 (VIOLATED)
+Pin _56519_/A1 ^
+max slew    0.5000
+slew        0.5536
+------------------
+Slack      -0.0536 (VIOLATED)
+Pin _56517_/A ^
+max slew    0.5000
+slew        0.5536
+------------------
+Slack      -0.0536 (VIOLATED)
+Pin _56638_/A ^
+max slew    0.5000
+slew        0.5536
+------------------
+Slack      -0.0536 (VIOLATED)
+Pin _52413_/A1 ^
+max slew    0.5000
+slew        0.5535
+------------------
+Slack      -0.0535 (VIOLATED)
+Pin _52411_/A ^
+max slew    0.5000
+slew        0.5534
+------------------
+Slack      -0.0534 (VIOLATED)
+Pin _52482_/A1 ^
+max slew    0.5000
+slew        0.5534
+------------------
+Slack      -0.0534 (VIOLATED)
+Pin _56705_/A ^
+max slew    0.5000
+slew        0.5534
+------------------
+Slack      -0.0534 (VIOLATED)
+Pin _52443_/A ^
+max slew    0.5000
+slew        0.5534
+------------------
+Slack      -0.0534 (VIOLATED)
+Pin _52514_/A ^
+max slew    0.5000
+slew        0.5534
+------------------
+Slack      -0.0534 (VIOLATED)
+Pin _56671_/A ^
+max slew    0.5000
+slew        0.5534
+------------------
+Slack      -0.0534 (VIOLATED)
+Pin _56771_/A1 ^
+max slew    0.5000
+slew        0.5533
+------------------
+Slack      -0.0533 (VIOLATED)
+Pin fanout19582/X ^
+max slew    0.5000
+slew        0.5533
+------------------
+Slack      -0.0533 (VIOLATED)
+Pin _43403_/D ^
+max slew    0.5000
+slew        0.5533
+------------------
+Slack      -0.0533 (VIOLATED)
+Pin fanout18552/A ^
+max slew    0.5000
+slew        0.5530
+------------------
+Slack      -0.0530 (VIOLATED)
+Pin fanout18553/X ^
+max slew    0.5000
+slew        0.5530
+------------------
+Slack      -0.0530 (VIOLATED)
+Pin wire20422/X ^
+max slew    0.5000
+slew        0.5527
+------------------
+Slack      -0.0527 (VIOLATED)
+Pin _46564_/C ^
+max slew    0.5000
+slew        0.5512
+------------------
+Slack      -0.0512 (VIOLATED)
+Pin _46567_/B ^
+max slew    0.5000
+slew        0.5512
+------------------
+Slack      -0.0512 (VIOLATED)
+Pin _46679_/B1 ^
+max slew    0.5000
+slew        0.5512
+------------------
+Slack      -0.0512 (VIOLATED)
+Pin _46587_/B ^
+max slew    0.5000
+slew        0.5512
+------------------
+Slack      -0.0512 (VIOLATED)
+Pin _46780_/B1 ^
+max slew    0.5000
+slew        0.5512
+------------------
+Slack      -0.0512 (VIOLATED)
+Pin _46570_/C1 ^
+max slew    0.5000
+slew        0.5512
+------------------
+Slack      -0.0512 (VIOLATED)
+Pin _46571_/C1 ^
+max slew    0.5000
+slew        0.5512
+------------------
+Slack      -0.0512 (VIOLATED)
+Pin _46589_/B ^
+max slew    0.5000
+slew        0.5511
+------------------
+Slack      -0.0511 (VIOLATED)
+Pin _46588_/C ^
+max slew    0.5000
+slew        0.5511
+------------------
+Slack      -0.0511 (VIOLATED)
+Pin _46558_/B ^
+max slew    0.5000
+slew        0.5510
+------------------
+Slack      -0.0510 (VIOLATED)
+Pin _46578_/B1 ^
+max slew    0.5000
+slew        0.5510
+------------------
+Slack      -0.0510 (VIOLATED)
+Pin _48180_/B1 ^
+max slew    0.5000
+slew        0.5510
+------------------
+Slack      -0.0510 (VIOLATED)
+Pin _47996_/B ^
+max slew    0.5000
+slew        0.5510
+------------------
+Slack      -0.0510 (VIOLATED)
+Pin _47994_/B ^
+max slew    0.5000
+slew        0.5509
+------------------
+Slack      -0.0509 (VIOLATED)
+Pin _47973_/C ^
+max slew    0.5000
+slew        0.5509
+------------------
+Slack      -0.0509 (VIOLATED)
+Pin _48081_/B1 ^
+max slew    0.5000
+slew        0.5509
+------------------
+Slack      -0.0509 (VIOLATED)
+Pin fanout19421/X ^
+max slew    0.5000
+slew        0.5509
+------------------
+Slack      -0.0509 (VIOLATED)
+Pin _61032_/B2 ^
+max slew    0.5000
+slew        0.5507
+------------------
+Slack      -0.0507 (VIOLATED)
+Pin max_length22410/X ^
+max slew    0.5000
+slew        0.5506
+------------------
+Slack      -0.0506 (VIOLATED)
+Pin _43156_/A1 ^
+max slew    0.5000
+slew        0.5499
+------------------
+Slack      -0.0499 (VIOLATED)
+Pin _43159_/A1 ^
+max slew    0.5000
+slew        0.5499
+------------------
+Slack      -0.0499 (VIOLATED)
+Pin _43160_/A1 ^
+max slew    0.5000
+slew        0.5499
+------------------
+Slack      -0.0499 (VIOLATED)
+Pin _43162_/A1 ^
+max slew    0.5000
+slew        0.5499
+------------------
+Slack      -0.0499 (VIOLATED)
+Pin _43163_/A1 ^
+max slew    0.5000
+slew        0.5499
+------------------
+Slack      -0.0499 (VIOLATED)
+Pin _43165_/A1 ^
+max slew    0.5000
+slew        0.5499
+------------------
+Slack      -0.0499 (VIOLATED)
+Pin _43166_/A1 ^
+max slew    0.5000
+slew        0.5499
+------------------
+Slack      -0.0499 (VIOLATED)
+Pin _43168_/A1 ^
+max slew    0.5000
+slew        0.5499
+------------------
+Slack      -0.0499 (VIOLATED)
+Pin _43169_/A1 ^
+max slew    0.5000
+slew        0.5499
+------------------
+Slack      -0.0499 (VIOLATED)
+Pin _44097_/A1 ^
+max slew    0.5000
+slew        0.5499
+------------------
+Slack      -0.0499 (VIOLATED)
+Pin _44098_/A1 ^
+max slew    0.5000
+slew        0.5499
+------------------
+Slack      -0.0499 (VIOLATED)
+Pin _44100_/B1 ^
+max slew    0.5000
+slew        0.5499
+------------------
+Slack      -0.0499 (VIOLATED)
+Pin _44102_/A1 ^
+max slew    0.5000
+slew        0.5499
+------------------
+Slack      -0.0499 (VIOLATED)
+Pin _44106_/A1 ^
+max slew    0.5000
+slew        0.5499
+------------------
+Slack      -0.0499 (VIOLATED)
+Pin _44110_/A1 ^
+max slew    0.5000
+slew        0.5499
+------------------
+Slack      -0.0499 (VIOLATED)
+Pin _44111_/A1 ^
+max slew    0.5000
+slew        0.5499
+------------------
+Slack      -0.0499 (VIOLATED)
+Pin fanout19905/X ^
+max slew    0.5000
+slew        0.5499
+------------------
+Slack      -0.0499 (VIOLATED)
+Pin _66571_/B2 ^
+max slew    0.5000
+slew        0.5493
+------------------
+Slack      -0.0493 (VIOLATED)
+Pin _35242_/B2 ^
+max slew    0.5000
+slew        0.5493
+------------------
+Slack      -0.0493 (VIOLATED)
+Pin _35277_/A ^
+max slew    0.5000
+slew        0.5493
+------------------
+Slack      -0.0493 (VIOLATED)
+Pin _35457_/A2 ^
+max slew    0.5000
+slew        0.5493
+------------------
+Slack      -0.0493 (VIOLATED)
+Pin _69167_/Q ^
+max slew    0.5000
+slew        0.5493
+------------------
+Slack      -0.0493 (VIOLATED)
+Pin _39609_/B ^
+max slew    0.5000
+slew        0.5492
+------------------
+Slack      -0.0492 (VIOLATED)
+Pin _40606_/B ^
+max slew    0.5000
+slew        0.5492
+------------------
+Slack      -0.0492 (VIOLATED)
+Pin _39677_/B1 ^
+max slew    0.5000
+slew        0.5492
+------------------
+Slack      -0.0492 (VIOLATED)
+Pin _39645_/B ^
+max slew    0.5000
+slew        0.5492
+------------------
+Slack      -0.0492 (VIOLATED)
+Pin _39648_/A2 ^
+max slew    0.5000
+slew        0.5491
+------------------
+Slack      -0.0491 (VIOLATED)
+Pin _39647_/B ^
+max slew    0.5000
+slew        0.5491
+------------------
+Slack      -0.0491 (VIOLATED)
+Pin fanout18723/A ^
+max slew    0.5000
+slew        0.5490
+------------------
+Slack      -0.0490 (VIOLATED)
+Pin fanout18724/A ^
+max slew    0.5000
+slew        0.5489
+------------------
+Slack      -0.0489 (VIOLATED)
+Pin _38180_/A2 ^
+max slew    0.5000
+slew        0.5487
+------------------
+Slack      -0.0487 (VIOLATED)
+Pin _38179_/B ^
+max slew    0.5000
+slew        0.5487
+------------------
+Slack      -0.0487 (VIOLATED)
+Pin _38106_/D ^
+max slew    0.5000
+slew        0.5486
+------------------
+Slack      -0.0486 (VIOLATED)
+Pin _38107_/B1 ^
+max slew    0.5000
+slew        0.5486
+------------------
+Slack      -0.0486 (VIOLATED)
+Pin _40604_/B ^
+max slew    0.5000
+slew        0.5485
+------------------
+Slack      -0.0485 (VIOLATED)
+Pin _40635_/B1 ^
+max slew    0.5000
+slew        0.5485
+------------------
+Slack      -0.0485 (VIOLATED)
+Pin _40436_/B ^
+max slew    0.5000
+slew        0.5485
+------------------
+Slack      -0.0485 (VIOLATED)
+Pin _40563_/B ^
+max slew    0.5000
+slew        0.5485
+------------------
+Slack      -0.0485 (VIOLATED)
+Pin fanout18725/X ^
+max slew    0.5000
+slew        0.5485
+------------------
+Slack      -0.0485 (VIOLATED)
+Pin _58891_/B ^
+max slew    0.5000
+slew        0.5471
+------------------
+Slack      -0.0471 (VIOLATED)
+Pin _60782_/B ^
+max slew    0.5000
+slew        0.5471
+------------------
+Slack      -0.0471 (VIOLATED)
+Pin _60795_/B ^
+max slew    0.5000
+slew        0.5471
+------------------
+Slack      -0.0471 (VIOLATED)
+Pin _60930_/B1 ^
+max slew    0.5000
+slew        0.5471
+------------------
+Slack      -0.0471 (VIOLATED)
+Pin _60897_/A2 ^
+max slew    0.5000
+slew        0.5470
+------------------
+Slack      -0.0470 (VIOLATED)
+Pin _59122_/A2 ^
+max slew    0.5000
+slew        0.5470
+------------------
+Slack      -0.0470 (VIOLATED)
+Pin _57051_/B ^
+max slew    0.5000
+slew        0.5470
+------------------
+Slack      -0.0470 (VIOLATED)
+Pin _57035_/B ^
+max slew    0.5000
+slew        0.5470
+------------------
+Slack      -0.0470 (VIOLATED)
+Pin _60331_/B ^
+max slew    0.5000
+slew        0.5470
+------------------
+Slack      -0.0470 (VIOLATED)
+Pin _60318_/B ^
+max slew    0.5000
+slew        0.5470
+------------------
+Slack      -0.0470 (VIOLATED)
+Pin _60458_/B ^
+max slew    0.5000
+slew        0.5469
+------------------
+Slack      -0.0469 (VIOLATED)
+Pin _59152_/B ^
+max slew    0.5000
+slew        0.5469
+------------------
+Slack      -0.0469 (VIOLATED)
+Pin _59121_/B ^
+max slew    0.5000
+slew        0.5469
+------------------
+Slack      -0.0469 (VIOLATED)
+Pin _60489_/B ^
+max slew    0.5000
+slew        0.5469
+------------------
+Slack      -0.0469 (VIOLATED)
+Pin _60525_/A2 ^
+max slew    0.5000
+slew        0.5469
+------------------
+Slack      -0.0469 (VIOLATED)
+Pin _60524_/B ^
+max slew    0.5000
+slew        0.5469
+------------------
+Slack      -0.0469 (VIOLATED)
+Pin fanout18364/X ^
+max slew    0.5000
+slew        0.5469
+------------------
+Slack      -0.0469 (VIOLATED)
+Pin _41781_/A1 ^
+max slew    0.5000
+slew        0.5445
+------------------
+Slack      -0.0445 (VIOLATED)
+Pin _41331_/A1 ^
+max slew    0.5000
+slew        0.5445
+------------------
+Slack      -0.0445 (VIOLATED)
+Pin _41335_/A1 ^
+max slew    0.5000
+slew        0.5445
+------------------
+Slack      -0.0445 (VIOLATED)
+Pin _41332_/A1 ^
+max slew    0.5000
+slew        0.5445
+------------------
+Slack      -0.0445 (VIOLATED)
+Pin _41334_/A1 ^
+max slew    0.5000
+slew        0.5445
+------------------
+Slack      -0.0445 (VIOLATED)
+Pin _41338_/A1 ^
+max slew    0.5000
+slew        0.5445
+------------------
+Slack      -0.0445 (VIOLATED)
+Pin _41786_/A1 ^
+max slew    0.5000
+slew        0.5445
+------------------
+Slack      -0.0445 (VIOLATED)
+Pin _41340_/A1 ^
+max slew    0.5000
+slew        0.5445
+------------------
+Slack      -0.0445 (VIOLATED)
+Pin _41341_/A1 ^
+max slew    0.5000
+slew        0.5445
+------------------
+Slack      -0.0445 (VIOLATED)
+Pin _41346_/A1 ^
+max slew    0.5000
+slew        0.5445
+------------------
+Slack      -0.0445 (VIOLATED)
+Pin _41347_/A1 ^
+max slew    0.5000
+slew        0.5445
+------------------
+Slack      -0.0445 (VIOLATED)
+Pin _41785_/A1 ^
+max slew    0.5000
+slew        0.5445
+------------------
+Slack      -0.0445 (VIOLATED)
+Pin _41789_/A ^
+max slew    0.5000
+slew        0.5445
+------------------
+Slack      -0.0445 (VIOLATED)
+Pin _41790_/A1 ^
+max slew    0.5000
+slew        0.5445
+------------------
+Slack      -0.0445 (VIOLATED)
+Pin _41792_/B1 ^
+max slew    0.5000
+slew        0.5445
+------------------
+Slack      -0.0445 (VIOLATED)
+Pin _41793_/A1 ^
+max slew    0.5000
+slew        0.5445
+------------------
+Slack      -0.0445 (VIOLATED)
+Pin fanout19890/X ^
+max slew    0.5000
+slew        0.5445
+------------------
+Slack      -0.0445 (VIOLATED)
+Pin wire20785/X ^
+max slew    0.5000
+slew        0.5422
+------------------
+Slack      -0.0422 (VIOLATED)
+Pin _34901_/B1 ^
+max slew    0.5000
+slew        0.5413
+------------------
+Slack      -0.0413 (VIOLATED)
+Pin _35474_/A1 ^
+max slew    0.5000
+slew        0.5413
+------------------
+Slack      -0.0413 (VIOLATED)
+Pin _35473_/A1 ^
+max slew    0.5000
+slew        0.5413
+------------------
+Slack      -0.0413 (VIOLATED)
+Pin _35478_/A ^
+max slew    0.5000
+slew        0.5413
+------------------
+Slack      -0.0413 (VIOLATED)
+Pin _35476_/A1 ^
+max slew    0.5000
+slew        0.5413
+------------------
+Slack      -0.0413 (VIOLATED)
+Pin _34936_/A1 ^
+max slew    0.5000
+slew        0.5413
+------------------
+Slack      -0.0413 (VIOLATED)
+Pin _35981_/A1 ^
+max slew    0.5000
+slew        0.5413
+------------------
+Slack      -0.0413 (VIOLATED)
+Pin _35982_/A1 ^
+max slew    0.5000
+slew        0.5413
+------------------
+Slack      -0.0413 (VIOLATED)
+Pin _64042_/A1 ^
+max slew    0.5000
+slew        0.5413
+------------------
+Slack      -0.0413 (VIOLATED)
+Pin fanout19838/A ^
+max slew    0.5000
+slew        0.5413
+------------------
+Slack      -0.0413 (VIOLATED)
+Pin fanout19839/X ^
+max slew    0.5000
+slew        0.5413
+------------------
+Slack      -0.0413 (VIOLATED)
+Pin fanout17325/A ^
+max slew    0.5000
+slew        0.5405
+------------------
+Slack      -0.0405 (VIOLATED)
+Pin wire20941/X ^
+max slew    0.5000
+slew        0.5405
+------------------
+Slack      -0.0405 (VIOLATED)
+Pin _66591_/A v
+max slew    0.5000
+slew        0.5394
+------------------
+Slack      -0.0394 (VIOLATED)
+Pin _51526_/B ^
+max slew    0.5000
+slew        0.5393
+------------------
+Slack      -0.0393 (VIOLATED)
+Pin _51519_/A ^
+max slew    0.5000
+slew        0.5393
+------------------
+Slack      -0.0393 (VIOLATED)
+Pin _51517_/Y ^
+max slew    0.5000
+slew        0.5393
+------------------
+Slack      -0.0393 (VIOLATED)
+Pin _66569_/Y v
+max slew    0.5000
+slew        0.5393
+------------------
+Slack      -0.0393 (VIOLATED)
+Pin _46710_/B ^
+max slew    0.5000
+slew        0.5390
+------------------
+Slack      -0.0390 (VIOLATED)
+Pin _46679_/A2 ^
+max slew    0.5000
+slew        0.5390
+------------------
+Slack      -0.0390 (VIOLATED)
+Pin _46680_/A1 ^
+max slew    0.5000
+slew        0.5390
+------------------
+Slack      -0.0390 (VIOLATED)
+Pin _46744_/B ^
+max slew    0.5000
+slew        0.5389
+------------------
+Slack      -0.0389 (VIOLATED)
+Pin _46811_/B ^
+max slew    0.5000
+slew        0.5389
+------------------
+Slack      -0.0389 (VIOLATED)
+Pin _46779_/B ^
+max slew    0.5000
+slew        0.5389
+------------------
+Slack      -0.0389 (VIOLATED)
+Pin _46780_/A2 ^
+max slew    0.5000
+slew        0.5389
+------------------
+Slack      -0.0389 (VIOLATED)
+Pin _47740_/B ^
+max slew    0.5000
+slew        0.5388
+------------------
+Slack      -0.0388 (VIOLATED)
+Pin _47712_/B ^
+max slew    0.5000
+slew        0.5388
+------------------
+Slack      -0.0388 (VIOLATED)
+Pin _48180_/A2 ^
+max slew    0.5000
+slew        0.5388
+------------------
+Slack      -0.0388 (VIOLATED)
+Pin _48081_/A2 ^
+max slew    0.5000
+slew        0.5387
+------------------
+Slack      -0.0387 (VIOLATED)
+Pin _48082_/A1 ^
+max slew    0.5000
+slew        0.5387
+------------------
+Slack      -0.0387 (VIOLATED)
+Pin _48111_/B ^
+max slew    0.5000
+slew        0.5387
+------------------
+Slack      -0.0387 (VIOLATED)
+Pin _48112_/B1 ^
+max slew    0.5000
+slew        0.5387
+------------------
+Slack      -0.0387 (VIOLATED)
+Pin _48140_/B ^
+max slew    0.5000
+slew        0.5387
+------------------
+Slack      -0.0387 (VIOLATED)
+Pin _48179_/B ^
+max slew    0.5000
+slew        0.5387
+------------------
+Slack      -0.0387 (VIOLATED)
+Pin fanout18534/X ^
+max slew    0.5000
+slew        0.5387
+------------------
+Slack      -0.0387 (VIOLATED)
+Pin _59281_/A2 ^
+max slew    0.5000
+slew        0.5387
+------------------
+Slack      -0.0387 (VIOLATED)
+Pin _59277_/Y ^
+max slew    0.5000
+slew        0.5387
+------------------
+Slack      -0.0387 (VIOLATED)
+Pin _59278_/B ^
+max slew    0.5000
+slew        0.5387
+------------------
+Slack      -0.0387 (VIOLATED)
+Pin _59362_/B ^
+max slew    0.5000
+slew        0.5387
+------------------
+Slack      -0.0387 (VIOLATED)
+Pin _54059_/B1 ^
+max slew    0.5000
+slew        0.5371
+------------------
+Slack      -0.0371 (VIOLATED)
+Pin _56701_/B ^
+max slew    0.5000
+slew        0.5371
+------------------
+Slack      -0.0371 (VIOLATED)
+Pin _56735_/D ^
+max slew    0.5000
+slew        0.5371
+------------------
+Slack      -0.0371 (VIOLATED)
+Pin _56829_/B ^
+max slew    0.5000
+slew        0.5371
+------------------
+Slack      -0.0371 (VIOLATED)
+Pin _55749_/B ^
+max slew    0.5000
+slew        0.5371
+------------------
+Slack      -0.0371 (VIOLATED)
+Pin _55783_/D ^
+max slew    0.5000
+slew        0.5371
+------------------
+Slack      -0.0371 (VIOLATED)
+Pin _56998_/C ^
+max slew    0.5000
+slew        0.5371
+------------------
+Slack      -0.0371 (VIOLATED)
+Pin _55879_/B ^
+max slew    0.5000
+slew        0.5371
+------------------
+Slack      -0.0371 (VIOLATED)
+Pin _55882_/B1 ^
+max slew    0.5000
+slew        0.5371
+------------------
+Slack      -0.0371 (VIOLATED)
+Pin _55929_/B1 ^
+max slew    0.5000
+slew        0.5371
+------------------
+Slack      -0.0371 (VIOLATED)
+Pin _55904_/B ^
+max slew    0.5000
+slew        0.5370
+------------------
+Slack      -0.0370 (VIOLATED)
+Pin _55944_/B ^
+max slew    0.5000
+slew        0.5370
+------------------
+Slack      -0.0370 (VIOLATED)
+Pin _53128_/B1 ^
+max slew    0.5000
+slew        0.5370
+------------------
+Slack      -0.0370 (VIOLATED)
+Pin _53126_/B ^
+max slew    0.5000
+slew        0.5370
+------------------
+Slack      -0.0370 (VIOLATED)
+Pin _55937_/B ^
+max slew    0.5000
+slew        0.5369
+------------------
+Slack      -0.0369 (VIOLATED)
+Pin _55938_/B ^
+max slew    0.5000
+slew        0.5369
+------------------
+Slack      -0.0369 (VIOLATED)
+Pin fanout18385/X ^
+max slew    0.5000
+slew        0.5368
+------------------
+Slack      -0.0368 (VIOLATED)
+Pin _56956_/A1 ^
+max slew    0.5000
+slew        0.5356
+------------------
+Slack      -0.0356 (VIOLATED)
+Pin _52673_/A1 ^
+max slew    0.5000
+slew        0.5356
+------------------
+Slack      -0.0356 (VIOLATED)
+Pin _56954_/B1 ^
+max slew    0.5000
+slew        0.5356
+------------------
+Slack      -0.0356 (VIOLATED)
+Pin _56960_/A1 ^
+max slew    0.5000
+slew        0.5356
+------------------
+Slack      -0.0356 (VIOLATED)
+Pin _56959_/A1 ^
+max slew    0.5000
+slew        0.5356
+------------------
+Slack      -0.0356 (VIOLATED)
+Pin _52697_/A1 ^
+max slew    0.5000
+slew        0.5355
+------------------
+Slack      -0.0355 (VIOLATED)
+Pin _52696_/A1 ^
+max slew    0.5000
+slew        0.5355
+------------------
+Slack      -0.0355 (VIOLATED)
+Pin _52699_/A1 ^
+max slew    0.5000
+slew        0.5355
+------------------
+Slack      -0.0355 (VIOLATED)
+Pin fanout19883/A ^
+max slew    0.5000
+slew        0.5355
+------------------
+Slack      -0.0355 (VIOLATED)
+Pin fanout19884/A ^
+max slew    0.5000
+slew        0.5355
+------------------
+Slack      -0.0355 (VIOLATED)
+Pin fanout19885/X ^
+max slew    0.5000
+slew        0.5355
+------------------
+Slack      -0.0355 (VIOLATED)
+Pin _53702_/B ^
+max slew    0.5000
+slew        0.5353
+------------------
+Slack      -0.0353 (VIOLATED)
+Pin _53695_/B ^
+max slew    0.5000
+slew        0.5353
+------------------
+Slack      -0.0353 (VIOLATED)
+Pin _53852_/B1 ^
+max slew    0.5000
+slew        0.5353
+------------------
+Slack      -0.0353 (VIOLATED)
+Pin _53818_/B ^
+max slew    0.5000
+slew        0.5353
+------------------
+Slack      -0.0353 (VIOLATED)
+Pin _53884_/B ^
+max slew    0.5000
+slew        0.5353
+------------------
+Slack      -0.0353 (VIOLATED)
+Pin _53887_/B ^
+max slew    0.5000
+slew        0.5353
+------------------
+Slack      -0.0353 (VIOLATED)
+Pin _55585_/D ^
+max slew    0.5000
+slew        0.5352
+------------------
+Slack      -0.0352 (VIOLATED)
+Pin _55723_/B ^
+max slew    0.5000
+slew        0.5352
+------------------
+Slack      -0.0352 (VIOLATED)
+Pin _55827_/B1 ^
+max slew    0.5000
+slew        0.5352
+------------------
+Slack      -0.0352 (VIOLATED)
+Pin _55754_/B ^
+max slew    0.5000
+slew        0.5352
+------------------
+Slack      -0.0352 (VIOLATED)
+Pin _55795_/B ^
+max slew    0.5000
+slew        0.5352
+------------------
+Slack      -0.0352 (VIOLATED)
+Pin _55824_/B ^
+max slew    0.5000
+slew        0.5352
+------------------
+Slack      -0.0352 (VIOLATED)
+Pin _53922_/A2 ^
+max slew    0.5000
+slew        0.5352
+------------------
+Slack      -0.0352 (VIOLATED)
+Pin _56535_/B ^
+max slew    0.5000
+slew        0.5351
+------------------
+Slack      -0.0351 (VIOLATED)
+Pin _56643_/B ^
+max slew    0.5000
+slew        0.5351
+------------------
+Slack      -0.0351 (VIOLATED)
+Pin _56708_/B ^
+max slew    0.5000
+slew        0.5351
+------------------
+Slack      -0.0351 (VIOLATED)
+Pin fanout19392/X ^
+max slew    0.5000
+slew        0.5351
+------------------
+Slack      -0.0351 (VIOLATED)
+Pin _59668_/A ^
+max slew    0.5000
+slew        0.5341
+------------------
+Slack      -0.0341 (VIOLATED)
+Pin _59670_/A ^
+max slew    0.5000
+slew        0.5341
+------------------
+Slack      -0.0341 (VIOLATED)
+Pin _59692_/A ^
+max slew    0.5000
+slew        0.5341
+------------------
+Slack      -0.0341 (VIOLATED)
+Pin _59666_/Y ^
+max slew    0.5000
+slew        0.5341
+------------------
+Slack      -0.0341 (VIOLATED)
+Pin _54019_/A ^
+max slew    0.5000
+slew        0.5333
+------------------
+Slack      -0.0333 (VIOLATED)
+Pin _53996_/C ^
+max slew    0.5000
+slew        0.5333
+------------------
+Slack      -0.0333 (VIOLATED)
+Pin _54021_/A ^
+max slew    0.5000
+slew        0.5333
+------------------
+Slack      -0.0333 (VIOLATED)
+Pin _53994_/Y ^
+max slew    0.5000
+slew        0.5333
+------------------
+Slack      -0.0333 (VIOLATED)
+Pin _57120_/A2 ^
+max slew    0.5000
+slew        0.5325
+------------------
+Slack      -0.0325 (VIOLATED)
+Pin _57150_/C ^
+max slew    0.5000
+slew        0.5325
+------------------
+Slack      -0.0325 (VIOLATED)
+Pin _66356_/B2 ^
+max slew    0.5000
+slew        0.5325
+------------------
+Slack      -0.0325 (VIOLATED)
+Pin _42312_/A ^
+max slew    0.5000
+slew        0.5325
+------------------
+Slack      -0.0325 (VIOLATED)
+Pin _42317_/A1 ^
+max slew    0.5000
+slew        0.5325
+------------------
+Slack      -0.0325 (VIOLATED)
+Pin _42686_/A2 ^
+max slew    0.5000
+slew        0.5325
+------------------
+Slack      -0.0325 (VIOLATED)
+Pin _68774_/Q ^
+max slew    0.5000
+slew        0.5325
+------------------
+Slack      -0.0325 (VIOLATED)
+Pin _57589_/B1 ^
+max slew    0.5000
+slew        0.5325
+------------------
+Slack      -0.0325 (VIOLATED)
+Pin _57612_/B ^
+max slew    0.5000
+slew        0.5325
+------------------
+Slack      -0.0325 (VIOLATED)
+Pin _57713_/B ^
+max slew    0.5000
+slew        0.5324
+------------------
+Slack      -0.0324 (VIOLATED)
+Pin _57767_/B ^
+max slew    0.5000
+slew        0.5324
+------------------
+Slack      -0.0324 (VIOLATED)
+Pin _57739_/A2 ^
+max slew    0.5000
+slew        0.5323
+------------------
+Slack      -0.0323 (VIOLATED)
+Pin _58044_/A2 ^
+max slew    0.5000
+slew        0.5323
+------------------
+Slack      -0.0323 (VIOLATED)
+Pin _59801_/A1 ^
+max slew    0.5000
+slew        0.5322
+------------------
+Slack      -0.0322 (VIOLATED)
+Pin _59799_/B1 ^
+max slew    0.5000
+slew        0.5322
+------------------
+Slack      -0.0322 (VIOLATED)
+Pin _59807_/A1 ^
+max slew    0.5000
+slew        0.5322
+------------------
+Slack      -0.0322 (VIOLATED)
+Pin _58040_/B ^
+max slew    0.5000
+slew        0.5322
+------------------
+Slack      -0.0322 (VIOLATED)
+Pin _61234_/A1 ^
+max slew    0.5000
+slew        0.5322
+------------------
+Slack      -0.0322 (VIOLATED)
+Pin _61236_/A1 ^
+max slew    0.5000
+slew        0.5322
+------------------
+Slack      -0.0322 (VIOLATED)
+Pin _61233_/A1 ^
+max slew    0.5000
+slew        0.5322
+------------------
+Slack      -0.0322 (VIOLATED)
+Pin _61237_/A1 ^
+max slew    0.5000
+slew        0.5322
+------------------
+Slack      -0.0322 (VIOLATED)
+Pin _61240_/A1 ^
+max slew    0.5000
+slew        0.5322
+------------------
+Slack      -0.0322 (VIOLATED)
+Pin _61239_/A1 ^
+max slew    0.5000
+slew        0.5322
+------------------
+Slack      -0.0322 (VIOLATED)
+Pin _60248_/B1 ^
+max slew    0.5000
+slew        0.5322
+------------------
+Slack      -0.0322 (VIOLATED)
+Pin fanout19855/A ^
+max slew    0.5000
+slew        0.5322
+------------------
+Slack      -0.0322 (VIOLATED)
+Pin fanout19856/X ^
+max slew    0.5000
+slew        0.5322
+------------------
+Slack      -0.0322 (VIOLATED)
+Pin _57316_/B ^
+max slew    0.5000
+slew        0.5322
+------------------
+Slack      -0.0322 (VIOLATED)
+Pin _58070_/B ^
+max slew    0.5000
+slew        0.5322
+------------------
+Slack      -0.0322 (VIOLATED)
+Pin _57792_/B ^
+max slew    0.5000
+slew        0.5322
+------------------
+Slack      -0.0322 (VIOLATED)
+Pin _58101_/B ^
+max slew    0.5000
+slew        0.5321
+------------------
+Slack      -0.0321 (VIOLATED)
+Pin _57817_/A2 ^
+max slew    0.5000
+slew        0.5321
+------------------
+Slack      -0.0321 (VIOLATED)
+Pin _57793_/B ^
+max slew    0.5000
+slew        0.5319
+------------------
+Slack      -0.0319 (VIOLATED)
+Pin _58165_/B1 ^
+max slew    0.5000
+slew        0.5319
+------------------
+Slack      -0.0319 (VIOLATED)
+Pin fanout19374/X ^
+max slew    0.5000
+slew        0.5319
+------------------
+Slack      -0.0319 (VIOLATED)
+Pin _47335_/B ^
+max slew    0.5000
+slew        0.5304
+------------------
+Slack      -0.0304 (VIOLATED)
+Pin _47336_/B ^
+max slew    0.5000
+slew        0.5304
+------------------
+Slack      -0.0304 (VIOLATED)
+Pin _47308_/B ^
+max slew    0.5000
+slew        0.5303
+------------------
+Slack      -0.0303 (VIOLATED)
+Pin _47790_/B ^
+max slew    0.5000
+slew        0.5302
+------------------
+Slack      -0.0302 (VIOLATED)
+Pin _47791_/B1 ^
+max slew    0.5000
+slew        0.5302
+------------------
+Slack      -0.0302 (VIOLATED)
+Pin _47732_/B ^
+max slew    0.5000
+slew        0.5302
+------------------
+Slack      -0.0302 (VIOLATED)
+Pin _47733_/A2 ^
+max slew    0.5000
+slew        0.5302
+------------------
+Slack      -0.0302 (VIOLATED)
+Pin _46773_/B1 ^
+max slew    0.5000
+slew        0.5301
+------------------
+Slack      -0.0301 (VIOLATED)
+Pin _45899_/B ^
+max slew    0.5000
+slew        0.5301
+------------------
+Slack      -0.0301 (VIOLATED)
+Pin _46803_/A2 ^
+max slew    0.5000
+slew        0.5301
+------------------
+Slack      -0.0301 (VIOLATED)
+Pin _46859_/B ^
+max slew    0.5000
+slew        0.5301
+------------------
+Slack      -0.0301 (VIOLATED)
+Pin _46831_/B ^
+max slew    0.5000
+slew        0.5301
+------------------
+Slack      -0.0301 (VIOLATED)
+Pin _46802_/B ^
+max slew    0.5000
+slew        0.5301
+------------------
+Slack      -0.0301 (VIOLATED)
+Pin _48241_/A2 ^
+max slew    0.5000
+slew        0.5300
+------------------
+Slack      -0.0300 (VIOLATED)
+Pin _48230_/B ^
+max slew    0.5000
+slew        0.5300
+------------------
+Slack      -0.0300 (VIOLATED)
+Pin _48104_/B ^
+max slew    0.5000
+slew        0.5300
+------------------
+Slack      -0.0300 (VIOLATED)
+Pin fanout18525/X ^
+max slew    0.5000
+slew        0.5300
+------------------
+Slack      -0.0300 (VIOLATED)
+Pin _46768_/Y ^
+max slew    0.5000
+slew        0.5297
+------------------
+Slack      -0.0297 (VIOLATED)
+Pin _46776_/A ^
+max slew    0.5000
+slew        0.5297
+------------------
+Slack      -0.0297 (VIOLATED)
+Pin _46807_/A ^
+max slew    0.5000
+slew        0.5297
+------------------
+Slack      -0.0297 (VIOLATED)
+Pin _46809_/A ^
+max slew    0.5000
+slew        0.5297
+------------------
+Slack      -0.0297 (VIOLATED)
+Pin _43584_/Y ^
+max slew    0.5000
+slew        0.5294
+------------------
+Slack      -0.0294 (VIOLATED)
+Pin _43585_/B ^
+max slew    0.5000
+slew        0.5294
+------------------
+Slack      -0.0294 (VIOLATED)
+Pin _43586_/A3 ^
+max slew    0.5000
+slew        0.5294
+------------------
+Slack      -0.0294 (VIOLATED)
+Pin _36544_/A ^
+max slew    0.5000
+slew        0.5290
+------------------
+Slack      -0.0290 (VIOLATED)
+Pin _36534_/A ^
+max slew    0.5000
+slew        0.5290
+------------------
+Slack      -0.0290 (VIOLATED)
+Pin _36638_/A ^
+max slew    0.5000
+slew        0.5290
+------------------
+Slack      -0.0290 (VIOLATED)
+Pin _36533_/A ^
+max slew    0.5000
+slew        0.5290
+------------------
+Slack      -0.0290 (VIOLATED)
+Pin _36669_/A ^
+max slew    0.5000
+slew        0.5290
+------------------
+Slack      -0.0290 (VIOLATED)
+Pin _36820_/A ^
+max slew    0.5000
+slew        0.5290
+------------------
+Slack      -0.0290 (VIOLATED)
+Pin _36917_/A ^
+max slew    0.5000
+slew        0.5290
+------------------
+Slack      -0.0290 (VIOLATED)
+Pin _36666_/A ^
+max slew    0.5000
+slew        0.5290
+------------------
+Slack      -0.0290 (VIOLATED)
+Pin _36670_/A_N ^
+max slew    0.5000
+slew        0.5290
+------------------
+Slack      -0.0290 (VIOLATED)
+Pin _36902_/A ^
+max slew    0.5000
+slew        0.5290
+------------------
+Slack      -0.0290 (VIOLATED)
+Pin _36761_/A ^
+max slew    0.5000
+slew        0.5289
+------------------
+Slack      -0.0289 (VIOLATED)
+Pin _36915_/A ^
+max slew    0.5000
+slew        0.5289
+------------------
+Slack      -0.0289 (VIOLATED)
+Pin _36745_/A ^
+max slew    0.5000
+slew        0.5289
+------------------
+Slack      -0.0289 (VIOLATED)
+Pin _36737_/A ^
+max slew    0.5000
+slew        0.5289
+------------------
+Slack      -0.0289 (VIOLATED)
+Pin _36894_/A ^
+max slew    0.5000
+slew        0.5289
+------------------
+Slack      -0.0289 (VIOLATED)
+Pin _36837_/A ^
+max slew    0.5000
+slew        0.5289
+------------------
+Slack      -0.0289 (VIOLATED)
+Pin fanout20199/X ^
+max slew    0.5000
+slew        0.5289
+------------------
+Slack      -0.0289 (VIOLATED)
+Pin _55608_/A1 ^
+max slew    0.5000
+slew        0.5287
+------------------
+Slack      -0.0287 (VIOLATED)
+Pin _55672_/A ^
+max slew    0.5000
+slew        0.5287
+------------------
+Slack      -0.0287 (VIOLATED)
+Pin _56007_/A2 ^
+max slew    0.5000
+slew        0.5287
+------------------
+Slack      -0.0287 (VIOLATED)
+Pin _66398_/B2 ^
+max slew    0.5000
+slew        0.5287
+------------------
+Slack      -0.0287 (VIOLATED)
+Pin _70617_/Q ^
+max slew    0.5000
+slew        0.5287
+------------------
+Slack      -0.0287 (VIOLATED)
+Pin _63611_/A ^
+max slew    0.5000
+slew        0.5276
+------------------
+Slack      -0.0276 (VIOLATED)
+Pin _63616_/A1 ^
+max slew    0.5000
+slew        0.5276
+------------------
+Slack      -0.0276 (VIOLATED)
+Pin _64001_/A2 ^
+max slew    0.5000
+slew        0.5276
+------------------
+Slack      -0.0276 (VIOLATED)
+Pin _66371_/A1 ^
+max slew    0.5000
+slew        0.5276
+------------------
+Slack      -0.0276 (VIOLATED)
+Pin _70295_/Q ^
+max slew    0.5000
+slew        0.5276
+------------------
+Slack      -0.0276 (VIOLATED)
+Pin _42228_/A1 ^
+max slew    0.5000
+slew        0.5252
+------------------
+Slack      -0.0252 (VIOLATED)
+Pin _42231_/A1 ^
+max slew    0.5000
+slew        0.5252
+------------------
+Slack      -0.0252 (VIOLATED)
+Pin _42230_/A1 ^
+max slew    0.5000
+slew        0.5252
+------------------
+Slack      -0.0252 (VIOLATED)
+Pin _39824_/A1 ^
+max slew    0.5000
+slew        0.5252
+------------------
+Slack      -0.0252 (VIOLATED)
+Pin _39823_/A1 ^
+max slew    0.5000
+slew        0.5252
+------------------
+Slack      -0.0252 (VIOLATED)
+Pin _39827_/A1 ^
+max slew    0.5000
+slew        0.5252
+------------------
+Slack      -0.0252 (VIOLATED)
+Pin _39828_/A1 ^
+max slew    0.5000
+slew        0.5252
+------------------
+Slack      -0.0252 (VIOLATED)
+Pin _42227_/A1 ^
+max slew    0.5000
+slew        0.5252
+------------------
+Slack      -0.0252 (VIOLATED)
+Pin _42234_/A1 ^
+max slew    0.5000
+slew        0.5252
+------------------
+Slack      -0.0252 (VIOLATED)
+Pin _42246_/A1 ^
+max slew    0.5000
+slew        0.5252
+------------------
+Slack      -0.0252 (VIOLATED)
+Pin _43603_/A1 ^
+max slew    0.5000
+slew        0.5252
+------------------
+Slack      -0.0252 (VIOLATED)
+Pin _43604_/A1 ^
+max slew    0.5000
+slew        0.5252
+------------------
+Slack      -0.0252 (VIOLATED)
+Pin _43610_/A1 ^
+max slew    0.5000
+slew        0.5252
+------------------
+Slack      -0.0252 (VIOLATED)
+Pin _43611_/A1 ^
+max slew    0.5000
+slew        0.5252
+------------------
+Slack      -0.0252 (VIOLATED)
+Pin _65836_/A1 ^
+max slew    0.5000
+slew        0.5252
+------------------
+Slack      -0.0252 (VIOLATED)
+Pin _65837_/A1 ^
+max slew    0.5000
+slew        0.5252
+------------------
+Slack      -0.0252 (VIOLATED)
+Pin fanout19959/X ^
+max slew    0.5000
+slew        0.5252
+------------------
+Slack      -0.0252 (VIOLATED)
+Pin _63671_/A1 ^
+max slew    0.5000
+slew        0.5247
+------------------
+Slack      -0.0247 (VIOLATED)
+Pin _63707_/A ^
+max slew    0.5000
+slew        0.5247
+------------------
+Slack      -0.0247 (VIOLATED)
+Pin _64009_/A2 ^
+max slew    0.5000
+slew        0.5247
+------------------
+Slack      -0.0247 (VIOLATED)
+Pin _66445_/A1 ^
+max slew    0.5000
+slew        0.5247
+------------------
+Slack      -0.0247 (VIOLATED)
+Pin _70293_/Q ^
+max slew    0.5000
+slew        0.5247
+------------------
+Slack      -0.0247 (VIOLATED)
+Pin _42708_/B ^
+max slew    0.5000
+slew        0.5244
+------------------
+Slack      -0.0244 (VIOLATED)
+Pin _42643_/Y ^
+max slew    0.5000
+slew        0.5244
+------------------
+Slack      -0.0244 (VIOLATED)
+Pin _42644_/B ^
+max slew    0.5000
+slew        0.5244
+------------------
+Slack      -0.0244 (VIOLATED)
+Pin _42645_/A3 ^
+max slew    0.5000
+slew        0.5244
+------------------
+Slack      -0.0244 (VIOLATED)
+Pin _44264_/Y ^
+max slew    0.5000
+slew        0.5242
+------------------
+Slack      -0.0242 (VIOLATED)
+Pin _44265_/B ^
+max slew    0.5000
+slew        0.5242
+------------------
+Slack      -0.0242 (VIOLATED)
+Pin _44268_/A2 ^
+max slew    0.5000
+slew        0.5242
+------------------
+Slack      -0.0242 (VIOLATED)
+Pin _44301_/A ^
+max slew    0.5000
+slew        0.5242
+------------------
+Slack      -0.0242 (VIOLATED)
+Pin _66264_/A1 ^
+max slew    0.5000
+slew        0.5240
+------------------
+Slack      -0.0240 (VIOLATED)
+Pin _63977_/A1 ^
+max slew    0.5000
+slew        0.5240
+------------------
+Slack      -0.0240 (VIOLATED)
+Pin _63651_/A ^
+max slew    0.5000
+slew        0.5240
+------------------
+Slack      -0.0240 (VIOLATED)
+Pin _63991_/A2 ^
+max slew    0.5000
+slew        0.5240
+------------------
+Slack      -0.0240 (VIOLATED)
+Pin _70298_/Q ^
+max slew    0.5000
+slew        0.5240
+------------------
+Slack      -0.0240 (VIOLATED)
+Pin _66570_/Y ^
+max slew    0.5000
+slew        0.5236
+------------------
+Slack      -0.0236 (VIOLATED)
+Pin wire17752/A ^
+max slew    0.5000
+slew        0.5236
+------------------
+Slack      -0.0236 (VIOLATED)
+Pin fanout19443/A ^
+max slew    0.5000
+slew        0.5232
+------------------
+Slack      -0.0232 (VIOLATED)
+Pin fanout19442/A ^
+max slew    0.5000
+slew        0.5230
+------------------
+Slack      -0.0230 (VIOLATED)
+Pin _40823_/X ^
+max slew    0.5000
+slew        0.5230
+------------------
+Slack      -0.0230 (VIOLATED)
+Pin _35718_/A1 ^
+max slew    0.5000
+slew        0.5228
+------------------
+Slack      -0.0228 (VIOLATED)
+Pin _35752_/A ^
+max slew    0.5000
+slew        0.5228
+------------------
+Slack      -0.0228 (VIOLATED)
+Pin _35972_/A2 ^
+max slew    0.5000
+slew        0.5228
+------------------
+Slack      -0.0228 (VIOLATED)
+Pin _66552_/A1 ^
+max slew    0.5000
+slew        0.5228
+------------------
+Slack      -0.0228 (VIOLATED)
+Pin _69149_/Q ^
+max slew    0.5000
+slew        0.5228
+------------------
+Slack      -0.0228 (VIOLATED)
+Pin _44769_/A2 ^
+max slew    0.5000
+slew        0.5227
+------------------
+Slack      -0.0227 (VIOLATED)
+Pin _44770_/A1 ^
+max slew    0.5000
+slew        0.5227
+------------------
+Slack      -0.0227 (VIOLATED)
+Pin _44803_/B ^
+max slew    0.5000
+slew        0.5227
+------------------
+Slack      -0.0227 (VIOLATED)
+Pin _44881_/A2 ^
+max slew    0.5000
+slew        0.5227
+------------------
+Slack      -0.0227 (VIOLATED)
+Pin _44910_/B1 ^
+max slew    0.5000
+slew        0.5227
+------------------
+Slack      -0.0227 (VIOLATED)
+Pin _44880_/B ^
+max slew    0.5000
+slew        0.5227
+------------------
+Slack      -0.0227 (VIOLATED)
+Pin _44908_/B ^
+max slew    0.5000
+slew        0.5226
+------------------
+Slack      -0.0226 (VIOLATED)
+Pin _45617_/A2 ^
+max slew    0.5000
+slew        0.5225
+------------------
+Slack      -0.0225 (VIOLATED)
+Pin _45602_/D ^
+max slew    0.5000
+slew        0.5224
+------------------
+Slack      -0.0224 (VIOLATED)
+Pin _45599_/B ^
+max slew    0.5000
+slew        0.5224
+------------------
+Slack      -0.0224 (VIOLATED)
+Pin _45852_/B1 ^
+max slew    0.5000
+slew        0.5224
+------------------
+Slack      -0.0224 (VIOLATED)
+Pin _45850_/B ^
+max slew    0.5000
+slew        0.5224
+------------------
+Slack      -0.0224 (VIOLATED)
+Pin _45746_/B ^
+max slew    0.5000
+slew        0.5224
+------------------
+Slack      -0.0224 (VIOLATED)
+Pin _37894_/B2 ^
+max slew    0.5000
+slew        0.5224
+------------------
+Slack      -0.0224 (VIOLATED)
+Pin _37823_/D ^
+max slew    0.5000
+slew        0.5224
+------------------
+Slack      -0.0224 (VIOLATED)
+Pin _37898_/B ^
+max slew    0.5000
+slew        0.5224
+------------------
+Slack      -0.0224 (VIOLATED)
+Pin _37822_/Y ^
+max slew    0.5000
+slew        0.5224
+------------------
+Slack      -0.0224 (VIOLATED)
+Pin _48009_/B ^
+max slew    0.5000
+slew        0.5221
+------------------
+Slack      -0.0221 (VIOLATED)
+Pin _47966_/B ^
+max slew    0.5000
+slew        0.5221
+------------------
+Slack      -0.0221 (VIOLATED)
+Pin _47968_/D ^
+max slew    0.5000
+slew        0.5220
+------------------
+Slack      -0.0220 (VIOLATED)
+Pin fanout18536/X ^
+max slew    0.5000
+slew        0.5220
+------------------
+Slack      -0.0220 (VIOLATED)
+Pin _57470_/B1 ^
+max slew    0.5000
+slew        0.5215
+------------------
+Slack      -0.0215 (VIOLATED)
+Pin _57462_/B1 ^
+max slew    0.5000
+slew        0.5215
+------------------
+Slack      -0.0215 (VIOLATED)
+Pin _57909_/B1 ^
+max slew    0.5000
+slew        0.5215
+------------------
+Slack      -0.0215 (VIOLATED)
+Pin _47016_/B1 ^
+max slew    0.5000
+slew        0.5215
+------------------
+Slack      -0.0215 (VIOLATED)
+Pin _57906_/B1 ^
+max slew    0.5000
+slew        0.5215
+------------------
+Slack      -0.0215 (VIOLATED)
+Pin _57902_/B1 ^
+max slew    0.5000
+slew        0.5215
+------------------
+Slack      -0.0215 (VIOLATED)
+Pin _57914_/B1 ^
+max slew    0.5000
+slew        0.5215
+------------------
+Slack      -0.0215 (VIOLATED)
+Pin _57921_/B1 ^
+max slew    0.5000
+slew        0.5215
+------------------
+Slack      -0.0215 (VIOLATED)
+Pin _57924_/B1 ^
+max slew    0.5000
+slew        0.5215
+------------------
+Slack      -0.0215 (VIOLATED)
+Pin _58846_/B1 ^
+max slew    0.5000
+slew        0.5215
+------------------
+Slack      -0.0215 (VIOLATED)
+Pin _58849_/B1 ^
+max slew    0.5000
+slew        0.5215
+------------------
+Slack      -0.0215 (VIOLATED)
+Pin _58852_/B1 ^
+max slew    0.5000
+slew        0.5215
+------------------
+Slack      -0.0215 (VIOLATED)
+Pin _58857_/B1 ^
+max slew    0.5000
+slew        0.5215
+------------------
+Slack      -0.0215 (VIOLATED)
+Pin fanout16601/X ^
+max slew    0.5000
+slew        0.5215
+------------------
+Slack      -0.0215 (VIOLATED)
+Pin _66367_/B2 ^
+max slew    0.5000
+slew        0.5209
+------------------
+Slack      -0.0209 (VIOLATED)
+Pin _50858_/A ^
+max slew    0.5000
+slew        0.5209
+------------------
+Slack      -0.0209 (VIOLATED)
+Pin _50863_/A1 ^
+max slew    0.5000
+slew        0.5209
+------------------
+Slack      -0.0209 (VIOLATED)
+Pin _51246_/A2 ^
+max slew    0.5000
+slew        0.5209
+------------------
+Slack      -0.0209 (VIOLATED)
+Pin _68432_/Q ^
+max slew    0.5000
+slew        0.5209
+------------------
+Slack      -0.0209 (VIOLATED)
+Pin _55500_/Y ^
+max slew    0.5000
+slew        0.5209
+------------------
+Slack      -0.0209 (VIOLATED)
+Pin _55501_/B ^
+max slew    0.5000
+slew        0.5209
+------------------
+Slack      -0.0209 (VIOLATED)
+Pin _55502_/A3 ^
+max slew    0.5000
+slew        0.5209
+------------------
+Slack      -0.0209 (VIOLATED)
+Pin _66431_/B2 ^
+max slew    0.5000
+slew        0.5202
+------------------
+Slack      -0.0202 (VIOLATED)
+Pin _35110_/A1 ^
+max slew    0.5000
+slew        0.5202
+------------------
+Slack      -0.0202 (VIOLATED)
+Pin _35144_/A ^
+max slew    0.5000
+slew        0.5202
+------------------
+Slack      -0.0202 (VIOLATED)
+Pin _35445_/A2 ^
+max slew    0.5000
+slew        0.5202
+------------------
+Slack      -0.0202 (VIOLATED)
+Pin _69171_/Q ^
+max slew    0.5000
+slew        0.5202
+------------------
+Slack      -0.0202 (VIOLATED)
+Pin _66906_/S ^
+max slew    0.5000
+slew        0.5197
+------------------
+Slack      -0.0197 (VIOLATED)
+Pin _66954_/S0 ^
+max slew    0.5000
+slew        0.5197
+------------------
+Slack      -0.0197 (VIOLATED)
+Pin _66916_/A1 ^
+max slew    0.5000
+slew        0.5197
+------------------
+Slack      -0.0197 (VIOLATED)
+Pin _66915_/A_N ^
+max slew    0.5000
+slew        0.5197
+------------------
+Slack      -0.0197 (VIOLATED)
+Pin _36078_/S ^
+max slew    0.5000
+slew        0.5197
+------------------
+Slack      -0.0197 (VIOLATED)
+Pin _36040_/S ^
+max slew    0.5000
+slew        0.5197
+------------------
+Slack      -0.0197 (VIOLATED)
+Pin _36003_/S ^
+max slew    0.5000
+slew        0.5196
+------------------
+Slack      -0.0196 (VIOLATED)
+Pin _36036_/S ^
+max slew    0.5000
+slew        0.5196
+------------------
+Slack      -0.0196 (VIOLATED)
+Pin _36038_/A_N ^
+max slew    0.5000
+slew        0.5196
+------------------
+Slack      -0.0196 (VIOLATED)
+Pin _36037_/A ^
+max slew    0.5000
+slew        0.5196
+------------------
+Slack      -0.0196 (VIOLATED)
+Pin _44618_/S0 ^
+max slew    0.5000
+slew        0.5196
+------------------
+Slack      -0.0196 (VIOLATED)
+Pin _36012_/S ^
+max slew    0.5000
+slew        0.5196
+------------------
+Slack      -0.0196 (VIOLATED)
+Pin _66870_/S ^
+max slew    0.5000
+slew        0.5196
+------------------
+Slack      -0.0196 (VIOLATED)
+Pin _36065_/S ^
+max slew    0.5000
+slew        0.5196
+------------------
+Slack      -0.0196 (VIOLATED)
+Pin _36046_/S0 ^
+max slew    0.5000
+slew        0.5195
+------------------
+Slack      -0.0195 (VIOLATED)
+Pin _36045_/S0 ^
+max slew    0.5000
+slew        0.5195
+------------------
+Slack      -0.0195 (VIOLATED)
+Pin fanout20041/X ^
+max slew    0.5000
+slew        0.5195
+------------------
+Slack      -0.0195 (VIOLATED)
+Pin _48863_/A ^
+max slew    0.5000
+slew        0.5193
+------------------
+Slack      -0.0193 (VIOLATED)
+Pin _48598_/A ^
+max slew    0.5000
+slew        0.5193
+------------------
+Slack      -0.0193 (VIOLATED)
+Pin _48596_/Y ^
+max slew    0.5000
+slew        0.5193
+------------------
+Slack      -0.0193 (VIOLATED)
+Pin _48638_/A ^
+max slew    0.5000
+slew        0.5193
+------------------
+Slack      -0.0193 (VIOLATED)
+Pin _66507_/A1 ^
+max slew    0.5000
+slew        0.5191
+------------------
+Slack      -0.0191 (VIOLATED)
+Pin _66390_/A1 ^
+max slew    0.5000
+slew        0.5190
+------------------
+Slack      -0.0190 (VIOLATED)
+Pin _57127_/A ^
+max slew    0.5000
+slew        0.5190
+------------------
+Slack      -0.0190 (VIOLATED)
+Pin _57061_/A1 ^
+max slew    0.5000
+slew        0.5190
+------------------
+Slack      -0.0190 (VIOLATED)
+Pin _57465_/A2 ^
+max slew    0.5000
+slew        0.5190
+------------------
+Slack      -0.0190 (VIOLATED)
+Pin _70560_/Q ^
+max slew    0.5000
+slew        0.5190
+------------------
+Slack      -0.0190 (VIOLATED)
+Pin _43354_/A1 ^
+max slew    0.5000
+slew        0.5189
+------------------
+Slack      -0.0189 (VIOLATED)
+Pin _43388_/A ^
+max slew    0.5000
+slew        0.5189
+------------------
+Slack      -0.0189 (VIOLATED)
+Pin _43634_/A2 ^
+max slew    0.5000
+slew        0.5189
+------------------
+Slack      -0.0189 (VIOLATED)
+Pin _68732_/Q ^
+max slew    0.5000
+slew        0.5189
+------------------
+Slack      -0.0189 (VIOLATED)
+Pin _54929_/Y ^
+max slew    0.5000
+slew        0.5186
+------------------
+Slack      -0.0186 (VIOLATED)
+Pin _54931_/A2 ^
+max slew    0.5000
+slew        0.5186
+------------------
+Slack      -0.0186 (VIOLATED)
+Pin _54947_/A ^
+max slew    0.5000
+slew        0.5186
+------------------
+Slack      -0.0186 (VIOLATED)
+Pin _54972_/B ^
+max slew    0.5000
+slew        0.5186
+------------------
+Slack      -0.0186 (VIOLATED)
+Pin _66402_/A1 ^
+max slew    0.5000
+slew        0.5172
+------------------
+Slack      -0.0172 (VIOLATED)
+Pin _41844_/A1 ^
+max slew    0.5000
+slew        0.5170
+------------------
+Slack      -0.0170 (VIOLATED)
+Pin _41917_/A ^
+max slew    0.5000
+slew        0.5170
+------------------
+Slack      -0.0170 (VIOLATED)
+Pin _42237_/A2 ^
+max slew    0.5000
+slew        0.5170
+------------------
+Slack      -0.0170 (VIOLATED)
+Pin _68792_/Q ^
+max slew    0.5000
+slew        0.5169
+------------------
+Slack      -0.0169 (VIOLATED)
+Pin _47910_/A ^
+max slew    0.5000
+slew        0.5167
+------------------
+Slack      -0.0167 (VIOLATED)
+Pin _47911_/A1 ^
+max slew    0.5000
+slew        0.5167
+------------------
+Slack      -0.0167 (VIOLATED)
+Pin _47901_/A1 ^
+max slew    0.5000
+slew        0.5167
+------------------
+Slack      -0.0167 (VIOLATED)
+Pin _65368_/A1 ^
+max slew    0.5000
+slew        0.5167
+------------------
+Slack      -0.0167 (VIOLATED)
+Pin _65367_/A1 ^
+max slew    0.5000
+slew        0.5167
+------------------
+Slack      -0.0167 (VIOLATED)
+Pin _47900_/A1 ^
+max slew    0.5000
+slew        0.5167
+------------------
+Slack      -0.0167 (VIOLATED)
+Pin _45570_/A1 ^
+max slew    0.5000
+slew        0.5167
+------------------
+Slack      -0.0167 (VIOLATED)
+Pin _45571_/A1 ^
+max slew    0.5000
+slew        0.5167
+------------------
+Slack      -0.0167 (VIOLATED)
+Pin _45574_/A1 ^
+max slew    0.5000
+slew        0.5167
+------------------
+Slack      -0.0167 (VIOLATED)
+Pin _45575_/A1 ^
+max slew    0.5000
+slew        0.5167
+------------------
+Slack      -0.0167 (VIOLATED)
+Pin _45580_/A1 ^
+max slew    0.5000
+slew        0.5167
+------------------
+Slack      -0.0167 (VIOLATED)
+Pin _45581_/A1 ^
+max slew    0.5000
+slew        0.5167
+------------------
+Slack      -0.0167 (VIOLATED)
+Pin _47914_/B1 ^
+max slew    0.5000
+slew        0.5167
+------------------
+Slack      -0.0167 (VIOLATED)
+Pin _47915_/A1 ^
+max slew    0.5000
+slew        0.5167
+------------------
+Slack      -0.0167 (VIOLATED)
+Pin _47918_/A1 ^
+max slew    0.5000
+slew        0.5167
+------------------
+Slack      -0.0167 (VIOLATED)
+Pin _47919_/A1 ^
+max slew    0.5000
+slew        0.5167
+------------------
+Slack      -0.0167 (VIOLATED)
+Pin fanout19970/X ^
+max slew    0.5000
+slew        0.5167
+------------------
+Slack      -0.0167 (VIOLATED)
+Pin _59696_/A2 ^
+max slew    0.5000
+slew        0.5167
+------------------
+Slack      -0.0167 (VIOLATED)
+Pin _59671_/B ^
+max slew    0.5000
+slew        0.5167
+------------------
+Slack      -0.0167 (VIOLATED)
+Pin _59672_/B ^
+max slew    0.5000
+slew        0.5167
+------------------
+Slack      -0.0167 (VIOLATED)
+Pin _59982_/B ^
+max slew    0.5000
+slew        0.5167
+------------------
+Slack      -0.0167 (VIOLATED)
+Pin _60050_/B ^
+max slew    0.5000
+slew        0.5166
+------------------
+Slack      -0.0166 (VIOLATED)
+Pin _60138_/B ^
+max slew    0.5000
+slew        0.5166
+------------------
+Slack      -0.0166 (VIOLATED)
+Pin _60163_/A2 ^
+max slew    0.5000
+slew        0.5165
+------------------
+Slack      -0.0165 (VIOLATED)
+Pin _60137_/B ^
+max slew    0.5000
+slew        0.5165
+------------------
+Slack      -0.0165 (VIOLATED)
+Pin _58166_/A2 ^
+max slew    0.5000
+slew        0.5165
+------------------
+Slack      -0.0165 (VIOLATED)
+Pin _58164_/B ^
+max slew    0.5000
+slew        0.5165
+------------------
+Slack      -0.0165 (VIOLATED)
+Pin _58220_/B ^
+max slew    0.5000
+slew        0.5165
+------------------
+Slack      -0.0165 (VIOLATED)
+Pin _60108_/B ^
+max slew    0.5000
+slew        0.5165
+------------------
+Slack      -0.0165 (VIOLATED)
+Pin _58194_/C ^
+max slew    0.5000
+slew        0.5165
+------------------
+Slack      -0.0165 (VIOLATED)
+Pin _58195_/A2 ^
+max slew    0.5000
+slew        0.5165
+------------------
+Slack      -0.0165 (VIOLATED)
+Pin _58245_/B ^
+max slew    0.5000
+slew        0.5164
+------------------
+Slack      -0.0164 (VIOLATED)
+Pin _58244_/B ^
+max slew    0.5000
+slew        0.5164
+------------------
+Slack      -0.0164 (VIOLATED)
+Pin fanout19373/X ^
+max slew    0.5000
+slew        0.5164
+------------------
+Slack      -0.0164 (VIOLATED)
+Pin _46839_/B ^
+max slew    0.5000
+slew        0.5160
+------------------
+Slack      -0.0160 (VIOLATED)
+Pin _46840_/B ^
+max slew    0.5000
+slew        0.5160
+------------------
+Slack      -0.0160 (VIOLATED)
+Pin _46841_/A2 ^
+max slew    0.5000
+slew        0.5160
+------------------
+Slack      -0.0160 (VIOLATED)
+Pin _46745_/B ^
+max slew    0.5000
+slew        0.5160
+------------------
+Slack      -0.0160 (VIOLATED)
+Pin _46800_/B ^
+max slew    0.5000
+slew        0.5160
+------------------
+Slack      -0.0160 (VIOLATED)
+Pin _46773_/A2 ^
+max slew    0.5000
+slew        0.5159
+------------------
+Slack      -0.0159 (VIOLATED)
+Pin _56769_/A ^
+max slew    0.5000
+slew        0.5159
+------------------
+Slack      -0.0159 (VIOLATED)
+Pin _56768_/A ^
+max slew    0.5000
+slew        0.5159
+------------------
+Slack      -0.0159 (VIOLATED)
+Pin _56739_/C ^
+max slew    0.5000
+slew        0.5159
+------------------
+Slack      -0.0159 (VIOLATED)
+Pin _56738_/Y ^
+max slew    0.5000
+slew        0.5159
+------------------
+Slack      -0.0159 (VIOLATED)
+Pin _47677_/A2 ^
+max slew    0.5000
+slew        0.5159
+------------------
+Slack      -0.0159 (VIOLATED)
+Pin _47675_/B ^
+max slew    0.5000
+slew        0.5159
+------------------
+Slack      -0.0159 (VIOLATED)
+Pin _45880_/B ^
+max slew    0.5000
+slew        0.5158
+------------------
+Slack      -0.0158 (VIOLATED)
+Pin fanout18543/A ^
+max slew    0.5000
+slew        0.5158
+------------------
+Slack      -0.0158 (VIOLATED)
+Pin _48079_/A2 ^
+max slew    0.5000
+slew        0.5157
+------------------
+Slack      -0.0157 (VIOLATED)
+Pin _48077_/B ^
+max slew    0.5000
+slew        0.5157
+------------------
+Slack      -0.0157 (VIOLATED)
+Pin _48200_/B ^
+max slew    0.5000
+slew        0.5156
+------------------
+Slack      -0.0156 (VIOLATED)
+Pin fanout18544/X ^
+max slew    0.5000
+slew        0.5156
+------------------
+Slack      -0.0156 (VIOLATED)
+Pin _60781_/B ^
+max slew    0.5000
+slew        0.5152
+------------------
+Slack      -0.0152 (VIOLATED)
+Pin _60793_/A2 ^
+max slew    0.5000
+slew        0.5152
+------------------
+Slack      -0.0152 (VIOLATED)
+Pin _60930_/A2 ^
+max slew    0.5000
+slew        0.5152
+------------------
+Slack      -0.0152 (VIOLATED)
+Pin _60928_/B ^
+max slew    0.5000
+slew        0.5152
+------------------
+Slack      -0.0152 (VIOLATED)
+Pin _60329_/A2 ^
+max slew    0.5000
+slew        0.5152
+------------------
+Slack      -0.0152 (VIOLATED)
+Pin _60492_/B1 ^
+max slew    0.5000
+slew        0.5150
+------------------
+Slack      -0.0150 (VIOLATED)
+Pin _59113_/B ^
+max slew    0.5000
+slew        0.5149
+------------------
+Slack      -0.0149 (VIOLATED)
+Pin _59124_/A2 ^
+max slew    0.5000
+slew        0.5148
+------------------
+Slack      -0.0148 (VIOLATED)
+Pin _57034_/B ^
+max slew    0.5000
+slew        0.5148
+------------------
+Slack      -0.0148 (VIOLATED)
+Pin _57050_/A2 ^
+max slew    0.5000
+slew        0.5148
+------------------
+Slack      -0.0148 (VIOLATED)
+Pin _57024_/B1 ^
+max slew    0.5000
+slew        0.5148
+------------------
+Slack      -0.0148 (VIOLATED)
+Pin _59153_/B ^
+max slew    0.5000
+slew        0.5148
+------------------
+Slack      -0.0148 (VIOLATED)
+Pin _59182_/B1 ^
+max slew    0.5000
+slew        0.5147
+------------------
+Slack      -0.0147 (VIOLATED)
+Pin _60553_/B ^
+max slew    0.5000
+slew        0.5146
+------------------
+Slack      -0.0146 (VIOLATED)
+Pin _59154_/B ^
+max slew    0.5000
+slew        0.5146
+------------------
+Slack      -0.0146 (VIOLATED)
+Pin _57263_/B ^
+max slew    0.5000
+slew        0.5146
+------------------
+Slack      -0.0146 (VIOLATED)
+Pin fanout19383/X ^
+max slew    0.5000
+slew        0.5146
+------------------
+Slack      -0.0146 (VIOLATED)
+Pin _66749_/C ^
+max slew    0.5000
+slew        0.5142
+------------------
+Slack      -0.0142 (VIOLATED)
+Pin _66747_/Y ^
+max slew    0.5000
+slew        0.5142
+------------------
+Slack      -0.0142 (VIOLATED)
+Pin _40972_/S ^
+max slew    0.5000
+slew        0.5138
+------------------
+Slack      -0.0138 (VIOLATED)
+Pin _40973_/A ^
+max slew    0.5000
+slew        0.5138
+------------------
+Slack      -0.0138 (VIOLATED)
+Pin _40975_/S0 ^
+max slew    0.5000
+slew        0.5138
+------------------
+Slack      -0.0138 (VIOLATED)
+Pin _41015_/S0 ^
+max slew    0.5000
+slew        0.5138
+------------------
+Slack      -0.0138 (VIOLATED)
+Pin _41011_/S ^
+max slew    0.5000
+slew        0.5138
+------------------
+Slack      -0.0138 (VIOLATED)
+Pin _41012_/A_N ^
+max slew    0.5000
+slew        0.5138
+------------------
+Slack      -0.0138 (VIOLATED)
+Pin _41057_/A_N ^
+max slew    0.5000
+slew        0.5138
+------------------
+Slack      -0.0138 (VIOLATED)
+Pin _41013_/A1 ^
+max slew    0.5000
+slew        0.5138
+------------------
+Slack      -0.0138 (VIOLATED)
+Pin _40850_/A ^
+max slew    0.5000
+slew        0.5137
+------------------
+Slack      -0.0137 (VIOLATED)
+Pin _41053_/S ^
+max slew    0.5000
+slew        0.5137
+------------------
+Slack      -0.0137 (VIOLATED)
+Pin _41058_/A1 ^
+max slew    0.5000
+slew        0.5137
+------------------
+Slack      -0.0137 (VIOLATED)
+Pin _41056_/S ^
+max slew    0.5000
+slew        0.5137
+------------------
+Slack      -0.0137 (VIOLATED)
+Pin fanout20053/A ^
+max slew    0.5000
+slew        0.5135
+------------------
+Slack      -0.0135 (VIOLATED)
+Pin fanout20051/A ^
+max slew    0.5000
+slew        0.5135
+------------------
+Slack      -0.0135 (VIOLATED)
+Pin _40834_/S ^
+max slew    0.5000
+slew        0.5135
+------------------
+Slack      -0.0135 (VIOLATED)
+Pin _40849_/S ^
+max slew    0.5000
+slew        0.5135
+------------------
+Slack      -0.0135 (VIOLATED)
+Pin fanout20054/X ^
+max slew    0.5000
+slew        0.5135
+------------------
+Slack      -0.0135 (VIOLATED)
+Pin _61950_/B1 ^
+max slew    0.5000
+slew        0.5127
+------------------
+Slack      -0.0127 (VIOLATED)
+Pin _61980_/A2 ^
+max slew    0.5000
+slew        0.5127
+------------------
+Slack      -0.0127 (VIOLATED)
+Pin _35293_/A ^
+max slew    0.5000
+slew        0.5127
+------------------
+Slack      -0.0127 (VIOLATED)
+Pin _35294_/B2 ^
+max slew    0.5000
+slew        0.5127
+------------------
+Slack      -0.0127 (VIOLATED)
+Pin _35323_/A ^
+max slew    0.5000
+slew        0.5127
+------------------
+Slack      -0.0127 (VIOLATED)
+Pin _61560_/A ^
+max slew    0.5000
+slew        0.5127
+------------------
+Slack      -0.0127 (VIOLATED)
+Pin _61561_/A ^
+max slew    0.5000
+slew        0.5127
+------------------
+Slack      -0.0127 (VIOLATED)
+Pin _62009_/B ^
+max slew    0.5000
+slew        0.5127
+------------------
+Slack      -0.0127 (VIOLATED)
+Pin _62028_/B ^
+max slew    0.5000
+slew        0.5127
+------------------
+Slack      -0.0127 (VIOLATED)
+Pin _62052_/A2 ^
+max slew    0.5000
+slew        0.5127
+------------------
+Slack      -0.0127 (VIOLATED)
+Pin fanout19629/X ^
+max slew    0.5000
+slew        0.5127
+------------------
+Slack      -0.0127 (VIOLATED)
+Pin _66720_/B2 ^
+max slew    0.5000
+slew        0.5127
+------------------
+Slack      -0.0127 (VIOLATED)
+Pin _63319_/Y ^
+max slew    0.5000
+slew        0.5126
+------------------
+Slack      -0.0126 (VIOLATED)
+Pin _63325_/A ^
+max slew    0.5000
+slew        0.5126
+------------------
+Slack      -0.0126 (VIOLATED)
+Pin _63355_/A_N ^
+max slew    0.5000
+slew        0.5126
+------------------
+Slack      -0.0126 (VIOLATED)
+Pin _63357_/A ^
+max slew    0.5000
+slew        0.5126
+------------------
+Slack      -0.0126 (VIOLATED)
+Pin _42718_/A2 ^
+max slew    0.5000
+slew        0.5125
+------------------
+Slack      -0.0125 (VIOLATED)
+Pin _42593_/A ^
+max slew    0.5000
+slew        0.5125
+------------------
+Slack      -0.0125 (VIOLATED)
+Pin _42616_/A ^
+max slew    0.5000
+slew        0.5125
+------------------
+Slack      -0.0125 (VIOLATED)
+Pin _68764_/Q ^
+max slew    0.5000
+slew        0.5125
+------------------
+Slack      -0.0125 (VIOLATED)
+Pin _66621_/B2 ^
+max slew    0.5000
+slew        0.5124
+------------------
+Slack      -0.0124 (VIOLATED)
+Pin _38211_/A ^
+max slew    0.5000
+slew        0.5124
+------------------
+Slack      -0.0124 (VIOLATED)
+Pin _38181_/A1 ^
+max slew    0.5000
+slew        0.5124
+------------------
+Slack      -0.0124 (VIOLATED)
+Pin _38381_/B ^
+max slew    0.5000
+slew        0.5124
+------------------
+Slack      -0.0124 (VIOLATED)
+Pin _68938_/Q ^
+max slew    0.5000
+slew        0.5124
+------------------
+Slack      -0.0124 (VIOLATED)
+Pin _46069_/A1 ^
+max slew    0.5000
+slew        0.5115
+------------------
+Slack      -0.0115 (VIOLATED)
+Pin _46073_/A1 ^
+max slew    0.5000
+slew        0.5115
+------------------
+Slack      -0.0115 (VIOLATED)
+Pin _46072_/A1 ^
+max slew    0.5000
+slew        0.5115
+------------------
+Slack      -0.0115 (VIOLATED)
+Pin _46968_/A1 ^
+max slew    0.5000
+slew        0.5115
+------------------
+Slack      -0.0115 (VIOLATED)
+Pin _46969_/A1 ^
+max slew    0.5000
+slew        0.5115
+------------------
+Slack      -0.0115 (VIOLATED)
+Pin _46972_/A1 ^
+max slew    0.5000
+slew        0.5115
+------------------
+Slack      -0.0115 (VIOLATED)
+Pin _46975_/A1 ^
+max slew    0.5000
+slew        0.5115
+------------------
+Slack      -0.0115 (VIOLATED)
+Pin _46976_/A1 ^
+max slew    0.5000
+slew        0.5115
+------------------
+Slack      -0.0115 (VIOLATED)
+Pin _48382_/A1 ^
+max slew    0.5000
+slew        0.5115
+------------------
+Slack      -0.0115 (VIOLATED)
+Pin _48383_/A1 ^
+max slew    0.5000
+slew        0.5115
+------------------
+Slack      -0.0115 (VIOLATED)
+Pin _48385_/A1 ^
+max slew    0.5000
+slew        0.5115
+------------------
+Slack      -0.0115 (VIOLATED)
+Pin _48386_/A1 ^
+max slew    0.5000
+slew        0.5115
+------------------
+Slack      -0.0115 (VIOLATED)
+Pin _48388_/A1 ^
+max slew    0.5000
+slew        0.5115
+------------------
+Slack      -0.0115 (VIOLATED)
+Pin _48389_/A1 ^
+max slew    0.5000
+slew        0.5115
+------------------
+Slack      -0.0115 (VIOLATED)
+Pin _65496_/A1 ^
+max slew    0.5000
+slew        0.5115
+------------------
+Slack      -0.0115 (VIOLATED)
+Pin _65497_/A1 ^
+max slew    0.5000
+slew        0.5115
+------------------
+Slack      -0.0115 (VIOLATED)
+Pin fanout19928/X ^
+max slew    0.5000
+slew        0.5115
+------------------
+Slack      -0.0115 (VIOLATED)
+Pin wire22919/A ^
+max slew    0.5000
+slew        0.5114
+------------------
+Slack      -0.0114 (VIOLATED)
+Pin _50397_/A ^
+max slew    0.5000
+slew        0.5113
+------------------
+Slack      -0.0113 (VIOLATED)
+Pin _50367_/C ^
+max slew    0.5000
+slew        0.5113
+------------------
+Slack      -0.0113 (VIOLATED)
+Pin _50392_/A ^
+max slew    0.5000
+slew        0.5113
+------------------
+Slack      -0.0113 (VIOLATED)
+Pin _50395_/A ^
+max slew    0.5000
+slew        0.5113
+------------------
+Slack      -0.0113 (VIOLATED)
+Pin _50364_/Y ^
+max slew    0.5000
+slew        0.5113
+------------------
+Slack      -0.0113 (VIOLATED)
+Pin _50479_/A ^
+max slew    0.5000
+slew        0.5113
+------------------
+Slack      -0.0113 (VIOLATED)
+Pin _65815_/Y ^
+max slew    0.5000
+slew        0.5109
+------------------
+Slack      -0.0109 (VIOLATED)
+Pin wire18281/A ^
+max slew    0.5000
+slew        0.5109
+------------------
+Slack      -0.0109 (VIOLATED)
+Pin _59986_/B ^
+max slew    0.5000
+slew        0.5107
+------------------
+Slack      -0.0107 (VIOLATED)
+Pin _59844_/B1 ^
+max slew    0.5000
+slew        0.5107
+------------------
+Slack      -0.0107 (VIOLATED)
+Pin _59626_/B ^
+max slew    0.5000
+slew        0.5107
+------------------
+Slack      -0.0107 (VIOLATED)
+Pin _59858_/B ^
+max slew    0.5000
+slew        0.5106
+------------------
+Slack      -0.0106 (VIOLATED)
+Pin _59954_/A2 ^
+max slew    0.5000
+slew        0.5106
+------------------
+Slack      -0.0106 (VIOLATED)
+Pin _59955_/A1 ^
+max slew    0.5000
+slew        0.5106
+------------------
+Slack      -0.0106 (VIOLATED)
+Pin _59962_/A1 ^
+max slew    0.5000
+slew        0.5106
+------------------
+Slack      -0.0106 (VIOLATED)
+Pin wire20420/A ^
+max slew    0.5000
+slew        0.5106
+------------------
+Slack      -0.0106 (VIOLATED)
+Pin fanout18362/A ^
+max slew    0.5000
+slew        0.5106
+------------------
+Slack      -0.0106 (VIOLATED)
+Pin _58075_/B ^
+max slew    0.5000
+slew        0.5106
+------------------
+Slack      -0.0106 (VIOLATED)
+Pin _57298_/B ^
+max slew    0.5000
+slew        0.5106
+------------------
+Slack      -0.0106 (VIOLATED)
+Pin _58108_/B1 ^
+max slew    0.5000
+slew        0.5105
+------------------
+Slack      -0.0105 (VIOLATED)
+Pin _58171_/B ^
+max slew    0.5000
+slew        0.5105
+------------------
+Slack      -0.0105 (VIOLATED)
+Pin _58202_/B ^
+max slew    0.5000
+slew        0.5104
+------------------
+Slack      -0.0104 (VIOLATED)
+Pin _58205_/B1 ^
+max slew    0.5000
+slew        0.5104
+------------------
+Slack      -0.0104 (VIOLATED)
+Pin _60058_/B ^
+max slew    0.5000
+slew        0.5103
+------------------
+Slack      -0.0103 (VIOLATED)
+Pin _60087_/B ^
+max slew    0.5000
+slew        0.5103
+------------------
+Slack      -0.0103 (VIOLATED)
+Pin fanout18363/X ^
+max slew    0.5000
+slew        0.5103
+------------------
+Slack      -0.0103 (VIOLATED)
+Pin _64432_/A1 ^
+max slew    0.5000
+slew        0.5096
+------------------
+Slack      -0.0096 (VIOLATED)
+Pin _64319_/A1 ^
+max slew    0.5000
+slew        0.5096
+------------------
+Slack      -0.0096 (VIOLATED)
+Pin _64496_/A1 ^
+max slew    0.5000
+slew        0.5096
+------------------
+Slack      -0.0096 (VIOLATED)
+Pin _64382_/A1 ^
+max slew    0.5000
+slew        0.5096
+------------------
+Slack      -0.0096 (VIOLATED)
+Pin _64439_/A1 ^
+max slew    0.5000
+slew        0.5096
+------------------
+Slack      -0.0096 (VIOLATED)
+Pin _64263_/A1 ^
+max slew    0.5000
+slew        0.5096
+------------------
+Slack      -0.0096 (VIOLATED)
+Pin _64823_/A1 ^
+max slew    0.5000
+slew        0.5096
+------------------
+Slack      -0.0096 (VIOLATED)
+Pin _64814_/A ^
+max slew    0.5000
+slew        0.5095
+------------------
+Slack      -0.0095 (VIOLATED)
+Pin _64326_/A1 ^
+max slew    0.5000
+slew        0.5095
+------------------
+Slack      -0.0095 (VIOLATED)
+Pin _64147_/A0 ^
+max slew    0.5000
+slew        0.5095
+------------------
+Slack      -0.0095 (VIOLATED)
+Pin _64091_/A1 ^
+max slew    0.5000
+slew        0.5095
+------------------
+Slack      -0.0095 (VIOLATED)
+Pin _64800_/A0 ^
+max slew    0.5000
+slew        0.5093
+------------------
+Slack      -0.0093 (VIOLATED)
+Pin _64807_/A1 ^
+max slew    0.5000
+slew        0.5093
+------------------
+Slack      -0.0093 (VIOLATED)
+Pin _64170_/A ^
+max slew    0.5000
+slew        0.5092
+------------------
+Slack      -0.0092 (VIOLATED)
+Pin _64056_/A0 ^
+max slew    0.5000
+slew        0.5092
+------------------
+Slack      -0.0092 (VIOLATED)
+Pin _64112_/A0 ^
+max slew    0.5000
+slew        0.5092
+------------------
+Slack      -0.0092 (VIOLATED)
+Pin fanout20161/X ^
+max slew    0.5000
+slew        0.5092
+------------------
+Slack      -0.0092 (VIOLATED)
+Pin _42994_/C ^
+max slew    0.5000
+slew        0.5086
+------------------
+Slack      -0.0086 (VIOLATED)
+Pin _43023_/C ^
+max slew    0.5000
+slew        0.5086
+------------------
+Slack      -0.0086 (VIOLATED)
+Pin _42993_/Y ^
+max slew    0.5000
+slew        0.5086
+------------------
+Slack      -0.0086 (VIOLATED)
+Pin _38861_/A2 ^
+max slew    0.5000
+slew        0.5084
+------------------
+Slack      -0.0084 (VIOLATED)
+Pin _38862_/A1 ^
+max slew    0.5000
+slew        0.5084
+------------------
+Slack      -0.0084 (VIOLATED)
+Pin _38871_/A1 ^
+max slew    0.5000
+slew        0.5084
+------------------
+Slack      -0.0084 (VIOLATED)
+Pin _38950_/B2 ^
+max slew    0.5000
+slew        0.5084
+------------------
+Slack      -0.0084 (VIOLATED)
+Pin _38949_/B2 ^
+max slew    0.5000
+slew        0.5084
+------------------
+Slack      -0.0084 (VIOLATED)
+Pin _38947_/B ^
+max slew    0.5000
+slew        0.5084
+------------------
+Slack      -0.0084 (VIOLATED)
+Pin _35032_/S1 ^
+max slew    0.5000
+slew        0.5083
+------------------
+Slack      -0.0083 (VIOLATED)
+Pin _35025_/A2 ^
+max slew    0.5000
+slew        0.5083
+------------------
+Slack      -0.0083 (VIOLATED)
+Pin _34989_/A2 ^
+max slew    0.5000
+slew        0.5083
+------------------
+Slack      -0.0083 (VIOLATED)
+Pin _34980_/S1 ^
+max slew    0.5000
+slew        0.5083
+------------------
+Slack      -0.0083 (VIOLATED)
+Pin _34981_/S1 ^
+max slew    0.5000
+slew        0.5083
+------------------
+Slack      -0.0083 (VIOLATED)
+Pin _35031_/S1 ^
+max slew    0.5000
+slew        0.5083
+------------------
+Slack      -0.0083 (VIOLATED)
+Pin _66850_/A1 ^
+max slew    0.5000
+slew        0.5082
+------------------
+Slack      -0.0082 (VIOLATED)
+Pin _66848_/B ^
+max slew    0.5000
+slew        0.5082
+------------------
+Slack      -0.0082 (VIOLATED)
+Pin _66849_/B ^
+max slew    0.5000
+slew        0.5082
+------------------
+Slack      -0.0082 (VIOLATED)
+Pin _36658_/B ^
+max slew    0.5000
+slew        0.5082
+------------------
+Slack      -0.0082 (VIOLATED)
+Pin _36664_/B ^
+max slew    0.5000
+slew        0.5082
+------------------
+Slack      -0.0082 (VIOLATED)
+Pin _36661_/B ^
+max slew    0.5000
+slew        0.5082
+------------------
+Slack      -0.0082 (VIOLATED)
+Pin _36833_/A ^
+max slew    0.5000
+slew        0.5082
+------------------
+Slack      -0.0082 (VIOLATED)
+Pin _36602_/B ^
+max slew    0.5000
+slew        0.5082
+------------------
+Slack      -0.0082 (VIOLATED)
+Pin _36800_/A ^
+max slew    0.5000
+slew        0.5082
+------------------
+Slack      -0.0082 (VIOLATED)
+Pin _36835_/A ^
+max slew    0.5000
+slew        0.5082
+------------------
+Slack      -0.0082 (VIOLATED)
+Pin _36713_/B ^
+max slew    0.5000
+slew        0.5082
+------------------
+Slack      -0.0082 (VIOLATED)
+Pin _36525_/B ^
+max slew    0.5000
+slew        0.5082
+------------------
+Slack      -0.0082 (VIOLATED)
+Pin fanout20016/X ^
+max slew    0.5000
+slew        0.5082
+------------------
+Slack      -0.0082 (VIOLATED)
+Pin _36589_/B ^
+max slew    0.5000
+slew        0.5082
+------------------
+Slack      -0.0082 (VIOLATED)
+Pin _36606_/B ^
+max slew    0.5000
+slew        0.5082
+------------------
+Slack      -0.0082 (VIOLATED)
+Pin _36697_/B ^
+max slew    0.5000
+slew        0.5082
+------------------
+Slack      -0.0082 (VIOLATED)
+Pin _36586_/B ^
+max slew    0.5000
+slew        0.5081
+------------------
+Slack      -0.0081 (VIOLATED)
+Pin _36563_/C ^
+max slew    0.5000
+slew        0.5081
+------------------
+Slack      -0.0081 (VIOLATED)
+Pin _36888_/A ^
+max slew    0.5000
+slew        0.5081
+------------------
+Slack      -0.0081 (VIOLATED)
+Pin _36728_/B ^
+max slew    0.5000
+slew        0.5081
+------------------
+Slack      -0.0081 (VIOLATED)
+Pin _36628_/B ^
+max slew    0.5000
+slew        0.5081
+------------------
+Slack      -0.0081 (VIOLATED)
+Pin fanout19498/X ^
+max slew    0.5000
+slew        0.5081
+------------------
+Slack      -0.0081 (VIOLATED)
+Pin _66483_/B2 ^
+max slew    0.5000
+slew        0.5076
+------------------
+Slack      -0.0076 (VIOLATED)
+Pin _41036_/A ^
+max slew    0.5000
+slew        0.5076
+------------------
+Slack      -0.0076 (VIOLATED)
+Pin _40992_/A1 ^
+max slew    0.5000
+slew        0.5076
+------------------
+Slack      -0.0076 (VIOLATED)
+Pin _41322_/A2 ^
+max slew    0.5000
+slew        0.5076
+------------------
+Slack      -0.0076 (VIOLATED)
+Pin _68828_/Q ^
+max slew    0.5000
+slew        0.5076
+------------------
+Slack      -0.0076 (VIOLATED)
+Pin _56014_/B ^
+max slew    0.5000
+slew        0.5075
+------------------
+Slack      -0.0075 (VIOLATED)
+Pin _55962_/A2 ^
+max slew    0.5000
+slew        0.5075
+------------------
+Slack      -0.0075 (VIOLATED)
+Pin _55964_/A2 ^
+max slew    0.5000
+slew        0.5075
+------------------
+Slack      -0.0075 (VIOLATED)
+Pin _55961_/Y ^
+max slew    0.5000
+slew        0.5075
+------------------
+Slack      -0.0075 (VIOLATED)
+Pin fanout17336/A ^
+max slew    0.5000
+slew        0.5074
+------------------
+Slack      -0.0074 (VIOLATED)
+Pin wire20421/X ^
+max slew    0.5000
+slew        0.5073
+------------------
+Slack      -0.0073 (VIOLATED)
+Pin _66472_/C2 ^
+max slew    0.5000
+slew        0.5068
+------------------
+Slack      -0.0068 (VIOLATED)
+Pin _47627_/A1 ^
+max slew    0.5000
+slew        0.5067
+------------------
+Slack      -0.0067 (VIOLATED)
+Pin _47656_/A ^
+max slew    0.5000
+slew        0.5067
+------------------
+Slack      -0.0067 (VIOLATED)
+Pin _47926_/A2 ^
+max slew    0.5000
+slew        0.5066
+------------------
+Slack      -0.0066 (VIOLATED)
+Pin _68562_/Q ^
+max slew    0.5000
+slew        0.5066
+------------------
+Slack      -0.0066 (VIOLATED)
+Pin _52235_/B1 ^
+max slew    0.5000
+slew        0.5064
+------------------
+Slack      -0.0064 (VIOLATED)
+Pin _52248_/B ^
+max slew    0.5000
+slew        0.5064
+------------------
+Slack      -0.0064 (VIOLATED)
+Pin _52231_/B ^
+max slew    0.5000
+slew        0.5064
+------------------
+Slack      -0.0064 (VIOLATED)
+Pin _51311_/A2 ^
+max slew    0.5000
+slew        0.5064
+------------------
+Slack      -0.0064 (VIOLATED)
+Pin _51515_/A2 ^
+max slew    0.5000
+slew        0.5064
+------------------
+Slack      -0.0064 (VIOLATED)
+Pin _51514_/B ^
+max slew    0.5000
+slew        0.5064
+------------------
+Slack      -0.0064 (VIOLATED)
+Pin _49667_/B1 ^
+max slew    0.5000
+slew        0.5064
+------------------
+Slack      -0.0064 (VIOLATED)
+Pin _49633_/A2 ^
+max slew    0.5000
+slew        0.5064
+------------------
+Slack      -0.0064 (VIOLATED)
+Pin _49632_/B ^
+max slew    0.5000
+slew        0.5064
+------------------
+Slack      -0.0064 (VIOLATED)
+Pin _52415_/B ^
+max slew    0.5000
+slew        0.5064
+------------------
+Slack      -0.0064 (VIOLATED)
+Pin _52381_/B1 ^
+max slew    0.5000
+slew        0.5064
+------------------
+Slack      -0.0064 (VIOLATED)
+Pin _52380_/B ^
+max slew    0.5000
+slew        0.5064
+------------------
+Slack      -0.0064 (VIOLATED)
+Pin _51546_/B ^
+max slew    0.5000
+slew        0.5064
+------------------
+Slack      -0.0064 (VIOLATED)
+Pin _49664_/B ^
+max slew    0.5000
+slew        0.5064
+------------------
+Slack      -0.0064 (VIOLATED)
+Pin _52348_/A2 ^
+max slew    0.5000
+slew        0.5064
+------------------
+Slack      -0.0064 (VIOLATED)
+Pin _52487_/B ^
+max slew    0.5000
+slew        0.5064
+------------------
+Slack      -0.0064 (VIOLATED)
+Pin fanout18477/X ^
+max slew    0.5000
+slew        0.5064
+------------------
+Slack      -0.0064 (VIOLATED)
+Pin wire23119/A ^
+max slew    0.5000
+slew        0.5064
+------------------
+Slack      -0.0064 (VIOLATED)
+Pin _43629_/B ^
+max slew    0.5000
+slew        0.5063
+------------------
+Slack      -0.0063 (VIOLATED)
+Pin _43581_/A2 ^
+max slew    0.5000
+slew        0.5063
+------------------
+Slack      -0.0063 (VIOLATED)
+Pin _43580_/A2 ^
+max slew    0.5000
+slew        0.5063
+------------------
+Slack      -0.0063 (VIOLATED)
+Pin _43579_/Y ^
+max slew    0.5000
+slew        0.5063
+------------------
+Slack      -0.0063 (VIOLATED)
+Pin _62372_/Y ^
+max slew    0.5000
+slew        0.5062
+------------------
+Slack      -0.0062 (VIOLATED)
+Pin _62373_/B ^
+max slew    0.5000
+slew        0.5062
+------------------
+Slack      -0.0062 (VIOLATED)
+Pin _62407_/A ^
+max slew    0.5000
+slew        0.5062
+------------------
+Slack      -0.0062 (VIOLATED)
+Pin _62408_/A1 ^
+max slew    0.5000
+slew        0.5062
+------------------
+Slack      -0.0062 (VIOLATED)
+Pin _66508_/D ^
+max slew    0.5000
+slew        0.5060
+------------------
+Slack      -0.0060 (VIOLATED)
+Pin _66507_/Y ^
+max slew    0.5000
+slew        0.5060
+------------------
+Slack      -0.0060 (VIOLATED)
+Pin _66461_/A1 ^
+max slew    0.5000
+slew        0.5060
+------------------
+Slack      -0.0060 (VIOLATED)
+Pin _52879_/A1 ^
+max slew    0.5000
+slew        0.5060
+------------------
+Slack      -0.0060 (VIOLATED)
+Pin _52922_/A ^
+max slew    0.5000
+slew        0.5060
+------------------
+Slack      -0.0060 (VIOLATED)
+Pin _53195_/A2 ^
+max slew    0.5000
+slew        0.5060
+------------------
+Slack      -0.0060 (VIOLATED)
+Pin _68353_/Q ^
+max slew    0.5000
+slew        0.5060
+------------------
+Slack      -0.0060 (VIOLATED)
+Pin _50565_/Y ^
+max slew    0.5000
+slew        0.5055
+------------------
+Slack      -0.0055 (VIOLATED)
+Pin _50567_/A ^
+max slew    0.5000
+slew        0.5055
+------------------
+Slack      -0.0055 (VIOLATED)
+Pin _50572_/A ^
+max slew    0.5000
+slew        0.5055
+------------------
+Slack      -0.0055 (VIOLATED)
+Pin _50603_/A_N ^
+max slew    0.5000
+slew        0.5055
+------------------
+Slack      -0.0055 (VIOLATED)
+Pin _66413_/B2 ^
+max slew    0.5000
+slew        0.5045
+------------------
+Slack      -0.0045 (VIOLATED)
+Pin _52767_/A1 ^
+max slew    0.5000
+slew        0.5044
+------------------
+Slack      -0.0044 (VIOLATED)
+Pin _52838_/A ^
+max slew    0.5000
+slew        0.5044
+------------------
+Slack      -0.0044 (VIOLATED)
+Pin _53189_/A2 ^
+max slew    0.5000
+slew        0.5044
+------------------
+Slack      -0.0044 (VIOLATED)
+Pin _68355_/Q ^
+max slew    0.5000
+slew        0.5044
+------------------
+Slack      -0.0044 (VIOLATED)
+Pin _68115_/Y ^
+max slew    0.5000
+slew        0.5043
+------------------
+Slack      -0.0043 (VIOLATED)
+Pin _68116_/B ^
+max slew    0.5000
+slew        0.5043
+------------------
+Slack      -0.0043 (VIOLATED)
+Pin _68117_/B ^
+max slew    0.5000
+slew        0.5043
+------------------
+Slack      -0.0043 (VIOLATED)
+Pin _68132_/A2 ^
+max slew    0.5000
+slew        0.5043
+------------------
+Slack      -0.0043 (VIOLATED)
+Pin _34992_/A1 ^
+max slew    0.5000
+slew        0.5043
+------------------
+Slack      -0.0043 (VIOLATED)
+Pin _47762_/A1 ^
+max slew    0.5000
+slew        0.5043
+------------------
+Slack      -0.0043 (VIOLATED)
+Pin _34991_/A1 ^
+max slew    0.5000
+slew        0.5042
+------------------
+Slack      -0.0042 (VIOLATED)
+Pin _54832_/A1 ^
+max slew    0.5000
+slew        0.5042
+------------------
+Slack      -0.0042 (VIOLATED)
+Pin _54921_/A1 ^
+max slew    0.5000
+slew        0.5042
+------------------
+Slack      -0.0042 (VIOLATED)
+Pin _54889_/A1 ^
+max slew    0.5000
+slew        0.5042
+------------------
+Slack      -0.0042 (VIOLATED)
+Pin _54861_/A1 ^
+max slew    0.5000
+slew        0.5042
+------------------
+Slack      -0.0042 (VIOLATED)
+Pin _34986_/X ^
+max slew    0.5000
+slew        0.5042
+------------------
+Slack      -0.0042 (VIOLATED)
+Pin _40071_/A1 ^
+max slew    0.5000
+slew        0.5041
+------------------
+Slack      -0.0041 (VIOLATED)
+Pin _40104_/A ^
+max slew    0.5000
+slew        0.5041
+------------------
+Slack      -0.0041 (VIOLATED)
+Pin _40315_/A2 ^
+max slew    0.5000
+slew        0.5041
+------------------
+Slack      -0.0041 (VIOLATED)
+Pin _66531_/B2 ^
+max slew    0.5000
+slew        0.5041
+------------------
+Slack      -0.0041 (VIOLATED)
+Pin _68864_/Q ^
+max slew    0.5000
+slew        0.5041
+------------------
+Slack      -0.0041 (VIOLATED)
+Pin _66488_/Y ^
+max slew    0.5000
+slew        0.5039
+------------------
+Slack      -0.0039 (VIOLATED)
+Pin _66489_/A4 ^
+max slew    0.5000
+slew        0.5039
+------------------
+Slack      -0.0039 (VIOLATED)
+Pin _66283_/Y ^
+max slew    0.5000
+slew        0.5038
+------------------
+Slack      -0.0038 (VIOLATED)
+Pin _66313_/A2 ^
+max slew    0.5000
+slew        0.5038
+------------------
+Slack      -0.0038 (VIOLATED)
+Pin _66229_/Y ^
+max slew    0.5000
+slew        0.5037
+------------------
+Slack      -0.0037 (VIOLATED)
+Pin _66230_/D ^
+max slew    0.5000
+slew        0.5037
+------------------
+Slack      -0.0037 (VIOLATED)
+Pin _47669_/B ^
+max slew    0.5000
+slew        0.5033
+------------------
+Slack      -0.0033 (VIOLATED)
+Pin _45927_/B ^
+max slew    0.5000
+slew        0.5033
+------------------
+Slack      -0.0033 (VIOLATED)
+Pin _47766_/B ^
+max slew    0.5000
+slew        0.5033
+------------------
+Slack      -0.0033 (VIOLATED)
+Pin _47815_/B ^
+max slew    0.5000
+slew        0.5033
+------------------
+Slack      -0.0033 (VIOLATED)
+Pin fanout18520/A ^
+max slew    0.5000
+slew        0.5033
+------------------
+Slack      -0.0033 (VIOLATED)
+Pin _46922_/B ^
+max slew    0.5000
+slew        0.5032
+------------------
+Slack      -0.0032 (VIOLATED)
+Pin _46885_/B ^
+max slew    0.5000
+slew        0.5032
+------------------
+Slack      -0.0032 (VIOLATED)
+Pin _46870_/A2 ^
+max slew    0.5000
+slew        0.5032
+------------------
+Slack      -0.0032 (VIOLATED)
+Pin _46806_/B1 ^
+max slew    0.5000
+slew        0.5032
+------------------
+Slack      -0.0032 (VIOLATED)
+Pin _48316_/C ^
+max slew    0.5000
+slew        0.5032
+------------------
+Slack      -0.0032 (VIOLATED)
+Pin _46738_/D ^
+max slew    0.5000
+slew        0.5032
+------------------
+Slack      -0.0032 (VIOLATED)
+Pin _62667_/A ^
+max slew    0.5000
+slew        0.5032
+------------------
+Slack      -0.0032 (VIOLATED)
+Pin _62692_/A1 ^
+max slew    0.5000
+slew        0.5032
+------------------
+Slack      -0.0032 (VIOLATED)
+Pin _62657_/A1 ^
+max slew    0.5000
+slew        0.5032
+------------------
+Slack      -0.0032 (VIOLATED)
+Pin _62650_/A ^
+max slew    0.5000
+slew        0.5032
+------------------
+Slack      -0.0032 (VIOLATED)
+Pin _48283_/B ^
+max slew    0.5000
+slew        0.5032
+------------------
+Slack      -0.0032 (VIOLATED)
+Pin _53701_/A ^
+max slew    0.5000
+slew        0.5032
+------------------
+Slack      -0.0032 (VIOLATED)
+Pin _53716_/A1 ^
+max slew    0.5000
+slew        0.5032
+------------------
+Slack      -0.0032 (VIOLATED)
+Pin _53718_/A ^
+max slew    0.5000
+slew        0.5032
+------------------
+Slack      -0.0032 (VIOLATED)
+Pin _54043_/A ^
+max slew    0.5000
+slew        0.5032
+------------------
+Slack      -0.0032 (VIOLATED)
+Pin _62733_/A ^
+max slew    0.5000
+slew        0.5032
+------------------
+Slack      -0.0032 (VIOLATED)
+Pin _53696_/A1 ^
+max slew    0.5000
+slew        0.5031
+------------------
+Slack      -0.0031 (VIOLATED)
+Pin _48166_/B ^
+max slew    0.5000
+slew        0.5031
+------------------
+Slack      -0.0031 (VIOLATED)
+Pin _53878_/A ^
+max slew    0.5000
+slew        0.5031
+------------------
+Slack      -0.0031 (VIOLATED)
+Pin _53783_/A ^
+max slew    0.5000
+slew        0.5031
+------------------
+Slack      -0.0031 (VIOLATED)
+Pin _62759_/A ^
+max slew    0.5000
+slew        0.5031
+------------------
+Slack      -0.0031 (VIOLATED)
+Pin _53846_/B2 ^
+max slew    0.5000
+slew        0.5031
+------------------
+Slack      -0.0031 (VIOLATED)
+Pin _62790_/B2 ^
+max slew    0.5000
+slew        0.5031
+------------------
+Slack      -0.0031 (VIOLATED)
+Pin _45905_/A2 ^
+max slew    0.5000
+slew        0.5031
+------------------
+Slack      -0.0031 (VIOLATED)
+Pin _48206_/B1 ^
+max slew    0.5000
+slew        0.5031
+------------------
+Slack      -0.0031 (VIOLATED)
+Pin _48167_/B ^
+max slew    0.5000
+slew        0.5031
+------------------
+Slack      -0.0031 (VIOLATED)
+Pin fanout18521/X ^
+max slew    0.5000
+slew        0.5031
+------------------
+Slack      -0.0031 (VIOLATED)
+Pin _62961_/A1 ^
+max slew    0.5000
+slew        0.5030
+------------------
+Slack      -0.0030 (VIOLATED)
+Pin fanout17262/X ^
+max slew    0.5000
+slew        0.5030
+------------------
+Slack      -0.0030 (VIOLATED)
+Pin _58799_/A ^
+max slew    0.5000
+slew        0.5028
+------------------
+Slack      -0.0028 (VIOLATED)
+Pin _58800_/A2 ^
+max slew    0.5000
+slew        0.5028
+------------------
+Slack      -0.0028 (VIOLATED)
+Pin _58801_/A2 ^
+max slew    0.5000
+slew        0.5028
+------------------
+Slack      -0.0028 (VIOLATED)
+Pin _58798_/Y ^
+max slew    0.5000
+slew        0.5028
+------------------
+Slack      -0.0028 (VIOLATED)
+Pin _37285_/B1 ^
+max slew    0.5000
+slew        0.5028
+------------------
+Slack      -0.0028 (VIOLATED)
+Pin _37306_/B ^
+max slew    0.5000
+slew        0.5028
+------------------
+Slack      -0.0028 (VIOLATED)
+Pin _37193_/B ^
+max slew    0.5000
+slew        0.5028
+------------------
+Slack      -0.0028 (VIOLATED)
+Pin _37283_/D ^
+max slew    0.5000
+slew        0.5028
+------------------
+Slack      -0.0028 (VIOLATED)
+Pin _37338_/B1 ^
+max slew    0.5000
+slew        0.5028
+------------------
+Slack      -0.0028 (VIOLATED)
+Pin _37337_/D ^
+max slew    0.5000
+slew        0.5028
+------------------
+Slack      -0.0028 (VIOLATED)
+Pin _37627_/B ^
+max slew    0.5000
+slew        0.5028
+------------------
+Slack      -0.0028 (VIOLATED)
+Pin _37690_/B1 ^
+max slew    0.5000
+slew        0.5028
+------------------
+Slack      -0.0028 (VIOLATED)
+Pin _37745_/D ^
+max slew    0.5000
+slew        0.5027
+------------------
+Slack      -0.0027 (VIOLATED)
+Pin _37744_/B ^
+max slew    0.5000
+slew        0.5027
+------------------
+Slack      -0.0027 (VIOLATED)
+Pin _38694_/D ^
+max slew    0.5000
+slew        0.5027
+------------------
+Slack      -0.0027 (VIOLATED)
+Pin _38696_/B1 ^
+max slew    0.5000
+slew        0.5027
+------------------
+Slack      -0.0027 (VIOLATED)
+Pin _40056_/B ^
+max slew    0.5000
+slew        0.5027
+------------------
+Slack      -0.0027 (VIOLATED)
+Pin _37816_/A2 ^
+max slew    0.5000
+slew        0.5027
+------------------
+Slack      -0.0027 (VIOLATED)
+Pin _37807_/B ^
+max slew    0.5000
+slew        0.5027
+------------------
+Slack      -0.0027 (VIOLATED)
+Pin _37801_/B ^
+max slew    0.5000
+slew        0.5027
+------------------
+Slack      -0.0027 (VIOLATED)
+Pin fanout19463/X ^
+max slew    0.5000
+slew        0.5027
+------------------
+Slack      -0.0027 (VIOLATED)
+Pin _65804_/Y ^
+max slew    0.5000
+slew        0.5008
+------------------
+Slack      -0.0008 (VIOLATED)
+Pin wire18298/A ^
+max slew    0.5000
+slew        0.5008
+------------------
+Slack      -0.0008 (VIOLATED)
+Pin _37161_/C ^
+max slew    0.5000
+slew        0.5002
+------------------
+Slack      -0.0002 (VIOLATED)
+Pin _37163_/A2 ^
+max slew    0.5000
+slew        0.5002
+------------------
+Slack      -0.0002 (VIOLATED)
+Pin _37257_/D ^
+max slew    0.5000
+slew        0.5001
+------------------
+Slack      -0.0001 (VIOLATED)
+Pin _37258_/B1 ^
+max slew    0.5000
+slew        0.5001
+------------------
+Slack      -0.0001 (VIOLATED)
+Pin _37316_/A2 ^
+max slew    0.5000
+slew        0.5001
+------------------
+Slack      -0.0001 (VIOLATED)
+Pin _37308_/B ^
+max slew    0.5000
+slew        0.5001
+------------------
+Slack      -0.0001 (VIOLATED)
+Pin _37285_/A2 ^
+max slew    0.5000
+slew        0.5001
+------------------
+Slack      -0.0001 (VIOLATED)
+Pin _37283_/C ^
+max slew    0.5000
+slew        0.5001
+------------------
+Slack      -0.0001 (VIOLATED)
+Pin _37324_/B ^
+max slew    0.5000
+slew        0.5000
+------------------
+Slack      -0.0000 (VIOLATED)
+Pin _37338_/A2 ^
+max slew    0.5000
+slew        0.5000
+------------------
+Slack      -0.0000 (VIOLATED)
+Pin _37337_/C ^
+max slew    0.5000
+slew        0.5000
+------------------
+Slack      -0.0000 (VIOLATED)
+Pin _66391_/B2 ^
+max slew    0.5000
+slew        0.5000
+------------------
+Slack      -0.0000 (VIOLATED)
+
